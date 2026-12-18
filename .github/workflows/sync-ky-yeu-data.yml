@@ -1,60 +1,58 @@
-name: Auto-Sync GEMS Ky Yeu Data from Google Sheet to GitHub Pages
+name: Auto Sync Ky Yeu Data
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    # Tự động đồng bộ dữ liệu từ Google Sheet mỗi 6 giờ
+    - cron: '0 */6 * * *'
   workflow_dispatch:
-  repository_dispatch:
-    types: [sync-ky-yeu-data]
 
 permissions:
   contents: write
 
 jobs:
-  sync-ky-yeu-snapshot:
+  sync-data:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch Public Ky Yeu Snapshot from Google Apps Script
+      - name: Fetch latest Ky Yeu JSON from Google Apps Script
         env:
-          SECRET_API_URL: ${{ secrets.KY_YEU_API_URL }}
+          API_URL: ${{ secrets.KY_YEU_API_URL }}
         run: |
-          API_URL="$SECRET_API_URL"
-          if [ -z "$API_URL" ] && [ -f "config.js" ]; then
-            API_URL=$(grep -oE 'https://script\.google\.com/macros/s/[^"\x27]+/exec' config.js | head -n 1 || true)
-          fi
           if [ -z "$API_URL" ]; then
-            echo "Chưa cấu hình KY_YEU_API_URL trong GitHub Secrets hoặc config.js."
-            exit 1
+            echo "Chưa cấu hình Secret KY_YEU_API_URL — bỏ qua đồng bộ tự động."
+            exit 0
           fi
-          mkdir -p data
-          curl -fsSL -L "${API_URL}?action=publicSnapshot" -o data/ky_yeu_master.tmp.json
+          curl -fsSL -L "${API_URL}?action=get_all" -o /tmp/ky_yeu_fetched.json
           python3 - << 'PY'
-          import json, sys
-          raw = open('data/ky_yeu_master.tmp.json', encoding='utf-8').read()
-          try:
-            d = json.loads(raw)
-          except Exception as e:
-            print("ERROR: Apps Script returned non-JSON:", raw[:400])
-            sys.exit(1)
-          if not isinstance(d, dict) or not d.get('cohorts'):
-            print("ERROR: Snapshot missing cohorts:", raw[:400])
-            sys.exit(1)
-          total_students = sum(len(c.get('students', [])) for c in d['cohorts'].values())
-          print("Snapshot OK:", d.get('generatedAt') or d.get('updatedAt'), "| Cohorts:", len(d['cohorts']), "| Students:", total_students)
+          import json, os, sys
+          with open('/tmp/ky_yeu_fetched.json', 'r', encoding='utf-8') as f:
+              data = json.load(f)
+          if not isinstance(data, dict) or not data.get('cohorts'):
+              print('Dữ liệu tải về không hợp lệ, giữ nguyên bản cũ.')
+              sys.exit(1)
+          existing_path = 'data/ky_yeu_master.json'
+          if os.path.exists(existing_path):
+              with open(existing_path, 'r', encoding='utf-8') as f:
+                  old = json.load(f)
+              if not data.get('authHashes') and old.get('authHashes'):
+                  data['authHashes'] = old['authHashes']
+              if not data.get('salt') and old.get('salt'):
+                  data['salt'] = old['salt']
+          with open(existing_path, 'w', encoding='utf-8') as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+          print('Đã cập nhật data/ky_yeu_master.json thành công!')
           PY
-          mv data/ky_yeu_master.tmp.json data/ky_yeu_master.json
 
-      - name: Commit and Push Updated Snapshot if Changed
+      - name: Commit and push updated JSON
         run: |
-          git config user.name "GEMS Auto-Sync Bot"
+          git config user.name "GEMS Ky Yeu AutoSync Bot"
           git config user.email "actions@github.com"
-          git add data/ky_yeu_master.json
-          if git diff --staged --quiet; then
-            echo "Không có thay đổi dữ liệu mới."
-          else
-            git commit -m "chore(sync): tự động cập nhật dữ liệu Kỷ yếu GEMS từ Google Sheet"
+          if ! git diff --quiet data/ky_yeu_master.json; then
+            git add data/ky_yeu_master.json
+            git commit -m "chore: auto-sync ky_yeu_master.json from Google Sheet"
             git push
+          else
+            echo "Không có thay đổi dữ liệu mới."
           fi
