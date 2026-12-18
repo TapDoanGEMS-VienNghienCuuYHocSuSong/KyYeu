@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "updatedAt": "2026-12-18 13:38",
+  "version": "3.0",
+  "updatedAt": "2026-12-18 14:01",
   "salt": "GEMS_KY_YEU_YHCT_2026_V2",
   "authHashes": {
     "K01": [
@@ -90,6 +90,7 @@
       "maKhoa": "K01",
       "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K01",
       "year": "2025 – 2026",
+      "schoolYear": "2025 – 2026",
       "tagline1": "Hành trình gieo duyên",
       "tagline2": "Sứ mệnh phụng sự",
       "footerMotto": "Gieo duyên bằng tri thức – Nuôi dưỡng bằng y đức – Phụng sự bằng trái tim",
@@ -1462,6 +1463,7 @@
       "maKhoa": "K02",
       "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K02",
       "year": "2026 – 2027",
+      "schoolYear": "2026 – 2027",
       "tagline1": "Hành trình gieo duyên",
       "tagline2": "Sứ mệnh phụng sự",
       "footerMotto": "Gieo duyên bằng tri thức – Nuôi dưỡng bằng y đức – Phụng sự bằng trái tim",
@@ -1483,6 +1485,7 @@
       "maKhoa": "K03",
       "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K03",
       "year": "2027 – 2028",
+      "schoolYear": "2027 – 2028",
       "tagline1": "Hành trình gieo duyên",
       "tagline2": "Sứ mệnh phụng sự",
       "footerMotto": "Gieo duyên bằng tri thức – Nuôi dưỡng bằng y đức – Phụng sự bằng trái tim",

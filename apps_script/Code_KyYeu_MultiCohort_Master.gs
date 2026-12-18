@@ -165,6 +165,7 @@ function buildMasterPayload_() {
       maKhoa: code,
       courseName: cfg.courseName,
       year: cfg.year,
+      schoolYear: cfg.year,
       tagline1: cfg.tagline1,
       tagline2: cfg.tagline2,
       footerMotto: 'Gieo duyên bằng tri thức – Nuôi dưỡng bằng y đức – Phụng sự bằng trái tim',

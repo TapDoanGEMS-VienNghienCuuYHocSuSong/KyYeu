@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kỷ Yếu 3D – Tập Đoàn GEMS &amp; Trường Cao Đẳng Y Dược Cộng Đồng</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon_gems.png" />
+  <link rel="shortcut icon" type="image/png" href="assets/favicon_gems.png" />
+  <link rel="apple-touch-icon" href="assets/logo_gems.png" />
   <script src="config.js"></script>
   <style>
     body {
@@ -16,6 +19,7 @@
       background: rgba(255,255,255,0.94); border-radius: 20px; padding: 28px 32px;
       box-shadow: 0 18px 48px rgba(11,44,107,0.22); max-width: 440px; width: 100%;
     }
+    .box img { width: 58px; height: 58px; border-radius: 50%; margin-bottom: 10px; }
     a.btn {
       display: inline-block; margin-top: 14px; padding: 11px 22px; border-radius: 999px;
       background: linear-gradient(135deg, #0B3B96, #0091E6); color: #fff;
@@ -24,7 +28,17 @@
   </style>
   <script>
     (function () {
-      var target = (window.KY_YEU_CONFIG && window.KY_YEU_CONFIG.studentPortalFile) || 'hoc-vien.html';
+      var cfg = window.KY_YEU_CONFIG || {};
+      var target = cfg.studentPortalFile || 'hoc-vien.html';
+      try {
+        var raw = sessionStorage.getItem('gems_ky_yeu_student_session_v2') || localStorage.getItem('gems_ky_yeu_student_session_v2');
+        if (raw) {
+          var s = JSON.parse(raw);
+          if (s && s.role === 'student' && s.verified && s.cohort) {
+            target = (cfg.studentCohortBasePath || 'HocVien') + '/' + encodeURIComponent(s.cohort) + '/';
+          }
+        }
+      } catch (e) {}
       var q = window.location.search || '';
       var h = window.location.hash || '';
       window.location.replace(target + q + h);
@@ -33,6 +47,7 @@
 </head>
 <body>
   <div class="box">
+    <img src="assets/logo_gems.png" alt="Logo Tập Đoàn GEMS" />
     <h2>Đang mở Cổng Học Viên Kỷ Yếu 3D...</h2>
     <p>Nếu trình duyệt không tự động chuyển trang, vui lòng bấm nút bên dưới.</p>
     <a class="btn" href="hoc-vien.html">Mở Cổng Học Viên</a>
