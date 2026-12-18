@@ -2894,6 +2894,7 @@
   }
 
 </style>
+  <script src="./config.js"></script>
 </head>
 <body>
 
@@ -3855,6 +3856,9 @@
     const AUTH_SESSION_KEY = 'gems_ky_yeu_role_session_v1';
 
     let appMaster = JSON.parse(JSON.stringify(DEFAULT_MASTER));
+    if (window.KY_YEU_CONFIG && window.KY_YEU_CONFIG.apiUrl && !appMaster.sheetSyncUrl) {
+      appMaster.sheetSyncUrl = String(window.KY_YEU_CONFIG.apiUrl).trim();
+    }
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {

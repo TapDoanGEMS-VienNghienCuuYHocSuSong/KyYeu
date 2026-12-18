@@ -19,3 +19,14 @@
 3. **Link gửi trực tiếp cho học viên tự cập nhật**:
    - Khóa K01: `https://<ten-mien-github>/index.html?khoa=K01&mode=edit` (hoặc `https://<ten-mien-github>/tu-cap-nhat.html`)
    - Khóa K02: `https://<ten-mien-github>/index.html?khoa=K02&mode=edit`
+## Cấu trúc trọn bộ file GitHub Pages (Bản đầy đủ v4 – Học viên tự cập nhật)
+- `index.html`: Giao diện Ebook Kỷ Yếu 3D đầy đủ (tự động đọc `config.js`, tích hợp Xem Sách 3D, Học Viên Tự Cập Nhật, Đăng Ký Mới, Quản Trị Viên).
+- `tu-cap-nhat.html`: Đường dẫn nhanh cho Học viên tự xác thực chính chủ & chỉnh sửa ảnh/thông tin cá nhân.
+- `hoc-vien.html` & `HocVien/K01..K03/index.html`: Cổng Học viên theo từng khóa.
+- `quan-tri.html`: Cổng Quản trị viên.
+- `config.js`: Cấu hình URL Web App Google Apps Script (`apiUrl`). **Lưu ý:** Nếu file `config.js` hiện tại trên GitHub của bạn đã điền sẵn link Web App `apiUrl`, hãy giữ nguyên file `config.js` cũ hoặc dán lại link vào `apiUrl`.
+- `data/ky_yeu_master.json`: Dữ liệu kỷ yếu đã tải sẵn để lật trang mượt mà (đã ẩn SĐT và địa chỉ cá nhân).
+- `apps_script/Code_KyYeu_MultiCohort_Master.gs`: Mã nguồn Google Apps Script mới nhất hỗ trợ học viên tự xác thực & tự cập nhật ảnh/thông tin.
+- `assets/`: Logo GEMS, Logo Trường, ảnh tập thể K01, ảnh nền nước tinh khiết `water_bg_a4.jpg` và ảnh bìa 3D gốc `bia_ky_yeu_3d_goc_k01.png`.
+- `.github/workflows/sync-ky-yeu-data.yml`: Workflow tự động đồng bộ JSON từ Google Sheet mỗi 6 giờ.
+- `404.html`: Điều hướng thông minh khi truy cập sai đường dẫn.
