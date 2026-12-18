@@ -1,10 +1,13 @@
-/**
- * CẤU HÌNH KẾT NỐI DUY NHẤT (ZERO-CODE ĐA KHÓA - ĐỒNG BỘ GOOGLE SHEET -> GITHUB PAGES)
- * Tập Đoàn GEMS - Trường Cao Đẳng Y Dược Cộng Đồng
- *
- * Hướng dẫn: Dán đường link Ứng dụng web (Apps Script Web App URL kết thúc bằng /exec)
- * vào dòng bên dưới rồi lưu lại. GitHub Actions và trang web sẽ tự động đồng bộ!
- */
-window.GEMS_KY_YEU_API_URL = "https://script.google.com/macros/s/AKfycbz7qnmYcPBRE8RBQ4PHmysjhWo8WTlNsqo7PujFMQytV4_aEXoFALw2jZGSEtpVfSBcaA/exec";
-window.GEMS_API_URL = window.GEMS_KY_YEU_API_URL;
-window.GEMS_KY_YEU_CONFIG = { API_URL: window.GEMS_KY_YEU_API_URL };
+// Cấu hình trung tâm Hệ thống Kỷ Yếu 3D Đa Niên GEMS & Trường Cao Đẳng Y Dược Cộng Đồng
+window.KY_YEU_CONFIG = {
+  // Dán link Web App Google Apps Script vào đây sau khi triển khai (hoặc cập nhật trong trang Quản trị viên)
+  apiUrl: "https://script.google.com/macros/s/AKfycbw9V4IpcZGA87Ehj3Yc1thIx7NsDmkmUXx-O9fn9GjWDZ-sAZtO4oYswWtAcIOytWXU9w/exec",
+  // Tài khoản & Mã băm SHA-256 mật khẩu Quản trị viên (Mặc định: admin / GEMS@2026)
+  adminUser: "admin",
+  adminPassHash: "7244e0f0b85e6a3b84e1e15671aa228695a3561ec811199769986547e37b060e",
+  salt: "GEMS_KY_YEU_YHCT_2026_V2",
+  defaultCohort: "K01",
+  studentPortalFile: "hoc-vien.html",
+  adminPortalFile: "quan-tri.html",
+  dataJsonPath: "data/ky_yeu_master.json"
+};
