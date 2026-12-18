@@ -1,14 +1,13 @@
 {
   "sheetSyncUrl": "",
-  "lockedCoverFolderId": "15c9CA6NIFsog3IRRJAqe_X9lM34Z2d0K",
   "cohorts": {
     "K01": {
       "maKhoa": "K01",
-      "courseName": "Y SỸ Y HỌC CỔ TRUYỀN K01",
+      "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K01",
       "schoolYear": "2025 – 2026",
       "motto1": "Hành trình gieo duyên",
       "motto2": "Sứ mệnh phụng sự",
-      "eyebrow": "",
+      "eyebrow": "ẤN PHẨM LƯU NIỆM ĐA NIÊN",
       "bookTitle": "KỶ YẾU",
       "orgLeftSub": "CÔNG TY CỔ PHẦN",
       "orgLeftMain": "TẬP ĐOÀN GEMS",
@@ -22,15 +21,14 @@
         "YT312.03"
       ],
       "coverPhoto": "",
-      "lockedCoverFileId": "1iLef--aK1DhQ1Ys8pL7xd-neY_iUh6K3",
-      "lockedCoverUrl": "https://drive.google.com/file/d/1iLef--aK1DhQ1Ys8pL7xd-neY_iUh6K3/view?usp=drivesdk",
       "sheetDuLieu": "Quan_Ly_Ky_Yeu",
       "trangThaiForm": "Đang mở",
       "students": [
         {
           "stt": 1,
-          "lop": "YT312.02",
+          "maSV": "YT3120210",
           "hoTen": "Nguyễn Chí Nhân",
+          "lop": "YT312.02",
           "namSinh": "1974",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Chăm sóc sức khoẻ",
@@ -41,19 +39,20 @@
           "triAnTruong": "Tôi xin gửi lời tri ân chân thành và sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể các thầy cô đã tận tâm giảng dạy, nhiệt tình hướng dẫn và tạo điều kiện thuận lợi để chúng tôi hoàn thành khóa học. Các thầy cô không chỉ truyền授 kiến thức, kinh nghiệm chuyên môn mà còn gieo vào lòng chúng tôi tình yêu nghề, tinh thần trách nhiệm và những giá trị cao đẹp của y đức. Kính chúc nhà trường ngày càng phát triển, các thầy cô luôn mạnh khỏe và tiếp tục truyền lửa cho các thế hệ học viên.",
           "triAnDongMon": "Tôi xin chân thành cảm ơn những người bạn đồng môn và những người đã luôn đồng hành, sẻ chia, động viên và hỗ trợ tôi trong suốt hành trình học tập. Gần hai năm bên nhau, chúng ta không chỉ cùng nhau tích lũy tri thức mà còn vun đắp tình bạn, tình đồng môn đáng quý. Mong rằng sau khi tốt nghiệp, đại gia đình K01 vẫn luôn gắn kết, tiếp tục chia sẻ kiến thức, kinh nghiệm, hỗ trợ nhau trong cuộc sống và cùng nhau thực hiện sứ mệnh phụng sự cộng đồng.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vận dụng những kiến thức Y học cổ truyền đã học để chủ động chăm sóc sức khỏe bản thân, gia đình và những người xung quanh. Tôi sẽ tiếp tục học hỏi, nâng cao kiến thức chuyên môn, rèn luyện y đức và tích cực tham gia các hoạt động chăm sóc sức khỏe cộng đồng. Tâm nguyện của tôi là biến những tri thức được trao tặng thành những việc làm thiết thực và cùng với Gems lan tỏa yêu thương, xây dựng những trung tâm chăm sóc sức khoẻ chủ động, phụng sự cộng đồng",
-          "cauNoiTamDac": "“Gieo duyên bằng tri thức, dưỡng tâm bằng y đức, phụng sự bằng trái tim. Học không chỉ để hiểu biết, mà còn để sống có ích và mang những giá trị tốt đẹp đến cho cộng đồng.”",
+          "cauNoi": "“Gieo duyên bằng tri thức, dưỡng tâm bằng y đức, phụng sự bằng trái tim. Học không chỉ để hiểu biết, mà còn để sống có ích và mang những giá trị tốt đẹp đến cho cộng đồng.”",
           "anhChanDung": "18IIQfMawKb8hX7hLmTXOhve17bhL9-UJ",
           "anhHoatDong": [
             "19nAyAr_N7LS1A3PSoIzFRWodeAzORL_S",
             "1MT8xhB2x68hAh48nVVsZ71T8v69mTwQc",
             "1ObgQC7sZIQH2HTGoQ4Noi3sFc9s1MDdz"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 2,
-          "lop": "YT312.01",
+          "maSV": "YT3120118",
           "hoTen": "VI THỊ HÀ",
+          "lop": "YT312.01",
           "namSinh": "1980",
           "tinhThanh": "TP Bắc Ninh",
           "ngheNghiep": "Chăm sóc sức khoẻ cộng đồng",
@@ -64,17 +63,18 @@
           "triAnTruong": "Trân trọng biết ơn quý thầy cô đã luôn hỗ trợ tạo điều kiện cho em được hoàn thành chương trình để hiểu hơn về các khía cạnh của y học hiện đại hay cổ truyền để chủ động bảo về sức khoẻ cho bản thân gia đình, tổ chức và xã hội.",
           "triAnDongMon": "Thật sự nơi một lớp học bảo thế hệ , bảo nghành nghề, bảo địa vị luôn đùm bọc giúp đỡ chia sẻ cùng nhau trong lớp học đặc biệt này, tình cảm bảo con người cả nước học chung giúp đỡ chia sẻ cùng nhau đó là một lớp học rất ý nghĩa, trân quý những con người ba thế hệ  hội tụ ở đây",
           "tamNguyen": "Sau tốt nghiệp tôi vẫn tiếp tục phụng sự chăm sóc sức khoẻ cho gia đình và cộng đồng , và tôi tự tin hơn với những kiến thức bổ sung qua khoá học và tôi tiếp tục tìm hiểu học tập để nâng cao thêm trị thức y học để giúp được cộng đồng nhiều hơn",
-          "cauNoiTamDac": "Sự chuyển hoá về sức khoẻ và sắc đẹp của bạn là  phương  châm tôi hướng đến.",
+          "cauNoi": "Sự chuyển hoá về sức khoẻ và sắc đẹp của bạn là  phương  châm tôi hướng đến.",
           "anhChanDung": "1yBQas5HoWX6NtQpyTJLjoOLGw0PC_0s5",
           "anhHoatDong": [
             "1tioiVUuX2HUNgQG1j3fzqER64hnaKxyb"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 3,
-          "lop": "YT312.02",
+          "maSV": "YT3120216",
           "hoTen": "ĐÀO THỊ NGỌC PHẤN",
+          "lop": "YT312.02",
           "namSinh": "1968",
           "tinhThanh": "Angiang",
           "ngheNghiep": "Tự do",
@@ -85,7 +85,7 @@
           "triAnTruong": "Hành trình học tập tại Trường Cao đẳng Y - Dược Cộng đồng là một dấu ấn đáng trân trọng, nơi kiến thức chuyên môn luôn song hành cùng sự tận tâm dìu dắt của đội ngũ giảng viên. Xin gửi lời tri ân sâu sắc đến Ban Giám hiệu cùng toàn thể quý Thầy Cô đã tạo nên môi trường học tập nhân văn và truyền cảm hứng. Đặc biệt, trân trọng cảm ơn Cô Hải An với những bài giảng công nghệ gần gũi, dễ hiểu, giúp học viên xóa bỏ rào cản ban đầu để tự tin ứng dụng công nghệ vào học tập, công việc và lan tỏa giá trị chăm sóc sức khỏe bền vững.",
           "triAnDongMon": "Hành trình học tập sẽ không thể trọn vẹn nếu thiếu đi những người bạn đồng môn nhiệt huyết và giàu tinh thần trách nhiệm. Xin gửi lời cảm ơn chân thành đến bạn Nguyễn Chí Nhân và bạn Chữ Văn An — những người luôn âm thầm gánh vác công việc chung, kết nối tập thể và hỗ trợ hết mình để cả lớp cùng tiến bước. Chính sự tận tâm, chu đáo của hai bạn đã giữ ngọn lửa đoàn kết luôn ấm áp, giúp mỗi học viên yên tâm học tập và lưu giữ thật nhiều kỷ niệm đẹp dưới mái trường Y - Dược.",
           "tamNguyen": "Tham gia chăm sóc sức khoẻ chủ động cho gia đình và cộng đồng",
-          "cauNoiTamDac": "Học để hiểu- hiểu để hành- hành thiện có tri thức",
+          "cauNoi": "Học để hiểu- hiểu để hành- hành thiện có tri thức",
           "anhChanDung": "1hpytPReD2pif6JObSeu2vZlobXv8ZBTE",
           "anhHoatDong": [
             "10WmoPxZTx_zl-9pY7fK6y6ep1sbOnfMa",
@@ -93,12 +93,13 @@
             "1jg-t-n5R19TfuJUx_DlnWw8m-DMkrZu9",
             "1FQ2VIT4DXmps-Tjr2QwtHivRh5vbv22S"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 4,
-          "lop": "YT312.02",
+          "maSV": "YT3120206",
           "hoTen": "VƯƠNG VĂN MINH",
+          "lop": "YT312.02",
           "namSinh": "1989",
           "tinhThanh": "TP HỒ CHÍ MINH",
           "ngheNghiep": "CHĂM SÓC SỨC KHOẺ CHỦ ĐỘNG",
@@ -109,19 +110,20 @@
           "triAnTruong": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng quý Thầy Cô đã tận tâm giảng dạy, dìu dắt và hỗ trợ tôi trong suốt hành trình học tập. Thầy Cô không chỉ trao truyền kiến thức chuyên môn, hướng dẫn thực hành mà còn gieo vào tôi những hạt giống quý báu về y đức, tình yêu thương và trách nhiệm với sức khỏe cộng đồng. Tôi nguyện trân trọng những giá trị ấy và lan tỏa bằng những hành động thiết thực trong cuộc sống.",
           "triAnDongMon": "Tôi xin gửi lời biết ơn chân thành đến những người bạn đồng môn và những người đã luôn đồng hành, sẻ chia, động viên và nâng đỡ tôi trong suốt khóa học. Thật quý giá khi chúng ta không chỉ cùng nhau lĩnh hội tri thức mà còn vun đắp tình bạn bằng sự yêu thương và chân thành. Mong rằng tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu cho một hành trình gắn kết sâu sắc hơn, cùng nhau trưởng thành và lan tỏa những giá trị sức khỏe đến cộng đồng.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vận dụng những kiến thức Y học cổ truyền đã học vào việc chăm sóc sức khỏe bản thân, gia đình và cộng đồng. Tôi sẽ không ngừng học hỏi, trau dồi chuyên môn, rèn luyện y đức và thực hành đúng quy định pháp luật. Tâm nguyện của tôi là giúp ngày càng nhiều người nâng cao nhận thức, biết cách chủ động chăm sóc sức khỏe từ gốc, góp phần xây dựng một cộng đồng khỏe mạnh, hạnh phúc và sống thuận tự nhiên.",
-          "cauNoiTamDac": "Lấy Tâm làm gốc, lấy Đức làm nền, lấy Tri thức làm hành trang. Học để hiểu, hiểu để thương, thương để phụng sự. Hạnh phúc là khi những điều mình học được trở thành giá trị cho cuộc đời.",
+          "cauNoi": "Lấy Tâm làm gốc, lấy Đức làm nền, lấy Tri thức làm hành trang. Học để hiểu, hiểu để thương, thương để phụng sự. Hạnh phúc là khi những điều mình học được trở thành giá trị cho cuộc đời.",
           "anhChanDung": "1HwT420qOQ3rrNAZHVHkUX0wuElYwl1Jl",
           "anhHoatDong": [
             "1psrpkA9XZYMWwHTtCAC8189GLTkYH06C",
             "1x70B9a09vP9zxm3djKQhKaPu-0NMiVpN",
             "1jS37GML33QCwN5ArTfravJLO7klgRadY"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 5,
-          "lop": "YT312.02",
+          "maSV": "YT3120215",
           "hoTen": "Đinh Trọng Nhượng",
+          "lop": "YT312.02",
           "namSinh": "1977",
           "tinhThanh": "Tp Đồng Nai",
           "ngheNghiep": "Chăm sóc sức khỏe chủ động",
@@ -132,19 +134,20 @@
           "triAnTruong": "Trước hết, tôi xin được gửi lời tri ân sâu sắc và lòng biết ơn chân thành nhất đến Ban lãnh đạo trường cao đẳng y Dược cộng đồng cùng toàn thể quý thầy cô giáo đã tận tâm đồng hành, giảng dạy và dìu dắt chúng tôi trong suốt gần hai năm học tập vừa qua. Tôi hiểu rằng, để có được những buổi học chất lượng, những bài giảng tâm huyết và những giờ thực hành bổ ích là biết bao công sức, sự kiên nhẫn và trách nhiệm của Ban lãnh đạo nhà trường cùng quý thầy cô.  Cảm ơn thầy cô không chỉ truyền đạt cho chúng tôi những kiến thức chuyên môn về y học cổ truyền mà còn tận tình hướng dẫn từng kỹ năng thực hành, giải đáp những thắc mắc, ho trợ học viên vượt qua những khó khăn trong quá trình học tập.  Tôi xin kính chúc ban lãnh đạo nhà trường luôn mạnh khỏe, hạnh phúc và tiếp tục đưa nhà trường ngày càng phát triển. Kính chúc quý thầy cô luôn giữ mãi ngọn lửa nhiệt huyết với nghề, luôn dồi dào sức khỏe, thành công trong sự nghiệp trồng người và tiếp tục đào tạo nên nhiều thế hệ học viên vừa giỏi về chuyên môn vừa sáng về y Đức . Kính chúc quý thầy cô luôn mạnh khỏe, hạnh phúc và mãi là người lái do tận tâm trên hành trình gieo mầm tri thức y Đức.  Xin chân thành cảm ơn",
           "triAnDongMon": "Tôi xin gửi lời cảm ơn chân thành đến tất cả những người bạn đồng môn và những người đã luôn đồng hành, sẻ chia, hỗ trợ tôi trong suốt gần hai năm học tập. Cảm ơn vì chúng ta đã cùng nhau trải qua những khó khăn, cùng động viên, giúp đỡ và tiếp thêm động lực cho nhau trên hành trình chinh phục tri thức. Những tình cảm, kỷ niệm và tình bạn đẹp trong suốt khóa học sẽ luôn là điều đáng trân quý. Mong rằng dù sau này mỗi người một con đường, chúng ta vẫn luôn giữ liên lạc, tiếp tục gắn kết, sẻ chia và đồng hành cùng nhau trong cuộc sống cũng như trong công việc. Chúc tất cả các anh chị em luôn mạnh khỏe, hạnh phúc và thành công trên chặng đường phía trước. Xin chân thành cảm ơn!",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vận dụng những kiến thức Y học cổ truyền đã được học vào thực tiễn cuộc sống, trước hết là chăm sóc và bảo vệ sức khỏe cho bản thân, gia đình và những người xung quanh. Tôi sẽ chú trọng áp dụng các phương pháp chăm sóc sức khỏe phù hợp như dưỡng sinh, xoa bóp bấm huyệt, chế độ ăn uống và sinh hoạt điều độ, giúp phòng bệnh, nâng cao sức khỏe và cải thiện chất lượng cuộc sống.\nBên cạnh đó, tôi xác định việc học tập và trau dồi kiến thức là hành trình lâu dài, không ngừng nâng cao trình độ chuyên môn, tích lũy kinh nghiệm thực tế để có thể phục vụ cộng đồng ngày càng tốt hơn. Nếu có đủ điều kiện, tôi mong muốn được hành nghề phù hợp với năng lực, phạm vi chuyên môn và đúng quy định của pháp luật.\nTâm nguyện lớn nhất của tôi là đem những kiến thức đã học để giúp ích cho mọi người, lan tỏa tinh thần chủ động chăm sóc sức khỏe, kết hợp những giá trị quý báu của Y học cổ truyền với kiến thức y học hiện đại, góp phần xây dựng một cộng đồng khỏe mạnh, sống vui và sống có chất lượng hơn. Tôi luôn tâm niệm rằng học Y là để biết cách chăm sóc mình, chăm sóc gia đình và có thêm cơ hội giúp đỡ những người xung quanh.",
-          "cauNoiTamDac": "Lấy làm gốc, lấy đức làm nền, lấy tri thức làm hành trang; học để hiểu, hiểu để thương, thương để phụng sự. Tốt nghiệp không phải là điểm kết thúc mà là khởi đầu của hành trình học tập, rèn luyện và cống hiến. Nguyện đem những giá trị tốt đẹp của Y học cổ truyền để chăm sóc sức khỏe, sẻ chia yêu thương và lan tỏa sự tử tế đến cộng đồng.” Một câu ngắn gọn, sâu sắc để làm phương châm sống: “Có tâm với nghề, có đức với người, có tri thức để phụng sự và có tình thương để lan tỏa.”",
+          "cauNoi": "Lấy làm gốc, lấy đức làm nền, lấy tri thức làm hành trang; học để hiểu, hiểu để thương, thương để phụng sự. Tốt nghiệp không phải là điểm kết thúc mà là khởi đầu của hành trình học tập, rèn luyện và cống hiến. Nguyện đem những giá trị tốt đẹp của Y học cổ truyền để chăm sóc sức khỏe, sẻ chia yêu thương và lan tỏa sự tử tế đến cộng đồng.” Một câu ngắn gọn, sâu sắc để làm phương châm sống: “Có tâm với nghề, có đức với người, có tri thức để phụng sự và có tình thương để lan tỏa.”",
           "anhChanDung": "1NKNkvoAYLcbhJ6JlVWiSJ_a3p6DO8ogm",
           "anhHoatDong": [
             "1MJKZTjs7JFFrx60SyfFZBrnHfpTGHk28",
             "1s-a8787mMlsQI5RXFDMunZL9xHfVbTWu",
             "1Vd9GzkglRLmNHaTZeVHqOdQkZxd0MNYk"
           ],
-          "videoId": "1ppDYZwaa6LNxcSqu5LVPfSBbHgmKRW0u"
+          "videoLink": "https://drive.google.com/file/d/1ppDYZwaa6LNxcSqu5LVPfSBbHgmKRW0u/view"
         },
         {
           "stt": 6,
-          "lop": "YT312.01",
+          "maSV": "YT3120107",
           "hoTen": "Lê Thị Bưởi",
+          "lop": "YT312.01",
           "namSinh": "1983",
           "tinhThanh": "Đồng Nai",
           "ngheNghiep": "Chăm sóc sức khỏe chủ động, đồng hành cùng các bạn nhỏ trong việc học ở trường, nội trợ",
@@ -155,19 +158,20 @@
           "triAnTruong": "Nhờ sự tận tâm giảng dạy của các thầy cô và sự quan tâm hết sức của Ban lãnh đạo tập đoàn, bản thân em cảm nhận rất rõ tình cảm và cả chuyên môn mình được trao truyền trong suốt thời gian qua. Xin gửi lời cảm ơn sâu sắc tới quý thầy cô và ban lãnh đạo tập đoàn!",
           "triAnDongMon": "Với những tình cảm sâu đậm sau 2 năm đồng hành trong môi trường học tập, từ sự động viên , chia sẻ, khích lệ cùng tiến, em rất muốn được duy trì môi trường để anh chị em cùng hỗ trợ nhau trong cuộc sống thường nhật, kể cả chuyên môn lẫn nhiều vấn đề được đồng hành tiếp trong cuộc sống . Xin gửi lời biết ơn tất cả gia đình Gems yêu thương!",
           "tamNguyen": "Em muốn được tiếp tục đồng hành với hạmh nguyện Gems",
-          "cauNoiTamDac": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa",
+          "cauNoi": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa",
           "anhChanDung": "1b3lCrcnfd-iWjcG3UZzhy6mGAdM9ZcZF",
           "anhHoatDong": [
             "1UdNQCO_y3CqUbUxjZ0Z6RE6g6dZwHWbk",
             "1tuaUzTr_-cCfTqIXx0KpVs2yuea9AZi0"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 7,
-          "lop": "YT312.03",
+          "maSV": "YT3120305",
           "hoTen": "DƯƠNG MẠNH TUYÊN",
-          "namSinh": "1964-12-11 00:00:00",
+          "lop": "YT312.03",
+          "namSinh": "1964",
           "tinhThanh": "Thành phố vũng Tàu",
           "ngheNghiep": "kỹ thuật Điện tại Đài thông tin duyên hải vũng tàu",
           "coDuyen": "Trong quá trình đi tìm mua một máy lọc nước hydro gien ion kiềm . có người em (Đại sứ Ngọc Linh) giới thiệu . tôi đã đến công ty tìm hiểu và được gặp gỡ trao đổi cùng với thầy Trần tịnh Nguyên nói về ước mơ hạnh nguyện của công ty ( Gems).thế là tôi đón nhận ngay một máy đem về và nhận lời làm sứ giả kỹ thuật để là cánh tay nối dài đem hạnh nguyện Gems đến mọi người  . khi biết công ty có chương trình cấp học bổng về trung cấp y học cổ truyền đã đăng ký luôn , để tìm hiểu khám phá một lĩnh vực mới mà ai ai cũng cần đó là sức khoẻ vớii mong muốn là có thể biết đươjc những kiến thức y học cơ bả để phục vụ cho minh và người thân .",
@@ -177,7 +181,7 @@
           "triAnTruong": "trong thời gian học ở trường em cũng gửi lời tri ân sâu sắc tới các thầy cô nhà trường đã truyền đạt hết sức mình những kinh nghiệm kiến thức về y học để em có sự hiểu biết nhất định về y học cổ truyền để  chăm sóc sức khỏe cho bản thân gia đình và xã hội ạ .Có những kiến thức về đức để hiểu mình hiểu người hơn nữa trong việc trị bệnh cứu người ạ",
           "triAnDongMon": "Trong thời gian học ở trường đã cho ta 1 mối quan hệ rộng lớn với tất cả các bạn trong lớp từ Bắc vào Nam các vùng miền các tầng lớp xã hội không phân biệt tuổi tác đều chung 1 mục đích hướng tới y học cộng đồng mang tính nhân văn để sau đày phụng sự xã hội được tốt và cùng giúp đỡ nhau trong cuộc sống hiện tại và tương lai chia sẻ với nhau về sức khỏe cách chữa trị bệnh để cùng nhau có 1 cuộc sống mạnh khỏe hạnh phúc hơn bao giờ hết ạ",
           "tamNguyen": "sau khi tốt nghiệp em có tâm nguyện ban kiến thức đã học để chăm sóc sức khỏe cho bản thân gia đình và nếu có thể luôn luôn học hỏi để nâng cao kiến thức để có thể tham gia vào các hoạt động chăm sóc sức khỏe cho cộng đồng",
-          "cauNoiTamDac": "Học để hiểu để thương để phóng sự và tri thức là món quà để chia sẻ là cách để món quà ấy tiếp tục được lan tỏa",
+          "cauNoi": "Học để hiểu để thương để phóng sự và tri thức là món quà để chia sẻ là cách để món quà ấy tiếp tục được lan tỏa",
           "anhChanDung": "1tJV5yzzSDhqx27NHcv_91pn95i8oV6YP",
           "anhHoatDong": [
             "1BxTYNTg2ibGBjvq2wUbGYmmjn8jL0ybe",
@@ -185,12 +189,13 @@
             "1vgaqb0qo8yKb6VeQDZxV7P4F-l9iK7ik",
             "105dIYL4_Iu8V6DN89WsBhz8rp_-q1cKH"
           ],
-          "videoId": "1Ta6h6-gwaUEgEqGzUJom8IdKjzijhkhF"
+          "videoLink": "https://drive.google.com/file/d/1Ta6h6-gwaUEgEqGzUJom8IdKjzijhkhF/view"
         },
         {
           "stt": 8,
-          "lop": "YT312.03",
+          "maSV": "YT3120304",
           "hoTen": "NGUYỄN THỊ LỆ TRÂM",
+          "lop": "YT312.03",
           "namSinh": "1972",
           "tinhThanh": "TP. Hồ Chí Minh",
           "ngheNghiep": "Kê toán",
@@ -201,61 +206,64 @@
           "triAnTruong": "Tôi xin gửi lời cảm ơn chân thành và tri ân sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô đã tận tâm giảng dạy, truyền đạt kiến thức, hướng dẫn thực hành và luôn đồng hành, hỗ trợ chúng tôi trong suốt khóa học. Không chỉ dạy kiến thức chuyên môn, thầy cô còn truyền cho chúng tôi tình yêu nghề, tinh thần trách nhiệm và những bài học quý báu về y đức, lòng nhân ái đối với người bệnh. Kính chúc quý thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục dìu dắt nhiều thế hệ học viên.",
           "triAnDongMon": "Xin gửi lời cảm ơn chân thành đến tất cả các bạn đồng môn và những người đã luôn đồng hành, sẻ chia, động viên và giúp đỡ tôi trong suốt gần hai năm học tập. Cảm ơn vì đã cùng nhau vượt qua những khó khăn, cùng học hỏi, cùng tiến bộ và tạo nên thật nhiều kỷ niệm đẹp. Mỗi người là một mảnh ghép đáng quý trong hành trình này. Mong rằng dù sau khi tốt nghiệp, chúng ta vẫn luôn giữ liên lạc, duy trì tình bạn, tiếp tục hỗ trợ nhau và cùng lan tỏa những giá trị tốt đẹp của nghề Y.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vận dụng những kiến thức Y học cổ truyền đã học để chăm sóc sức khỏe bản thân và gia đình tốt hơn, đồng thời chia sẻ những hiểu biết hữu ích với cộng đồng. Tôi sẽ tiếp tục học hỏi, trau dồi kiến thức, nâng cao kỹ năng chuyên môn và tích lũy kinh nghiệm thực tế để ngày càng hoàn thiện bản thân. Tâm nguyện của tôi là được vận dụng những điều đã học bằng sự tận tâm, lòng nhân ái và tinh thần trách nhiệm, luôn tuân thủ quy định pháp luật, góp phần chăm sóc và bảo vệ sức khỏe mọi người.",
-          "cauNoiTamDac": "Dù ở bất cứ đâu, hãy luôn sống tử tế, không ngừng học hỏi và dùng những điều tốt đẹp mình có để mang lại sức khỏe, niềm vui và hạnh phúc cho mọi người.",
+          "cauNoi": "Dù ở bất cứ đâu, hãy luôn sống tử tế, không ngừng học hỏi và dùng những điều tốt đẹp mình có để mang lại sức khỏe, niềm vui và hạnh phúc cho mọi người.",
           "anhChanDung": "111gOWZc3H52spFMWisxmQNRSMUArl3-P",
           "anhHoatDong": [
             "1LwwfLVak0nUtFicQxVMVZds-R-bE8wXC",
             "1ZxeANrb_-A3BiZA9CCfS95guf_BZzGx7"
           ],
-          "videoId": "1XVbQF-18rloP8Kvvoewg_JvFV2wwoAR6"
+          "videoLink": "https://drive.google.com/file/d/1XVbQF-18rloP8Kvvoewg_JvFV2wwoAR6/view"
         },
         {
           "stt": 9,
-          "lop": "YT312.02",
+          "maSV": "YT3120211",
           "hoTen": "Lê phương nhi",
+          "lop": "YT312.02",
           "namSinh": "2001",
           "tinhThanh": "Tphcm",
           "ngheNghiep": "Y học cổ truyền",
-          "coDuyen": "E biết đến học bổng qua đại sứ nguyễn nhật hoàng .\nMong muốn của e là tìm hướng học lên bác sĩ",
+          "coDuyen": "E biết đến học bổng qua đại sứ nguyễn nhật hoàng . \nMong muốn của e là tìm hướng học lên bác sĩ",
           "camXuc": "E cảm nhận lớp học vui và tràn đầy tình yêu thương",
           "dieuQuyGia": "Là e tiếp nhận thêm kiến thức mới giao lưu và biết thêm về dds",
           "triAnGems": "E trân trọng biết ơn tập đoàn để e có cơ hội giao lưu cùng mọi người",
           "triAnTruong": "E cảm ơn nhà trường và các thầy cô giáo và điều e thích là view trường đẹp quá",
           "triAnDongMon": "Và e luôn cảm ơn các anh chị đồng môn đã quan tâm và giúp đỡ e trong những lúc khó khăn nhất",
           "tamNguyen": "E đã vận dụng được và ứng dụng để cứu giúp nhiều người",
-          "cauNoiTamDac": "Nghề y là nghề cao quý nhưng thay vào đó là sẽ gánh quả nghiệp cả đời khó mà dứt",
+          "cauNoi": "Nghề y là nghề cao quý nhưng thay vào đó là sẽ gánh quả nghiệp cả đời khó mà dứt",
           "anhChanDung": "1OzkPN2grDYxjSQc2OZ0P66yalbPtvUEN",
           "anhHoatDong": [
             "14SBpyBsxH57lkPO8JEm7DYPRr60vbgTI"
           ],
-          "videoId": "1vKOS-nvdKae5s3gIR8EFLNEEK9WWQsdD"
+          "videoLink": "https://drive.google.com/file/d/1vKOS-nvdKae5s3gIR8EFLNEEK9WWQsdD/view"
         },
         {
           "stt": 10,
-          "lop": "YT212.01",
+          "maSV": "YT2120102",
           "hoTen": "Hồ Duy Bắc",
-          "namSinh": "1991-10-22 00:00:00",
+          "lop": "YT212.01",
+          "namSinh": "1991",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Kỹ Thuật Công Ty Cổ Phần Tập Đoàn Gems",
-          "coDuyen": "Em biết đến khoá học y sỹ y học cổ truyền qua Đại Sứ Hoa Vũ\nEm quyết định học y sỹ y học cổ truyền để mình có kiến thức cơ bản về sức khoẻ , tự chăm sóc được sức khoẻ cho bản thân mình, cho gia đình và cống hiến cho xã hội\nMong muốn của em là mỗi ngày tích góp thêm 1 chút kiến thức để giúp cho bản thân mình cùng xã hội luôn khoẻ mạnh",
+          "coDuyen": "Em biết đến khoá học y sỹ y học cổ truyền qua Đại Sứ Hoa Vũ \nEm quyết định học y sỹ y học cổ truyền để mình có kiến thức cơ bản về sức khoẻ , tự chăm sóc được sức khoẻ cho bản thân mình, cho gia đình và cống hiến cho xã hội\nMong muốn của em là mỗi ngày tích góp thêm 1 chút kiến thức để giúp cho bản thân mình cùng xã hội luôn khoẻ mạnh",
           "camXuc": "Trong giai đoạn 2 năm học tập em gặp nhiều khó khăn vì mình chưa có gốc rễ căn bản, thời gian thực hành chưa có nhiều, công việc hàng ngày nhưng em luôn cố gắng để học tập đầy đủ nhất\nEm thấy rất biết ơn Ban lãnh đạo Tập Đoàn Gems đã cho em và rất nhiều Anh Chị có cơ hội học tập, rèn luyện, trưởng thành trong quá trình học tập và làm việc. môi trường học tập vô cùng vui vẻ, ý nghĩa, rất nhiều kiến thức em được học tập từ các thầy cô, Ạnh chị trong cùng khoá học, tình cảm trân quý mà rất khó tìm thấy ở bên ngoài",
           "dieuQuyGia": "Điều quý nhất mà em nhận được sau khoá học là có kiến thức cơ bản để tự chăm sóc sức khoẻ cho bản thân em và gia đình\nCó cơ hội học tập từ nhiều chuyên gia mỗi ngày",
           "triAnGems": "1 lần nữa em xin được cảm ơn Cty và BLĐ đã Tâm huyết cho đi những món quà vô cùng ý nghĩa và tuyệt vời. Giá trị lớn lao mà không thể đong đếm bằng tiền bạc\nĐó là mong muốn cho nhân sinh tốt hơn mỗi ngày, sự cho đi và cống hiến vô điều kiện, khơi dậy tinh thần học tập và phát huy những giá trị mà Cha ông ta để lại  - Y sỹ y học cổ truyền\nPhổ cập giáo dục toàn dân để giảm đi tình trạng bệnh tật, chi phí điều trị - Đặc biệt xây dựng 1 hành trình nhân văn đối với xã hội Việt Nam",
           "triAnTruong": "Cảm ơn Sự dìu dắt, sự nhiệt huyết của Thầy cô, cảm ơn những kiến thức quý báu mà thầy cô luôn dành cho chúng em",
           "triAnDongMon": "Chúc cho Tất cả ACE chúng ta cùng nhau trưởng thành, cùng nhau học tập , cùng nhau cống hiến để xã hội việt nam luôn khoẻ mạnh\nThân khoẻ - Tâm An - Trí sáng - phước tròn đây",
-          "tamNguyen": "Em muốn học tập - học tập để tốt nghiệp lên cao đẳng, lên đại học\nVững chắc kiến thức cho bản thân để giúp ích cho bản thân gia đình và xã hội.\nNâng cao chuyên môn, kiến thức để mỗi ngày làm thêm được 1 điều tốt đẹp cho nhân sinh.",
-          "cauNoiTamDac": "Hãy luôn cố gắng mỗi ngày",
+          "tamNguyen": "Em muốn học tập - học tập để tốt nghiệp lên cao đẳng, lên đại học\nVững chắc kiến thức cho bản thân để giúp ích cho bản thân gia đình và xã hội. \nNâng cao chuyên môn, kiến thức để mỗi ngày làm thêm được 1 điều tốt đẹp cho nhân sinh.",
+          "cauNoi": "Hãy luôn cố gắng mỗi ngày",
           "anhChanDung": "1Ia-otXnYfsD1yWH2AtfhRTzVhce1iVz2",
           "anhHoatDong": [
             "10faNhmJ4HDiaWlzV_NQ9DlEwDu7M8IOR",
             "1RAmC_GvhuMXqSqMKWmw2dHJ-jZ7NCG-S"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 11,
-          "lop": "YT312.03",
+          "maSV": "YT3120311",
           "hoTen": "NGUYỄN THỊ YẾN",
+          "lop": "YT312.03",
           "namSinh": "1987",
           "tinhThanh": "HÀ NỘI",
           "ngheNghiep": "CSSK",
@@ -266,19 +274,20 @@
           "triAnTruong": "Rất biết ơn thầy cô đã giảng dạy nhiệt tình và tạo điều kiện cho chúng em có cơ hội học tập tốt nhất.",
           "triAnDongMon": "Rất biết ơn các anh chị em đã rất yêu thương, giúp đỡ, chia sẻ trong suốt quá trình học tập, Yến hy vọng chúng ta luôn giữ tinh thần đoàn kết, hỗ trợ, sau khi ra trường để cùng nhau chia sẻ điều giá trị trong hành trình và sự sẻ chia trong gia đình.",
           "tamNguyen": "Chăm sóc sức khỏe bản thân, gia đình, tiếp tục học tập, nâng cao chuyên môn, hành nghề phù hợp với quy định pháp luật hoặc tham gia các hoạt động chăm sóc sức khỏe cộng đồng.",
-          "cauNoiTamDac": "Học để hiểu, hiểu để thương, thương để phụng sự. - Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời. - Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới. - Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa.",
+          "cauNoi": "Học để hiểu, hiểu để thương, thương để phụng sự. - Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời. - Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới. - Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa.",
           "anhChanDung": "1uwqr2MoiGdBO8I5YfgjsgXcVIOulyDw5",
           "anhHoatDong": [
             "1oCqqt8-23erD6E8402FEKTA_Zz_VUqJc",
             "1EEBh13IU-EOdtgAv5cWvN68nd0oh8NFb"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 12,
-          "lop": "YT312.01",
+          "maSV": "YT3120307",
           "hoTen": "Vũ Thị Vân",
-          "namSinh": "1978-05-01 00:00:00",
+          "lop": "YT312.01",
+          "namSinh": "1978",
           "tinhThanh": "TPHCM",
           "ngheNghiep": "Bộ đội",
           "coDuyen": "Cơ duyên biết đến lớp Y sĩ Y học cổ truyền thông qua buổi học của Wit khi đó Vân vẫn chưa có ý định học vì nghĩ không biết mình lớn tuổi có học được không, vừa đi làm vừa đi học nhiều thứ cuốn theo liệu rằng giữa hành trình mình có bỏ cuộc không. Nhờ sự động viên của các chị em trong ngôi nhà 109 động viên khích lệ lên mình đăng ký học vào lớp Y sĩ Y học cổ truyền vì mong muốn thêm kiến thức trước mắt cho bản thân mình, thứ 2 bảo vệ sức khỏe gia đình và xa hơn nữa là xã hội;",
@@ -288,7 +297,7 @@
           "triAnTruong": "Biết ơn sự tận tâm của Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng và các thầy cô giáo đã tận tâm chỉ chuyển giao tất cả những kinh nghiệm và kiến thức cho chúng em và nhà trường đã tạo mọi điều kiện để chúng em hoàn thành chương trình này. Thật sự là những kỷ niệm khó quên một lần nữa lại là sinh viên. Xin trân trọng biết ơn tới Ban lãnh đạo Trường Cao đẳng Y Dược cộng đồng.",
           "triAnDongMon": "Thật sự cảm ơn tới tất cả các anh chị các bạn đồng ngôn bốn phương về trường thực tập cho chúng ta những kỷ niệm khó quên khi sống lại thời sinh viên, và rất biết ơn tất cả các anh chị các em đã cùng nhau hỗ trợ hết mình khi hoàn thành chương trình học này.",
           "tamNguyen": "Nâng cao năng lực chuyên môn, chăm sóc sức khỏe bản thân, gia đình và xa hơn là xã hội về chăm sóc sức khỏe chủ động và mong muốn được chia sẻ cho những kiến thức đã học cho những người cần kiến thức về chăm sóc sức khỏe.",
-          "cauNoiTamDac": "Học để hiểu, hiểu để thương, thương để phụng sự.Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
+          "cauNoi": "Học để hiểu, hiểu để thương, thương để phụng sự.Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
           "anhChanDung": "1-9KwMNUJQwa4Q8d-fwcPRuGPMga_LOVC",
           "anhHoatDong": [
             "17LLJsQOHAcwmPcjZ5YbZ3SXxQGd8HZk4",
@@ -296,12 +305,13 @@
             "1IFDCAtMZh5WFMBYIiAvp7zlqtkMq8n-C",
             "1mpTWqGAnVhVpJ85cJOCSITBMYJLw_sv0"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 13,
-          "lop": "YT312.02",
+          "maSV": "YT3120222",
           "hoTen": "Nguyễn Văn Thành",
+          "lop": "YT312.02",
           "namSinh": "1977",
           "tinhThanh": "Tp. Hồ Chí Minh",
           "ngheNghiep": "Kinh Doanh",
@@ -312,20 +322,22 @@
           "triAnTruong": "Tôi xin gửi lời tri ân chân thành và sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô đã tận tâm giảng dạy, truyền đạt kiến thức và hướng dẫn thực hành trong suốt khóa học. Không chỉ trao cho chúng tôi nền tảng chuyên môn, các thầy cô còn truyền cảm hứng về lòng yêu nghề, tinh thần trách nhiệm và y đức của người thầy thuốc. Những bài học quý báu ấy sẽ mãi là hành trang trên con đường hành nghề và phụng sự cộng đồng. Kính chúc quý thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục dìu dắt nhiều thế hệ học viên.",
           "triAnDongMon": "Thành xin gửi lời cảm ơn chân thành đến tất cả những người bạn đồng môn và những người đã luôn đồng hành, sẻ chia, động viên, hỗ trợ tôi trong suốt gần hai năm học tập. Mỗi người là một người thầy, người bạn, góp phần làm nên hành trình đáng nhớ này. Chúng ta đã cùng nhau vượt qua khó khăn, cùng học hỏi và trưởng thành. Mong rằng dù sau này mỗi người một con đường, chúng ta vẫn giữ mãi tình đồng môn, tiếp tục kết nối, chia sẻ kiến thức và cùng lan tỏa những giá trị tốt đẹp của Y học cổ truyền, vì sức khỏe cộng đồng.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn tiếp tục học tập, trau dồi chuyên môn và kết hợp kiến thức Y học cổ truyền với dinh dưỡng, dưỡng sinh và y học hiện đại để chăm sóc sức khỏe bản thân, gia đình và cộng đồng. Tôi sẽ vận dụng những kiến thức đã học trong phạm vi chuyên môn, tuân thủ quy định pháp luật, đồng thời tích cực chia sẻ kiến thức phòng bệnh, nâng cao sức khỏe chủ động. Tâm nguyện của tôi là lấy sức khỏe và hạnh phúc của con người làm giá trị cốt lõi, góp phần lan tỏa tinh thần Thân khỏe – Tâm an – Trí sáng, sống khỏe, sống vui và sống có ích.",
-          "cauNoiTamDac": "“Lấy Tâm làm gốc – lấy Đức làm nền – lấy Tri thức làm hành trang – lấy Sức khỏe và Hạnh phúc con người làm sứ mệnh phụng sự.” Học để thấu hiểu, hiểu để yêu thương, yêu thương để phụng sự. Thân khỏe – Tâm an – Trí sáng, cùng nhau lan tỏa giá trị sống khỏe và kiến tạo an vui.",
+          "cauNoi": "“Lấy Tâm làm gốc – lấy Đức làm nền – lấy Tri thức làm hành trang – lấy Sức khỏe và Hạnh phúc con người làm sứ mệnh phụng sự.” Học để thấu hiểu, hiểu để yêu thương, yêu thương để phụng sự. Thân khỏe – Tâm an – Trí sáng, cùng nhau lan tỏa giá trị sống khỏe và kiến tạo an vui.",
           "anhChanDung": "1ITzGWVLvp_kfs4E7Vpm9ipDV9vmpa4rB",
           "anhHoatDong": [
             "1EAxUxHA3keVIw8u0foOQNAnuqIleei-k",
             "1Rg2FNIMiyo1SSHxA_nxp1d3QLHqihaNf",
             "1urhvJKHXukV4CVkb0DrWiYlsjcqnPxyQ",
-            "1ydJZQsPKPew_bWawn_sfIb1uXK1hv3zo"
+            "1ydJZQsPKPew_bWawn_sfIb1uXK1hv3zo",
+            "1TzOoJbN7m0NpCOsKJSMd86cuh93a7a9O"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 14,
-          "lop": "YT312.02",
+          "maSV": "YT3120220",
           "hoTen": "PHẠM VĂN NGUYỄN QUY",
+          "lop": "YT312.02",
           "namSinh": "1995",
           "tinhThanh": "Hồ Chí Minh",
           "ngheNghiep": "Social Media",
@@ -336,18 +348,19 @@
           "triAnTruong": "Kính chúc Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng và các thầy cô giáo luôn mạnh khỏe bình an vô sự ạ",
           "triAnDongMon": "Kính chúc tập thể lớp luôn đoàn kết yêu thương và giúp đỡ nhau mỗi ngày ạ",
           "tamNguyen": "Sau khi tốt nghiệp con muốn hỗ trợ giúp đỡ bản thân cũng như người thân trong gia đình các vấn đề về sức khỏe ạ",
-          "cauNoiTamDac": "Tâm bất động - Thanh thản - An lạc - Vô sự",
+          "cauNoi": "Tâm bất động - Thanh thản - An lạc - Vô sự",
           "anhChanDung": "1hQi2W6-NRbc85eOSN75hcoDcjZfc6HWU",
           "anhHoatDong": [
             "1g_HjiAb1O3FyldOhfGaHuuBMmPtPTFwH",
             "1gfDv9FDebDCuhtXdxXXGIb7kycwJtwsA"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 15,
-          "lop": "YT212.01",
+          "maSV": "YT2120111",
           "hoTen": "ĐỖ HỒNG KỲ",
+          "lop": "YT212.01",
           "namSinh": "1957",
           "tinhThanh": "Hà nội",
           "ngheNghiep": "Hưu trí",
@@ -358,19 +371,20 @@
           "triAnTruong": "Tôi xin chân thành tri ân Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng đã tạo điều kiện để chúng tôi hoàn thành khóa học. Tôi biết ơn các thầy cô đã tận tâm giảng dạy, kiên nhẫn sửa từng thao tác trong giờ thực hành và giúp đỡ chúng tôi khi gặp khó khăn. Những bài học về y đức mà tôi sẽ mang theo khi hành nghề là biết lắng nghe người bệnh, cẩn trọng trong từng việc mình làm và luôn đặt sự an toàn của người bệnh lên trước.",
           "triAnDongMon": "Tôi chân thành cảm ơn các bạn đồng môn K01 nói chung và lớp YT212-01 nói riêng đã đồng hành cùng tôi suốt gần hai năm qua. Tôi trân quý những buổi cùng nhau ôn bài, tập thực hành, và nhớ cả những lời động viên giản dị lúc việc học gặp khó khăn. Tôi không quên được mọi sự sẻ chia và giúp đỡ về mọi mặt của chúng ta, nhất là trong 2 kỳ thực tập và thi. Nhờ có mọi người, tôi thấy mình vững lòng hơn trên con đường đã chọn. Sau khi tốt nghiệp, mong chúng ta vẫn giữ liên lạc, chia sẻ kinh nghiệm và giúp nhau tiến bộ trong nghề, như đã từng giúp nhau trong những ngày còn đi học.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi muốn đem những điều đã học vào việc chăm sóc sức khỏe của mình và gia đình. Tôi sẽ tiếp tục học hỏi, rèn tay nghề và hành nghề đúng phạm vi chuyên môn, tuân thủ quy định pháp luật. Tâm nguyện của tôi là kết hợp kiến thức Y học cổ truyền với kinh nghiệm hướng dẫn Tĩnh Khí công Ý thức để giúp mọi người hữu duyên thực hành dưỡng sinh phù hợp, hiểu cơ thể mình hơn và chăm sóc sức khỏe chủ động theo xu hướng cá nhân hóa. Tôi sẵn sàng tham gia vào các chương trình chăm sóc sức khỏe chủ động do GEMS và Viện NC Y học Sự sống tổ chức.",
-          "cauNoiTamDac": "HỌC Y ĐỂ HIỂU THÂN, TU DƯỠNG ĐỂ HIỂU MÌNH, ĐEM ĐIỀU ĐÃ HỌC MÀ TẬN TÂM GIÚP MÌNH, GIÚP NGƯỜI VÀ GIÚP ĐỜI. tận tâm giúp người",
+          "cauNoi": "HỌC Y ĐỂ HIỂU THÂN, TU DƯỠNG ĐỂ HIỂU MÌNH, ĐEM ĐIỀU ĐÃ HỌC MÀ TẬN TÂM GIÚP MÌNH, GIÚP NGƯỜI VÀ GIÚP ĐỜI. tận tâm giúp người",
           "anhChanDung": "1eehbMQdQlDLUvgFDBDscLZh_oq2D5zyb",
           "anhHoatDong": [
             "16a9OCzwURxRvSKpSDmbZXd0055KJ89nx",
             "1qrZbCaU6MavxcQC_AgRJPRc2XlzCIDaA",
             "1KI3BHrK-NACIwDZHwPSWPJN4AWdmapsF"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 16,
-          "lop": "YT312.01",
+          "maSV": "YT3120110",
           "hoTen": "Trần Thị Chinh",
+          "lop": "YT312.01",
           "namSinh": "1985",
           "tinhThanh": "Bắc Ninh",
           "ngheNghiep": "TD",
@@ -381,20 +395,22 @@
           "triAnTruong": "em xin gửi lời biết ơn đến trường CDYTCD cảm ơn các thầy cô đã tận tâm hương dẫn giảng dạy không chỉ kiến thức còn trao truyền cảm hứng yêu nghề - tiếp nối những giá trị và cả tình yêu với nghề.",
           "triAnDongMon": "chắc chắn rằng có duyên chúng ta mới được hội tụ gặp gỡ nhau ngay tại k01 này em rất trân trọng từng nhân duyên chúng ta gặp nhau, em cầu chúc cho tất cả mọi người luôn mạnh khỏe và nuôi dưỡng tình yêu với nghề đạt được những mục tiêu và ước nguyện đúng như những nguyện ban đầu mà các cô chú anh chị bước chân vào lớp học từ những ngày tiên. nguyện yêu thương và biết ơn tất cả!",
           "tamNguyen": "em mong muốn biến những gì được học không chỉ nằm trên sách vở mà nó sẽ trở thành ứng dụng trong thực tiễn để giúp được cho bản thân, gia đình, và cộng đồng.",
-          "cauNoiTamDac": "một hành trình học tập khép lại là một hành trình phụng sự và lan tỏa yêu thương được bắt đầu. bởi tôi tin rằng sống là để học hỏi, trưởng thành và trao đi những giá trị tốt đẹp cho cuộc đời",
+          "cauNoi": "một hành trình học tập khép lại là một hành trình phụng sự và lan tỏa yêu thương được bắt đầu. bởi tôi tin rằng sống là để học hỏi, trưởng thành và trao đi những giá trị tốt đẹp cho cuộc đời",
           "anhChanDung": "18zZcLBwVn3lJZnnye6WW8ss8kTPGynve",
           "anhHoatDong": [
             "1R87krtYrx7EjGVqEYpO0cawkjzEvrwy0",
             "1RQRnH6nBitaWak60J9pd0OeJ3zROjF-N",
             "19KZR-QVvTVevBshXe9nNNWj4MzA2OPff",
-            "1BnXhRwafvVhON-pWmJyiIbwmW9nYG6n9"
+            "1BnXhRwafvVhON-pWmJyiIbwmW9nYG6n9",
+            "1BJ24VDcMssxcQ8FttIH_BvukWy1BmyVH"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 17,
-          "lop": "YT212.01",
+          "maSV": "YT2120108",
           "hoTen": "Lưu Thu Huế",
+          "lop": "YT212.01",
           "namSinh": "1982",
           "tinhThanh": "Phú Thọ",
           "ngheNghiep": "Tự do",
@@ -405,18 +421,19 @@
           "triAnTruong": "Cảm ơn Thầy Cô đã truyền đạt kiến thức cho Chúng Em.",
           "triAnDongMon": "Cảm ơn các ACE đã là một phần trong hành trình nhiều niềm vui của Em.",
           "tamNguyen": "Tôi sẽ dùng những gì đã học được để chăm sóc sức khỏe bản thân và gia đình.",
-          "cauNoiTamDac": "Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
+          "cauNoi": "Tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
           "anhChanDung": "1EWxNNJSR8FqvNY_fRaYM5V2d51dn4n78",
           "anhHoatDong": [
             "1lzS4mxJ3qr1gG-OWFNgAQYGAkGbQ-K8E",
             "1puTmbwAAYPFJ7IgpDNOJtEobTFjiVZgj"
           ],
-          "videoId": "1d58nthrUIFIqTQPx8FfrFXSaEb4I6R6-"
+          "videoLink": "https://drive.google.com/file/d/1d58nthrUIFIqTQPx8FfrFXSaEb4I6R6-/view"
         },
         {
           "stt": 18,
-          "lop": "YT312.02",
+          "maSV": "YT3120229",
           "hoTen": "NGUYỄN THỊ THÚY",
+          "lop": "YT312.02",
           "namSinh": "1980",
           "tinhThanh": "Hồ Chí Minh",
           "ngheNghiep": "Kinh doanh tự do",
@@ -427,21 +444,23 @@
           "triAnTruong": "B ơn Ban lãnh đạo Trường Cao đẳng y dược cộng đồng cùng các thầy cô bộ môn đầy tâm huyết đã luôn dạy, hướng dẫn thực hành tận tâm, tạo mọi điều kiện để chúng em/ K01 học tập và hoàn thành tốt khoá học. Xin hứa sẽ khắc cốt ghi tâm về y đức để phụng sự nhân sinh.",
           "triAnDongMon": "Biết ơn các bạn đồng môn. Thúy hạnh phúc khi được là thành viên K01 thật đặc biệt của chúng ta. Biết ơn team đã cùng học, cùng ôn, cùng làm bài thật đoàn kết và yêu thương nhau để cùng xinh tươi về đích. Love u all 😘",
           "tamNguyen": "Sau khi tốt nghiệp, mình sẽ vận dụng những kiến thức học được để áp dụng vào đời sống, chăm sóc bản thân, gia đình và lan toả những thông điệp giá trị đến cộng đồng. Mình sẽ tham gia đồng hành và không ngừng trau dồi kiến thức, kỹ năng cho các hoạt động chăm sóc sức khoẻ cộng đồng.",
-          "cauNoiTamDac": "Học để hiểu, hiểu để thương, thương để phụng sự",
+          "cauNoi": "Học để hiểu, hiểu để thương, thương để phụng sự",
           "anhChanDung": "1BoIdR8x74DYrpGB7ww9RCfzR9IJviOau",
           "anhHoatDong": [
             "1ep5qmscWa1rBKtmNKuLFO1Ji57nzWJ2Y",
             "1ernWHVOTQCrb6wzqFtia16IETafT3TPn",
             "1EFE9p3aoJTGdkasbdIVuO_oNJeiSHBnR",
-            "1QQJKOc74qQNeVXl0_eoD73BHkTYEZEue"
+            "1QQJKOc74qQNeVXl0_eoD73BHkTYEZEue",
+            "15uqw6ZUHgtUdbWOHkz2XqL0m-n7Ehk9i"
           ],
-          "videoId": "11cJerb43c4aIbtvnKlbCQK4SgVgBpTmF"
+          "videoLink": "https://drive.google.com/file/d/11cJerb43c4aIbtvnKlbCQK4SgVgBpTmF/view"
         },
         {
           "stt": 19,
-          "lop": "YT312.02",
+          "maSV": "YT3120203",
           "hoTen": "Nguyễn Đình Lợi",
-          "namSinh": "",
+          "lop": "YT312.02",
+          "namSinh": "1982",
           "tinhThanh": "Khánh Hòa",
           "ngheNghiep": "Kinh doanh",
           "coDuyen": "Tôi biết đến chương trình học bổng qua sự giới thiệu và chia sẻ của những người  bạn quan tâm đến Y học cổ truyền. Với niềm đam mê YHCT tôi mong muốn được học tập bài bản, hệ thống hóa kiến thức và nâng cao kỹ năng chuyên môn. Vì vậy, tôi quyết định đăng ký khóa học với mong muốn vận dụng hiệu quả kiến thức đã học vào chăm sóc sức khỏe cho bản thân, gia đình và hỗ trợ người bệnh.",
@@ -451,18 +470,19 @@
           "triAnTruong": "Tôi xin trân trọng cảm ơn Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể thầy cô giáo đã tận tâm giảng dạy, truyền đạt kiến thức và hướng dẫn thực hành trong suốt khóa học. Thầy cô không chỉ giúp tôi nâng cao chuyên môn mà còn truyền dạy những bài học quý báu về y đức, trách nhiệm và sự tận tâm với người bệnh. Kính chúc nhà trường và quý thầy cô luôn mạnh khỏe, thành công.",
           "triAnDongMon": "Tôi chân thành cảm ơn các bạn đồng môn và những người đã luôn đồng hành, động viên, chia sẻ kiến thức và hỗ trợ tôi trong suốt khóa học. Chính tình bạn, tinh thần đoàn kết và sự giúp đỡ lẫn nhau đã giúp chúng ta vượt qua khó khăn, hoàn thành tốt chặng đường học tập. Mong rằng sau khi tốt nghiệp, chúng ta vẫn tiếp tục giữ liên lạc, cùng chia sẻ kinh nghiệm và hỗ trợ nhau trong công việc cũng như cuộc sống.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi sẽ vận dụng kiến thức Y học cổ truyền để chăm sóc sức khỏe cho bản thân, gia đình và hỗ trợ người bệnh. Tôi tiếp tục học tập, nâng cao chuyên môn, kết hợp kiến thức đã học với kinh nghiệm châm cứu thực tế. Tâm nguyện của tôi là hành nghề đúng quy định, giữ gìn y đức, tận tâm với người bệnh và tích cực tham gia các hoạt động tư vấn, chăm sóc sức khỏe cộng đồng",
-          "cauNoiTamDac": "“Lấy y đức làm nền, lấy chuyên môn làm sức mạnh, lấy sức khỏe người bệnh làm mục tiêu.”",
+          "cauNoi": "“Lấy y đức làm nền, lấy chuyên môn làm sức mạnh, lấy sức khỏe người bệnh làm mục tiêu.”",
           "anhChanDung": "1FRP1xzWB6HRj9-fgw1ORnzuY9e6erlwz",
           "anhHoatDong": [
             "16k0iH5CahLcpbL5x30UFO0DeVKSGx-AZ",
             "1thKa8cpYSTn-Y1cMS4l5aGsUvBDCe0L7"
           ],
-          "videoId": "1yI6Vh0P6AFN8CfNbFNZf437vbct5KmjI"
+          "videoLink": "https://drive.google.com/file/d/1yI6Vh0P6AFN8CfNbFNZf437vbct5KmjI/view"
         },
         {
           "stt": 20,
-          "lop": "YT312.01",
+          "maSV": "YT3120101",
           "hoTen": "Nguyễn Thị Xuân Anh",
+          "lop": "YT312.01",
           "namSinh": "1980",
           "tinhThanh": "Đắk Lắk",
           "ngheNghiep": "Công chức nhà nước",
@@ -473,20 +493,22 @@
           "triAnTruong": "Em cũng xin gửi lời biết ơn đến quý thầy cô trường Cao đẳng y dược cộng đồng đã luôn nhiệt tâm trao truyền những kiến thức quý báu đến chúng em, tạo mọi điều kiện để chúng em có được các đợt thực hành đầy ý nghĩa",
           "triAnDongMon": "Nhân đây tôi cũng xin gửi lời cảm ơn đến các cô bacs anh chị là những bạn cùng đồng hành học tập đã luôn hỗ trợ nhau trong suốt quá trình học tập, online cũng như offline, tôi với cùng yêu quý các bạn, mỗi người mỗi vẻ tôi không bao giờ quên ký ức này.",
           "tamNguyen": "Sau khi tốt nghiệp tôi tiếp tục học tập để nâng cao chuyên môn để tham gia các hoạt động chăm sóc sức khỏe cộng đồng",
-          "cauNoiTamDac": "Lấy tâm làm gốc, lấy đức làm nền lấy tri thức để giúp đời",
+          "cauNoi": "Lấy tâm làm gốc, lấy đức làm nền lấy tri thức để giúp đời",
           "anhChanDung": "1SQhmsLe0uSOxh9ztEwtojuix3fX6zbM3",
           "anhHoatDong": [
             "11ZdYAtE4k9BoXUCYTUo59ULb-Lsh-r6T",
             "1rsgVY642S1YlKgT1K732jjWg9FmvD38f",
             "1xA7ZH9iPMg2RCLw2ANvzd7hBkEB0rugo",
-            "1yt_dXjRqFEQY928muEZ0FFAe0nBYqq6q"
+            "1yt_dXjRqFEQY928muEZ0FFAe0nBYqq6q",
+            "1PFkD1-0ruyt9QVajvGFhvhayyU8uex40"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 21,
-          "lop": "YT312.01",
+          "maSV": "YT3120120",
           "hoTen": "Nguyễn Thị Mỹ Hạnh",
+          "lop": "YT312.01",
           "namSinh": "1960",
           "tinhThanh": "Tp. HCM",
           "ngheNghiep": "Nghỉ hưu",
@@ -497,20 +519,22 @@
           "triAnTruong": "Tôi xin chân thành cảm ơn Ban lãnh đạo Nhà trường cùng toàn thể quý thầy cô đã tận tâm giảng dạy, truyền đạt kiến thức, hướng dẫn thực hành và đồng hành cùng chúng tôi trong suốt khóa học. Mỗi bài giảng không chỉ mang đến tri thức chuyên môn mà còn giúp chúng tôi hiểu hơn về y đức, trách nhiệm và lòng nhân ái của người làm công tác chăm sóc sức khỏe. Kính chúc quý thầy cô luôn mạnh khỏe, an vui và tiếp tục truyền lửa cho những thế hệ học trò.",
           "triAnDongMon": "Xin cảm ơn tất cả anh chị em K01, đã cùng nhau tạo nên một hành trình học tập thật đẹp. Cảm ơn những chia sẻ, động viên, giúp đỡ và cả những khoảnh khắc vui buồn chúng ta đã cùng trải qua. Đặc biệt, tôi xin tri ân bạn Lê Tần Chiêu, người đã nhiệt tình cùng tôi vượt chặng đường dài từ Nam ra Bắc, nhiều lần dìu đỡ, thậm chí cõng tôi đến lớp học, thực hành và thi. Sự quan tâm và sẻ chia ấy là tình bạn quý giá mà tôi sẽ luôn ghi nhớ. Dù sau tốt nghiệp mỗi người có một hướng đi riêng, mong rằng tình đồng môn vẫn luôn được gìn giữ, để chúng ta tiếp tục kết nối, học hỏi, hỗ trợ nhau và cùng lan tỏa những giá trị tốt đẹp của YHCT đến cộng đồng.",
           "tamNguyen": "Sau tốt nghiệp, tôi mong muốn tiếp tục học tập, củng cố kiến thức và nâng cao hiểu biết về YHCT để vận dụng phù hợp trong việc chăm sóc sức khỏe bản thân và gia đình. Tôi cũng mong được chia sẻ những kiến thức chăm sóc sức khỏe có cơ sở khoa học, đúng phạm vi chuyên môn, đúng quy trình và quy định pháp luật; góp phần nâng cao nhận thức cộng đồng về chủ động chăm sóc và bảo vệ sức khỏe. Tôi tin rằng học tập là hành trình suốt đời và phụng sự cần bắt đầu từ những việc làm đúng đắn, thiết thực.",
-          "cauNoiTamDac": "Thân khỏe – Tâm an – Trí sáng – Linh hồn phát triển – Phước tròn đầy. Đó là thông điệp tôi tâm đắc từ những bài học thường thức chăm sóc sức khỏe của thầy Thái Nhân Sâm. Tôi mong muốn tiếp tục học tập, rèn luyện để hoàn thiện bản thân, sống khỏe mạnh, an vui, sáng suốt và biết yêu thương, sẻ chia. Học để hiểu, hiểu để thương, thương để phụng sự. Mong rằng hành trình K01 sẽ không dừng lại ở ngày tốt nghiệp mà tiếp tục nở hoa bằng tri thức, tình yêu thương và những giá trị tốt đẹp được lan tỏa đến cộng đồng.",
+          "cauNoi": "Thân khỏe – Tâm an – Trí sáng – Linh hồn phát triển – Phước tròn đầy. Đó là thông điệp tôi tâm đắc từ những bài học thường thức chăm sóc sức khỏe của thầy Thái Nhân Sâm. Tôi mong muốn tiếp tục học tập, rèn luyện để hoàn thiện bản thân, sống khỏe mạnh, an vui, sáng suốt và biết yêu thương, sẻ chia. Học để hiểu, hiểu để thương, thương để phụng sự. Mong rằng hành trình K01 sẽ không dừng lại ở ngày tốt nghiệp mà tiếp tục nở hoa bằng tri thức, tình yêu thương và những giá trị tốt đẹp được lan tỏa đến cộng đồng.",
           "anhChanDung": "1R2uDODbLjhm5UOQwVoYVF711JDYPZYQi",
           "anhHoatDong": [
             "11wUd46KGk2W-Abn-LSUuLf7-L29iQnk4",
             "1tHjk-YY3VpKgqwAAmk-McsG9T3HiF5rt",
             "1ovf5e1OXX6w0yDie_0lvpv5W1cIDQ7yT",
-            "195pAhA2FxRi7zLHqUZtF4NhkLI8IcNw7"
+            "195pAhA2FxRi7zLHqUZtF4NhkLI8IcNw7",
+            "1F6iUp0znarie2ksbyRt9RH9SP-Yac_pz"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 22,
-          "lop": "YT312.01",
+          "maSV": "YT3120109",
           "hoTen": "LÊ TẦN CHIÊU",
+          "lop": "YT312.01",
           "namSinh": "1987",
           "tinhThanh": "Hồ Chí Minh",
           "ngheNghiep": "Tư vấn di trú",
@@ -521,20 +545,22 @@
           "triAnTruong": "Trân trọng biết ơn quý thầy cô, BGH, Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng thật nhiều",
           "triAnDongMon": "Trân trọng biết ơn Tất cả thành viên lớp YSHHCT K01 - Đã cho tôi một hành trình hạnh phúc, yêu thương và rực rỡ vô cùng ạ! Biết ơn thật nhiều! Mãi yêu K01!",
           "tamNguyen": "Chăm sóc bản thân, gia đình và phụng sự cộng đồng, xã hội!",
-          "cauNoiTamDac": "Luôn học tập-nâng cao chuyên môn để trở thành người thầy thuốc có đủ Phẩm chất \"Y LÝ-Y ĐỨC-Y ĐẠO\"",
+          "cauNoi": "Luôn học tập-nâng cao chuyên môn để trở thành người thầy thuốc có đủ Phẩm chất \"Y LÝ-Y ĐỨC-Y ĐẠO\"",
           "anhChanDung": "1LMDYhaKdGBRWiYPa8YEdUdJluuH-bWin",
           "anhHoatDong": [
             "1n5tHqMlh_Tq4zW9KN-iyIFMWpfypAzcd",
             "1ANMpXQ9od4t4oZshE9ke4Bgea3jcecOk",
             "16lYDT7l_bgX1w6Ab3y0gAHCEJwMgsObA",
-            "1-094hdZN3vW_PW5bI4MA-PfcLKXhyF3v"
+            "1-094hdZN3vW_PW5bI4MA-PfcLKXhyF3v",
+            "1GO7rp2xwRSsvdxR1fngBf6JqyGTCqQgt"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 23,
-          "lop": "YT212.01",
+          "maSV": "YT2120117",
           "hoTen": "Lê Minh Quân",
+          "lop": "YT212.01",
           "namSinh": "1988",
           "tinhThanh": "Lâm Đồng",
           "ngheNghiep": "Nông nghiệp",
@@ -545,7 +571,7 @@
           "triAnTruong": "E xin gởi lời trân trọng biết ơn đến các thầy cô trường cao đẳng y dược cộng đồng đã dụng tâm giảng dạy và tạo mọi điều kiện tốt nhất cho quá trình học tập và thi cử , ăn ở của e cũng như mọi người trong lớp tại trường.cảm ơn những chia sẽ hết lòng của thầy cô về y đức, về chuyên môn . E gởi lời chúc sức khoẻ và tốt đẹp nhất đến thầy cô và nhà trường.",
           "triAnDongMon": "Cảm ơn tất cả thành viên lớp K01. 2 năm gắn bó , từ những người xa lạ khắp mọi miền tổ quốc bỗng chốc biến thành người thân, cùng học tập, cùng sẽ chia, cùng vượt qua những khó khăn và cùng dìu dắt nhau bước tiếp. E rất mong cả gia đình K01 sẽ tiếp tục đoàn kết và kết nối, hỗ trợ nhau hơn nữa để cùng xây dựng một tập thể vững mạnh. Tiến xã và tràn đầy yêu thương. E luôn lưu giữ mãi mọi khoảnh khắc cùng thành viên K01 trong trái tim mình❤️❤️",
           "tamNguyen": "E sẽ tiếp tục học tập và nâng cao chuyên môn. Sống đúng với y đạo, y đức của người làm y. Trong khả năng của bản thân, sẳn sàng phục vụ và chăm sóc sức khoẻ cộng đồng.",
-          "cauNoiTamDac": "Tốt nghiệp không phải là điểm kết thúc mà là khởi đầu của 1 hành trình mới. Nghề y học phải là nghề mưu sinh mà là sứ mệnh cứu sinh. Y đạo- Y đức không phải là quan niệm, một cách nghĩ mà là một sự lựa chọn., 1 hành trình sống theo đuổi đến trọn đời.",
+          "cauNoi": "Tốt nghiệp không phải là điểm kết thúc mà là khởi đầu của 1 hành trình mới. Nghề y học phải là nghề mưu sinh mà là sứ mệnh cứu sinh. Y đạo- Y đức không phải là quan niệm, một cách nghĩ mà là một sự lựa chọn., 1 hành trình sống theo đuổi đến trọn đời.",
           "anhChanDung": "1Nr6U_sGV4bvzlWJwLlxcCF0vGibw3mci",
           "anhHoatDong": [
             "1KFMMAxMJhbmfO4RW3aYm08HPZcSv2dI7",
@@ -553,12 +579,13 @@
             "1WkYMOC99EHVdtFhzabAS320d01sUod05",
             "1dvKL92VVX9DZEhk7390uSlaQyYdCpJee"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 24,
-          "lop": "YT312.02",
+          "maSV": "YT3120230",
           "hoTen": "Nguyễn Diệu Thúy",
+          "lop": "YT312.02",
           "namSinh": "1984",
           "tinhThanh": "Phú Thọ",
           "ngheNghiep": "Công chức UBND xã",
@@ -569,43 +596,46 @@
           "triAnTruong": "Em vô cùng biết ơn Ban lãnh đạo Trường Cao đẳng Y dược cộng đồng và các thầy cô giáo đã nhiệt tâm truyền dạy tri thức y học, hướng dẫn thực hành và tạo mọi điều kiện hỗ trợ thuận lợi nhất cho chúng em hoàn thành trọn vẹn khoá học.",
           "triAnDongMon": "Cảm ơn tất cả các anh chị học viên K01 đã nỗ lực, cố gắng học tập, đồng hành cùng nhau trong hành trình ý nghĩa này. Mỗi anh chị thực sự đã là một chiến binh vượt qua vô vàn những khó khăn, thách thức, trở ngại để toàn thể khoá K01 cùng nhau hoàn thành hành trình học tập ý nghĩa và tiếp tục là cánh tay nối dài của Gems trao giá trị tới cộng đồng.",
           "tamNguyen": "Em mong muốn được cùng Gems phát triển các Trung tâm Chăm sóc sức khoẻ cộng đồng để giúp cho chính những người thân yêu và cộng đồng nơi mình sinh sống được cải thiện, chăm sóc sức khoẻ. Em mong muốn được học tập thêm nhiều những level chuyên sâu của Viện Y học sự sống.",
-          "cauNoiTamDac": "Có hiểu mới có thương. Hiểu sâu, thương lớn.",
+          "cauNoi": "Có hiểu mới có thương. Hiểu sâu, thương lớn.",
           "anhChanDung": "1k_YR7hls9EZxK4L20w98Og1N9iVsRih6",
           "anhHoatDong": [
             "1E7M-VSrD2Blz3IQ9jT_c3pLU4BAoupQp",
             "13VzB3uGHRUUkAR0nAa8wc_xH6Qd9zgw-",
             "12Q7LRtuf4JzHvdNU5iDdl1oYHaNdKAy0",
-            "1uMGs1EP8lfGF-1XV5QRsuc77qJjYGd4Z"
+            "1uMGs1EP8lfGF-1XV5QRsuc77qJjYGd4Z",
+            "1aggsKspS-a93kYOFsGnMeH1nbylRa8UD"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 25,
-          "lop": "YT312.01",
+          "maSV": "YT3120123",
           "hoTen": "Vũ Thị Lệ Hằng",
+          "lop": "YT312.01",
           "namSinh": "1969",
           "tinhThanh": "Kon Tum",
           "ngheNghiep": "Nghỉ hưu",
           "coDuyen": "Ban đầu, mình chỉ mong có kiến thức đông y để cải thiện sức khỏe bản thân và gia đình. Bởi cơ thể mình có nhiều bất ổn, và mình luôn ước được khỏe mạnh để chăm sóc, giúp đỡ thêm nhiều người. Rồi như một nhân duyên lành, mình gặp chương trình học bổng Y sĩ Y học cổ truyền do thầy Trần Tịnh Nguyên - Tập đoàn Gems trao tặng. Cánh cửa ấy mở ra một hành trình mới – vừa học, vừa sống, vừa gieo hạt mầm yêu thương cho cộng đồng.Từ đó, mình gắn bó và càng ngày càng yêu thương Gems hơn, không chỉ vì nguồn nước quý giá, mà còn vì giá trị sống mà Gems mang lại: sức khỏe - tri thức - niềm tin và biết ơn.",
-          "camXuc": "Tôi biết đến chương trình học bổng Y sĩ Y học cổ truyền của Gems thông qua tổ chức WIT.\nThực ra, tình yêu với Đông y đã nhen nhóm trong tôi từ rất lâu. Ngày trước, tôi may mắn được Ba chỉ dạy những bài thuốc dân gian, những kinh nghiệm quý báu để chăm sóc và hỗ trợ chữa lành cho Ba Mẹ và chị gái.\nChính những trải nghiệm ấy đã gieo trong tôi niềm yêu thích và sự trân trọng đối với nền Y học cổ truyền dân tộc.\nVì vậy, khi biết Gems có chương trình trao học bổng đào tạo Y sĩ YHCT, tôi đã đăng ký ngay, không chút đắn đo. Với tôi, đây không chỉ là cơ hội được học tập, mà còn là cơ hội để tiếp nối những điều Ba từng truyền dạy, bồi đắp kiến thức một cách bài bản và nuôi dưỡng ước mong có thể giúp ích cho nhiều người hơn trên hành trình chăm sóc sức khỏe cộng đồng.\nTôi trân trọng và biết ơn cơ hội học tập quý giá này!",
-          "dieuQuyGia": "Điều quý giá nhất tôi nhận được không chỉ là kiến thức về Y học cổ truyền, mà còn là sự thay đổi trong nhận thức về sức khỏe và trách nhiệm chăm sóc bản thân, gia đình, cộng đồng. Khóa học giúp tôi hiểu hơn về giá trị của nền y học dân tộc, biết trân trọng những phương pháp chăm sóc sức khỏe tự nhiên và có thêm động lực để học hỏi, thực hành.\nĐặc biệt, tôi tìm thấy ở tập thể lớp và đại gia đình Gems một tình cảm thật đẹp – tình thân như gia đình, nơi có sự yêu thương, sẻ chia và đồng hành vô điều kiện. Đó là món quà tinh thần vô cùng quý giá mà tôi luôn trân trọng và biết ơn.",
+          "camXuc": "Tôi biết đến chương trình học bổng Y sĩ Y học cổ truyền của Gems thông qua tổ chức WIT.\n\nThực ra, tình yêu với Đông y đã nhen nhóm trong tôi từ rất lâu. Ngày trước, tôi may mắn được Ba chỉ dạy những bài thuốc dân gian, những kinh nghiệm quý báu để chăm sóc và hỗ trợ chữa lành cho Ba Mẹ và chị gái.\n\nChính những trải nghiệm ấy đã gieo trong tôi niềm yêu thích và sự trân trọng đối với nền Y học cổ truyền dân tộc.\n\nVì vậy, khi biết Gems có chương trình trao học bổng đào tạo Y sĩ YHCT, tôi đã đăng ký ngay, không chút đắn đo. Với tôi, đây không chỉ là cơ hội được học tập, mà còn là cơ hội để tiếp nối những điều Ba từng truyền dạy, bồi đắp kiến thức một cách bài bản và nuôi dưỡng ước mong có thể giúp ích cho nhiều người hơn trên hành trình chăm sóc sức khỏe cộng đồng.\n\nTôi trân trọng và biết ơn cơ hội học tập quý giá này!",
+          "dieuQuyGia": "Điều quý giá nhất tôi nhận được không chỉ là kiến thức về Y học cổ truyền, mà còn là sự thay đổi trong nhận thức về sức khỏe và trách nhiệm chăm sóc bản thân, gia đình, cộng đồng. Khóa học giúp tôi hiểu hơn về giá trị của nền y học dân tộc, biết trân trọng những phương pháp chăm sóc sức khỏe tự nhiên và có thêm động lực để học hỏi, thực hành.\n\nĐặc biệt, tôi tìm thấy ở tập thể lớp và đại gia đình Gems một tình cảm thật đẹp – tình thân như gia đình, nơi có sự yêu thương, sẻ chia và đồng hành vô điều kiện. Đó là món quà tinh thần vô cùng quý giá mà tôi luôn trân trọng và biết ơn.",
           "triAnGems": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Tập đoàn GEMS, đặc biệt là thầy Trần Tịnh Nguyên, đã trao tặng cơ hội học tập vô cùng quý giá này. Học bổng toàn phần không chỉ mở ra cánh cửa tri thức, giúp tôi thực hiện ước mơ theo đuổi Y học cổ truyền, mà còn gieo trong tôi niềm tin và khát vọng được phụng sự cộng đồng. Mong rằng GEMS sẽ tiếp tục lan tỏa hành trình yêu thương, trao tri thức và gieo những hạt mầm sức khỏe đến thật nhiều người. Tôi luôn trân trọng và biết ơn!",
           "triAnTruong": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô đã tận tâm giảng dạy, truyền trao kiến thức và hướng dẫn chúng tôi bằng tất cả tâm huyết. Không chỉ dạy kiến thức chuyên môn, thầy cô còn giúp chúng tôi hiểu sâu sắc hơn về y đức, lòng nhân ái và trách nhiệm của người làm nghề y. Tôi biết ơn những bài học, sự tận tình và yêu thương mà thầy cô đã dành cho chúng tôi. Kính chúc quý thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục gieo thật nhiều hạt mầm tri thức!",
           "triAnDongMon": "Tôi biết ơn vì trên hành trình học tập này đã được gặp gỡ những người bạn đồng môn tuyệt vời. Cảm ơn mọi người vì đã luôn sẻ chia, động viên, hỗ trợ và cùng nhau vượt qua những khó khăn trong học tập. Điều quý giá nhất là chúng ta không chỉ có chung một hành trình tri thức mà còn có chung tình yêu thương và mong muốn trao đi những giá trị tốt đẹp. Mong rằng dù sau này mỗi người một phương trời, tình thân của đại gia đình lớp mình vẫn luôn bền chặt, cùng nhau học hỏi, trưởng thành và lan tỏa yêu thương!",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn tiếp tục học tập, trau dồi kiến thức và nâng cao chuyên môn để có thể chăm sóc sức khỏe bản thân, gia đình một cách khoa học, an toàn. Tôi cũng mong được vận dụng những điều đã học vào các hoạt động chia sẻ kiến thức, nâng cao nhận thức và chăm sóc sức khỏe cộng đồng trong phạm vi phù hợp với chuyên môn và quy định pháp luật. Tâm nguyện lớn nhất của tôi là dùng tri thức, lòng yêu thương và sự biết ơn để góp phần mang lại sức khỏe, niềm vui và những giá trị tốt đẹp cho mọi người.",
-          "cauNoiTamDac": "“Lấy yêu thương làm gốc, lấy tri thức làm hành trang, lấy phụng sự làm tâm nguyện và biết ơn làm lẽ sống.”",
+          "cauNoi": "“Lấy yêu thương làm gốc, lấy tri thức làm hành trang, lấy phụng sự làm tâm nguyện và biết ơn làm lẽ sống.”",
           "anhChanDung": "1fy7BqNda3lCi76Ni-uK6I-AQsRNeZyiF",
           "anhHoatDong": [
             "1f3uffooeTgRJmw1oKdNEioclViakQQst",
             "1t_np4tv4bgez-qo1_se8tAb2GawHpqBG",
             "1L3jSs_ULL9_g1ukP4DIQ5QifEEmIEWVm"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 26,
-          "lop": "YT212.01",
+          "maSV": "YT2120101",
           "hoTen": "Chử Văn An",
+          "lop": "YT212.01",
           "namSinh": "1994",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Y sĩ YHCT",
@@ -616,18 +646,19 @@
           "triAnTruong": "Tôi xin gửi lời tri ân chân thành và sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể các thầy cô. Cảm ơn thầy cô đã tận tâm truyền dạy kiến thức, kinh nghiệm và vun đắp cho chúng tôi tình yêu đối với nghề y. Những bài học về y thuật và y đức sẽ là hành trang quý giá theo tôi suốt chặng đường hành y sau này. Tôi mong rằng mình có thể đền đáp công ơn ấy bằng việc trở thành một người thầy thuốc có tâm, có trách nhiệm và luôn hết lòng vì người bệnh.",
           "triAnDongMon": "Tôi biết ơn những người bạn đồng môn và những người đã luôn đồng hành, sẻ chia, động viên tôi trong suốt gần hai năm học tập. Mỗi người đều là một nhân duyên đáng quý, góp phần làm nên những kỷ niệm đẹp trong hành trình này. Mong rằng tốt nghiệp không phải là điểm kết thúc, mà là khởi đầu cho một chặng đường mới. Dù sau này mỗi người có một hướng đi riêng, chúng ta vẫn giữ được tình cảm, tiếp tục học hỏi, hỗ trợ nhau và cùng lan tỏa những giá trị tốt đẹp của nghề y.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn tiếp tục học tập, trau dồi y thuật, tu dưỡng y đức và hành nghề đúng quy định pháp luật. Tâm nguyện của tôi không chỉ là giúp người bệnh khỏi bệnh, mà còn giúp họ hiểu về sức khỏe, biết cách chăm sóc thân tâm để sống khỏe mạnh, an lạc và tự chủ hơn. Tôi mong dành cuộc đời mình cho việc hành y và chia sẻ tri thức, lấy lương tâm và trách nhiệm làm nền tảng, lấy sức khỏe và hạnh phúc của người bệnh làm mục tiêu.",
-          "cauNoiTamDac": "Lấy y thuật để chữa bệnh, lấy y đức để giúp người, lấy trí tuệ và lòng từ bi làm ngọn đèn soi sáng hành trình phụng sự cuộc đời.",
+          "cauNoi": "Lấy y thuật để chữa bệnh, lấy y đức để giúp người, lấy trí tuệ và lòng từ bi làm ngọn đèn soi sáng hành trình phụng sự cuộc đời.",
           "anhChanDung": "1Z3r19gmOjXuFr50uJw8I9PBw4DnS-cwQ",
           "anhHoatDong": [
             "18cEYg53NjW3vv7PQ0mI9jR2qMOYFTXxT",
             "15-4quXGUyVq6Vh1IOtLFuFkz5ENhfdSg"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 27,
-          "lop": "YT312.02",
+          "maSV": "YT3120232",
           "hoTen": "Nguyễn Thị Thư",
+          "lop": "YT312.02",
           "namSinh": "1972",
           "tinhThanh": "Đà Nẵng",
           "ngheNghiep": "Tu sĩ",
@@ -638,19 +669,20 @@
           "triAnTruong": "Tôi xin gửi lời tri ân sâu sắc đến Ban Lãnh Đạo Trường Cao Đẳng Y Dược Cộng Đồng và các Thầy Cô đã tận tâm giảng dạy, trao truyền kiến thức, Thầy cô đã hướng dẫn từng chút một cho từng học viên thực hành và thực tập. Mỗi môn học đều là những giá trị thực tiễn để học viên vun bồi kiến thức và y đức mà mỗi học viên y sĩ y học cổ truyền cần phải có.",
           "triAnDongMon": "Mỗi kỳ thi là lại được gặp mặt và sống chung trong ký túc xá. Tôi được các bạn đồng giúp đỡ rất nhiều. Từ tài liệu ôn thi, chữa bệnh và tôi cũng học được rất nhiều kiến thức từ bạn bè. Được ăn cùng nhau, ngủ cùng nhau, hoạt động trải nghiệm cùng nhau. Tôi muốn gửi lời cảm ơn đến tất cả những người bạn đồng môn đã cho tôi những tri thức và những tình cảm tuyệt vời này. Tôi rất mong mình mãi gắn kết và đồng hành cùng nhau trong suốt chặng đường đời còn lại.❤️❤️",
           "tamNguyen": "Sau khi tốt nghiệp, tôi rất mong muốn được tiếp tục học hỏi và mong muốn được nâng cao tay nghề, được tham gia các hoạt động chăm sóc sức khỏe chủ động cho bản thân và cộng đồng",
-          "cauNoiTamDac": "\"Lấy tri thức để khai sáng, lấy tâm đức để dẫn đường, lấy yêu thương để kết nối và lấy cống hiến để làm đẹp cho cuộc đời.” 🌷",
+          "cauNoi": "\"Lấy tri thức để khai sáng, lấy tâm đức để dẫn đường, lấy yêu thương để kết nối và lấy cống hiến để làm đẹp cho cuộc đời.” 🌷",
           "anhChanDung": "1hMsO8zUjE135BYWlK3PHSrYWWR9C6bHS",
           "anhHoatDong": [
             "1lbEfXeG-coihcHw-Hr4sNFDNzo3viU1H",
             "1FR9TImVIStYr2Ovh3hOAJqM_osci1-Z_"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 28,
-          "lop": "YT312.02",
+          "maSV": "YT3120233",
           "hoTen": "Mai Thị Tiếp",
-          "namSinh": "",
+          "lop": "YT312.02",
+          "namSinh": "1985",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Tự do",
           "coDuyen": "Thực hiện hoá ước mơ tuổi trẻ cưa hoàn thành. Đi theo con đường mà bố đã không thể tiếp tục hành trình vì cuộc sống mưu sinh.",
@@ -660,18 +692,19 @@
           "triAnTruong": "Cảm ơn ban giáo hiệu nhà trường và các thầy cô đồng hành giúp tôi hoàn thanh khoá học được thuận lợi",
           "triAnDongMon": "Cảm ơn những người bạn đồng moin đã hỗ trợ rất nhiều trong việc ăn uống đi lại trong thời gian tôi về trường thực tập.",
           "tamNguyen": "Được học thêm kiến thức chuyên môn và thực hành kiến thức đã được học để giúp được nhiều người có cuộc sống an vui hơn",
-          "cauNoiTamDac": "Cho đi là còn mãi",
+          "cauNoi": "Cho đi là còn mãi",
           "anhChanDung": "14r9uPsN_0Sj52Nj476GzPw5Wv4w5tkhT",
           "anhHoatDong": [
             "10u2DgADK0DMJIBu0G-V0sI7LLUHpwwKw",
             "1pYMoN4ruV0si78tKyQ_Bo_gAnw-cnetk"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 29,
-          "lop": "YT312.01",
+          "maSV": "YT3120104",
           "hoTen": "Bùi Thị Ánh",
+          "lop": "YT312.01",
           "namSinh": "1988",
           "tinhThanh": "Hưng Yên ( Thái Bình cũ)",
           "ngheNghiep": "Nhân viên văn phòng",
@@ -682,7 +715,7 @@
           "triAnTruong": "Tri ân ban lãnh đạo trường Cao Đẳng Y Dược Cộng Đồng cùng quý thầy cô đã tận tâm truyền đạt kiến thức quý báu và cả những kinh nghiệm thực tế.",
           "triAnDongMon": "Cảm ơn các thành viên K01 đã luôn quan tâm, yêu thương, giúp đỡ tôi trong quá trình học tập. Không những thế còn dạy cho tôi rất nhiều những bài học quý qua lăng kính và góc nhìn của từng thành viên. Mong cho K01 luôn gắn bó, yêu thương. Nhớ giữ liên lạc nhé! Mãi yêu❤️",
           "tamNguyen": "Tôi chỉ mong muốn mang sức nhỏ giúp cho mọi người xung quanh tôi, những người thân yêu của tôi có thể chăm sóc sức khoẻ chủ động. Làm sao để tạo ra một cộng đồng sống khoẻ mạnh, hạnh phúc",
-          "cauNoiTamDac": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan toả.",
+          "cauNoi": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan toả.",
           "anhChanDung": "14zaIfP2KT38aHUmd0CoHthhdxXTcVRNN",
           "anhHoatDong": [
             "1kaLAdjjgxz6yANJoIVNEjiXah5ttaa1t",
@@ -690,12 +723,13 @@
             "1Bh7wQbNex4dMxBInUM8tvKsLN7S3Gbr9",
             "1g0F9K6v-5nudLeS-z6t5XpVrb6kL8J_J"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 30,
-          "lop": "YT312.02",
+          "maSV": "YT3120221",
           "hoTen": "Trần Thị Thanh",
+          "lop": "YT312.02",
           "namSinh": "1977",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Giáo viên",
@@ -706,7 +740,7 @@
           "triAnTruong": "Tôi cảm thấy mình thật may mắn khi được tham gia lớp học. Được các thầy cô chỉ dạy tâm huyết, nhiệt tình. Đặc biệt tg về trường học và thi thực hành. Tôi cùng các học viên được nhà trường cùng chủ tịch Trần Tịnh Nguyên chuẩn bị nơi ăn, chốn ở rất sạch sẽ, thoáng mát, được cùng các cô chú, anh, chị, em cùng học, cùng ăn, cùng ngủ, cùng trở nhau đến bệnh viện, cùng có những giây phút bên nhau không thể nào quên. Có lẽ chỉ khi bước vào Gems tôi mới có một đoạn đường trở thành sv đẹp như mơ ở tuổi 47. Xin được gửi lời tri ân tới toàn thể các thầy cô Trường Cao đẳng y dược cộng đồng. Gửi lời tri ân tới chủ tịch Trần Tịnh Nguyên, Bác Thái Nhân Sâm cùng BLD CTY CP tập đoàn Gems. Tôi có một ước nguyện, được dùng những kiến thức học được để giúp cho bản thân, gia đình và nhiều người xung quanh được khoẻ mạnh.  Tôi xin nguyện là cánh tay nối dài lan tỏa những giá trị của hành trình Gems, để nhiều người khác được nhận học bổng và được học giống tôi. Tôi xin trân trọng cảm ơn và biết ơn vì tất cả .",
           "triAnDongMon": "Thật vui và hạnh phúc vì được cùng với cả lớp mình trong suốt khoá học. Thời gian 2 năm không phải là dài, nhưng cũng không hề ngắn. Chúng ta đã cùng nhau hiện diện, học tập, sẻ chia, nâng đỡ nhau trong suốt hành trình. Tôi thật ngưỡng mộ các bạn. Mỗi người một nét riêng, một tài năng riêng, tôi tin tưởng rằng tới đây các bạn sẽ có thêm kiến thức, kỹ năng và tư cách vài trò để cống hiến và theo đuổi nghề CSSK và cứu người. Những khoảnh khắc chúng ta bên nhau không chỉ là ký niêm khó quên, Tôi tin chặng đường phía trước chúng ta vẫn mãi là lowps YHCT K01 Gems đáng trân trọng và tự hào . Chúc các bạn thật nhiều sức khỏe, vui vẻ và thành công, luôn nhớ về tập thể lớp Y sỹ YHCT k01 Gems yêu quý",
           "tamNguyen": "Tiếp tục được ứng dụng những kiến thức vào cuộc sống, gieo đi những giá trị của hành trình Gems cho nhiều người khác được biết. Đó là sự trị ân của tôi với chủ tịch Trần Tịnh Nguyên, BLD CTY CP tập đoàn Gems, BS Thái Nhân Sâm",
-          "cauNoiTamDac": "Học để hiểu, hiểu để thương, thương để phụng sự",
+          "cauNoi": "Học để hiểu, hiểu để thương, thương để phụng sự",
           "anhChanDung": "14U74XBLYqBFN0eAlDKskPURStPrtBnhV",
           "anhHoatDong": [
             "1yvRPurvYnSC81xAOALKojVBA7nv8ngk6",
@@ -714,12 +748,13 @@
             "1SQ3BooY0bYumer_2UjUKxgF2CKfsBQWs",
             "1VO2xsRmWw2p7C5EO74BtSWsfJvUL-C2x"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 31,
-          "lop": "YT312.01",
+          "maSV": "YT3120122",
           "hoTen": "Nguyễn Thị Huỳnh Hằng",
+          "lop": "YT312.01",
           "namSinh": "1979",
           "tinhThanh": "Tây Ninh",
           "ngheNghiep": "Nội trợ",
@@ -730,19 +765,20 @@
           "triAnTruong": "Cảm ơn sự tận tâm giảng dạy, truyền đạtkiến thức, hướng dẫn thực hành, hổ trợ họ viên và những bài học về y đức của trường cao đẵng Y dược cộng đồng",
           "triAnDongMon": "Biết ơn và trân quý tình cảm cảc anh chi em học chung . Ko gì quý bằng thời gian thực tập, được",
           "tamNguyen": "Kiến thức học chăm sóc sức khoẻ bản thân, gia đình",
-          "cauNoiTamDac": "Học đễ hiễu, để phụng sự",
+          "cauNoi": "Học đễ hiễu, để phụng sự",
           "anhChanDung": "1993ZOnrDA0HBjKBkNpB7rSgvmVszwgJX",
           "anhHoatDong": [
             "1t8PA6QC6q2H66x88BGs22twwO1C9TbyN",
             "1bxPVcNYUAlCkA4CKROlJcdZeTpYjSJXV"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 32,
-          "lop": "YT312.03",
+          "maSV": "YT3120310",
           "hoTen": "Nguyễn Thị Xuyến",
-          "namSinh": "1973-02-06 00:00:00",
+          "lop": "YT312.03",
+          "namSinh": "1973",
           "tinhThanh": "Tp. HCM.",
           "ngheNghiep": "Chăm sóc trẻ mần non.",
           "coDuyen": "Cơ duyên đưa em đến khóa học  y sỹ y học cổ truyền là qua lớp học diện chẩn . Khi nhận tin nhắn hiện trên trang nhóm lớp học diện chẩn , em mới tìm hiểu về nước (hành trình hạnh nguyện GEMS), để lo sức khỏe của bản thân em sau khi phục vụ và bị nhiễm covid nặng. Qua đó em biết được lớp học y sỹ y học cổ truyền, em đang muốn tìm hiểu để học thì lúc này cơ duyên đến, em xin đăng ký học, lại gặp nhiều cản trở khi đăng ký lớp học này. Nhưng em vẫn cố gắng vượt qua để đến với lớp học y sỹ y học cổ truyền , nay đã hoàn thành ước nguyện của em.",
@@ -752,7 +788,7 @@
           "triAnTruong": "Em xin gửi lời tri ân tới Ban Lãnh Đạo Trường Cao Đẳng Y Dược Cộng Đồng,.     Quý Thầy Cô đã dành hết tâm huyết để truyền đạt kiến thức tận tâm hướng dẫn, cầm tay chỉ việc giúp em học hỏi được nhiều kỹ năng chuyên môn ngành y. Em xin ghi ơn Ban Lãnh Đạo Nhà Trường, Quý Thầy Cô và mong Quý Thầy Cô tiếp tục nâng đỡ em trên con đường sự nghiệp, phụng sư mọi người cách tốt nhất. Em xin chân thành tri ân.",
           "triAnDongMon": "Em xin chân thành biết ơn đến mọi người. Đặc biệt Thầy Trần Tịnh Nguyên. Cô Ryby Trần, Thạc sỹ ,Bs. Thái Nhân Sâm cùng toàn thể  Ban Lãnh Đạo Tập Đoàn GEMS, cùng toàn thể  các đồng môn, đã tiếp sức cho em về sức khỏe, nâng đỡ trong quá trình học tập, tạo nên sự gần gũi thân mật, cho nhau món ăn tinh thần và vật chất,  cho nhau những kỷ niệm đẹp trong suốt quá trình học tập, gắn bó chặt chẽ với nhau sau khi kết thúc khóa học vẫn một lòng gắn bó với nhau đó là niềm hạnh phúc tuyệt vời.",
           "tamNguyen": "Sau khi kết,thúc khóa học em rất mong muốn được phụng sự bằng chính khả năng, của mình chăm sóc súc khỏe cho minh , gia đình và xã hội , nâng cao kiến thức chuyên môn, hành nghề phù hợp với quy định pháp luật hay tham gia  các hoạt động chăm sóc sức khỏe cộng đồng.",
-          "cauNoiTamDac": "Lấy tâm lâm gốc, lấy đức làm nền, lấy tri thúc để giúp đời. Tôt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
+          "cauNoi": "Lấy tâm lâm gốc, lấy đức làm nền, lấy tri thúc để giúp đời. Tôt nghiệp không phải là điểm kết thúc, mà là khởi đầu của một hành trình mới.",
           "anhChanDung": "1Jwn9E2OMKg0IFiHblqxyRZ5hgkm23UfX",
           "anhHoatDong": [
             "1paOU0ZO2grF5bR2Lf3ldhKtRucObBJWM",
@@ -760,13 +796,14 @@
             "1-1W5mo1knz4zMQvFbvqnZAnnfSY30iTx",
             "1tDSjyu4qdrRqtfPmRJ0Um9hfVstMDzgK"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 33,
-          "lop": "YT312.01",
+          "maSV": "YT3120129",
           "hoTen": "Hoàng Thanh Huệ",
-          "namSinh": "",
+          "lop": "YT312.01",
+          "namSinh": "1980",
           "tinhThanh": "Hồ chí minh",
           "ngheNghiep": "Quản lý vp",
           "coDuyen": "Qua GEMS , mình biết đến chương trình học bổng . Nhận thấy đây là cơ hội tốt để học tập và phát triển bản thân, tôi quyết định đăng ký với mong muốn bổ sung kiến thức Y học cổ truyền, có thể vận dụng vào thực tế để chăm sóc sức khỏe cho bản thân, gia đình và cộng đồng",
@@ -776,18 +813,19 @@
           "triAnTruong": "Tôi xin gửi lời cảm ơn chân thành đến Ban lãnh đạo nhà trường và các thầy cô đã luôn tận tâm giảng dạy, truyền đạt kiến thức và tận tình hướng dẫn chúng tôi trong suốt khóa học\\. Không chỉ được học kiến thức chuyên môn, tôi còn học được những bài học quý giá về y đức, lòng yêu nghề và tinh thần trách nhiệm với người bệnh\\. Kính chúc nhà trường ngày càng phát triển, các thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục truyền cảm hứng cho nhiều thế hệ học viên",
           "triAnDongMon": "Tôi rất biết ơn những người bạn đồng môn và đã luôn đồng hành, sẻ chia, giúp đỡ tôi trong suốt khóa học. Nhớ những ngày ở ktx chia nhau những bữa cơm chay nhân dân  Cảm ơn vì đã cùng nhau tạo nên những kỷ niệm đẹp. Mong rằng sau khi tốt nghiệp, chúng ta vẫn luôn giữ liên lạc, gắn bó và cùng nhau trưởng thành.",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn áp dụng những kiến thức đã học để chăm sóc sức khỏe cho bản thân và gia đình. Tôi cũng hy vọng sẽ tiếp tục học hỏi, nâng cao kiến thức và kinh nghiệm để có thể chia sẻ, giúp đỡ mọi người, góp một phần nhỏ bé vào việc chăm sóc sức khỏe cộng đồng bằng tất cả sự tận tâm và trách nhiệm.",
-          "cauNoiTamDac": "Tôi rất tâm đắc với câu nói : Học để hiểu, hiểu để thương, thương để phụng sự.",
+          "cauNoi": "Tôi rất tâm đắc với câu nói : Học để hiểu, hiểu để thương, thương để phụng sự.",
           "anhChanDung": "1fOKruqNhbpNygzKZH28sxpg_4lFjuR7E",
           "anhHoatDong": [
             "1AN8OD9ujGX5LIChbEx3ev0W9uQX_Z2C0",
             "1Z9kp64ZsM6UA3KhtUit_gBpoEq34fejV"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 34,
-          "lop": "YT312.02",
+          "maSV": "YT3120306",
           "hoTen": "NGÔ TỐ TUYẾT",
+          "lop": "YT312.02",
           "namSinh": "1976",
           "tinhThanh": "TP Hồ Chí Minh",
           "ngheNghiep": "Nhân viên văn phòng",
@@ -798,19 +836,20 @@
           "triAnTruong": "Xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô đã tận tâm giảng dạy, truyền đạt kiến thức và tận tình hướng dẫn chúng mình trong suốt quá trình học tập, thực hành. Không chỉ trao truyền kiến thức chuyên môn, thầy cô còn giúp chúng mình hiểu hơn về y đức, tinh thần trách nhiệm và giá trị của việc chăm sóc sức khỏe con người.",
           "triAnDongMon": "Xin chân thành cảm ơn thầy cô và các bạn đồng môn đã luôn đồng hành, sẻ chia, động viên và giúp đỡ tôi trong suốt khóa học. Chúc mọi người luôn thành công và giữ mãi tình cảm gắn bó. Mong rằng sau tốt nghiệp, chúng ta tiếp tục kết nối, học hỏi, hỗ trợ nhau và cùng lan tỏa những giá trị tốt đẹp. Biết ơn vì đã gặp gỡ và đồng hành cùng nhau!",
           "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vận dụng kiến thức Y học cổ truyền để chăm sóc sức khỏe bản thân và gia đình, đồng thời tiếp tục học tập, nâng cao chuyên môn. Tôi hy vọng có thể chia sẻ kiến thức đúng đắn, tham gia các hoạt động chăm sóc sức khỏe cộng đồng phù hợp với năng lực và quy định pháp luật, góp phần lan tỏa tinh thần chủ động chăm sóc sức khỏe đến nhiều người hơn.",
-          "cauNoiTamDac": "“Lấy tri thức làm hành trang, lấy yêu thương làm động lực, lấy sự phụng sự làm mục tiêu. Học để hiểu, hiểu để thương và sẻ chia để lan tỏa giá trị sức khỏe đến cộng đồng.”",
+          "cauNoi": "“Lấy tri thức làm hành trang, lấy yêu thương làm động lực, lấy sự phụng sự làm mục tiêu. Học để hiểu, hiểu để thương và sẻ chia để lan tỏa giá trị sức khỏe đến cộng đồng.”",
           "anhChanDung": "1oALFGhefMKSixi_uBD-O6VgaVZregyYB",
           "anhHoatDong": [
             "1IVvWZBGhx1R4EFy6FtYT_V3bvIy0q6Eh",
             "1C49pAT5IvB608uSfBCEFqBX-LWCZLasG",
             "1Piwul-6YvTOb4SNflaZ7p3SdpO7atPRd"
           ],
-          "videoId": "1mA121od_mZvYqy7c--Gunw-qSvcP1AxW"
+          "videoLink": "https://drive.google.com/file/d/1mA121od_mZvYqy7c--Gunw-qSvcP1AxW/view"
         },
         {
           "stt": 35,
-          "lop": "YT212.01",
+          "maSV": "YT2120107",
           "hoTen": "Đỗ Thị Thu Hằng",
+          "lop": "YT212.01",
           "namSinh": "1981",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Kỹ thuật viên",
@@ -821,19 +860,20 @@
           "triAnTruong": "Em trân trọng biết ơn tất cả thầy cô, cán bộ trường CDYDCĐ đã tạo điều kiện, thấu hiểu, hỗ trợ chúng em mọi mặt, dành thời gian, tâm huyết trao cho chúng em kiến thức để chúng em hoàn thành khoá học tốt nhất",
           "triAnDongMon": "Con/em vô cùng biết ơn sự hỗ trợ nhiệt tình, tình cảm, năng lượng tích cực của các cô bác anh chị. Đó là nguồn động lực giúp con/em đi đến chặng cuối của hành trình. Là cơ hội được sống lại thời thanh xuân vui vẻ. Mong rằng dù có kết thúc khoá học thì dù ở đâu, chúng ta cũng luôn gắn bó, đoàn kết, hỗ trợ nhau tiếp nối những di sản mà Gems, thầy Nguyên, bác Sâm,…trao truyền",
           "tamNguyen": "Em mong bản thân có thêm thời gian tiếp tục học chuyên sâu, học để thật dự hiểu và ứng dụng vào cssk bản thân, gia đình, sau này được làm việc tại TTCSSK của Gems",
-          "cauNoiTamDac": "Thấu hiểu để đồng hành, yêu thương để phụng sự",
+          "cauNoi": "Thấu hiểu để đồng hành, yêu thương để phụng sự",
           "anhChanDung": "1rzFMHoVPonsGDlNVeQBxecUy5av9KskR",
           "anhHoatDong": [
             "1tP9gGhN3yt-H7J--5h0g54awY95te0MX",
             "1B7D99E5FWCpTEoQDUK2I7pgWq2fDtzuu",
             "1wjzNYCzEbITC9uH_CynsRakhjb1YwUWu"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 36,
-          "lop": "YT212.01",
+          "maSV": "YT3120132",
           "hoTen": "Nguyễn Thị Lan Hương",
+          "lop": "YT212.01",
           "namSinh": "1980",
           "tinhThanh": "Hưng Yên",
           "ngheNghiep": "Giáo viên",
@@ -844,19 +884,20 @@
           "triAnTruong": "Trân trọng cảm ơn Ban giám hiệu và các thầy cô Trường Cao đẳng Y dược Cộng đồng đã tạo điều kiện tốt nhất cho chúng tôi, tận tâm giảng dạy,  hướng dẫn thực hành và cho chúng tôi những bài học bổ ích về y đức!",
           "triAnDongMon": "Cảm ơn những người bạn đồng môn luôn yêu thương và sẵn sàng hỗ trợ tôi trong quá trình học tập,  nhất là những ngày học tập trung ở trường,  khi đi thực tập,  khi thì. Từng bữa ăn, từng ngụm nước mát lành, từng giấc ngủ, từng chuyến đi... đều có sự đồng hành của các anh chị em nhà mình.  Hạnh phúc khi chúng ta tiếp tục được gắn bó với nhau cả sau khi đã tốt nghiệp!",
           "tamNguyen": "Chăm sóc sức khỏe bản thân,  gia đình,  tiếp tục học tập để nâng cao chuyên môn.",
-          "cauNoiTamDac": "Tri thức là món quà. Sẻ chia là cách để món quà ấy tiếp tục lan tỏa!",
+          "cauNoi": "Tri thức là món quà. Sẻ chia là cách để món quà ấy tiếp tục lan tỏa!",
           "anhChanDung": "1LjT6T4d6yws4euZ_Vi2XbJ2kujuTKz8i",
           "anhHoatDong": [
             "1flH8q8a0aE_KcBo8_G11bFAREAui6zkR",
             "1HyFkHYqmezbvxJpjbWX5OzwrXd2TbFd-",
             "1B-vw68WRbfYldIAPdMQTYizPD88unkcs"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 37,
-          "lop": "YT312.01",
+          "maSV": "YT3120112",
           "hoTen": "Nguyễn Ngọc Cúc",
+          "lop": "YT312.01",
           "namSinh": "1978",
           "tinhThanh": "An Giang",
           "ngheNghiep": "Kỹ sư xây dựng",
@@ -865,20 +906,21 @@
           "dieuQuyGia": "Sau khi hoàn thành khóa học điều quý giá nhất mình nhận được  là học rất nhiều kiến thức về Đông y, biết cách phòng bệnh từ những thói quen xấu gây ra và biết dùng các thực phẩm trong gia đình làm bài thuốc hỗ trợ khi có bệnh. Trong khóa học mình còn được biết và học hỏi rất nhiều kiến thức chăm sóc sừc khỏe từ nhiều phương pháp khác nhau, học được tinh thần phụng sự cho đi của các anh chị em, bạn bè trong lớp, học được tình yêu thương.",
           "triAnGems": "Biết ơn Ban lãnh đạo Tập đoàn GEMS đã trao những kiến thức vô cùng quý giá về Nâng tầm nhận thức về nước và trao tặng học bổng toàn phần 100.000 suất Y sĩ YHCT cho cộng đồng. Đặc biệt, xin cúi đầu tri ân và biết ơn thầy Nguyên là người luôn đồng hành, quan sát, lo lắng từng chút cho các học viên từ chỗ ăn ngủ, chỗ ở, việc học của mọi người, là người gieo mầm tri thức và góp phần gìn giữ bản sắc Y học bản địa.",
           "triAnTruong": "Xin gửi lời cảm ơn đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng, các thầy cô giáo đã tạo điều kiện và truyền đạt các kiến thức vô cùng quý giá cho chúng em trong suốt 2 năm qua. Chúc Ban lãnh đạo Trường và các thầy cô luôn khỏe mạnh, là những người luôn trao truyền y đức và thổi hồn nhân cách vào bao thế hệ học trò.",
-          "triAnDongMon": "Xin gửi lời cảm ơn sâu sắc nhât đến các thầy, sơ, các anh chị em, bạn bè trong lớp đã hỗ trợ,\ncùng nhau nâng đỡ trong suốt quá trình học, thực tập tại trường, thực tập tại bệnh viện, báo cáo Tốt nghiệp,.... Ở đây, mọi người luôn được yêu thương, chia sẻ từ việc ăn uống, di chuyển, ... được chăm sóc sức khỏe cho nhau khi có 1 ai đó bị bệnh.                                      Xin gửi lời cảm ơn sâu sắc đến thầy Hồng Kỳ đã luôn cho đi, chia sẽ kiến thức lớp khí công cho các thành viên lớp YHCT.",
+          "triAnDongMon": "Xin gửi lời cảm ơn sâu sắc nhât đến các thầy, sơ, các anh chị em, bạn bè trong lớp đã hỗ trợ, \ncùng nhau nâng đỡ trong suốt quá trình học, thực tập tại trường, thực tập tại bệnh viện, báo cáo Tốt nghiệp,.... Ở đây, mọi người luôn được yêu thương, chia sẻ từ việc ăn uống, di chuyển, ... được chăm sóc sức khỏe cho nhau khi có 1 ai đó bị bệnh.                                      Xin gửi lời cảm ơn sâu sắc đến thầy Hồng Kỳ đã luôn cho đi, chia sẽ kiến thức lớp khí công cho các thành viên lớp YHCT.",
           "tamNguyen": "Sau khi tốt nghiệp, mình luôn học hỏi, vận dụng các kiến thức đã học vào trong đời sống. Rất mong muốn tìm hiểu và học hỏi thêm các kiến thức về chăm sóc sức khỏe thuận tự nhiên để rèn luyện, nâng cao tay nghề chăm sóc bản thân, gia đình và phụng sự cộng đồng. Mong muốn tìm đươc 1 nơi chăm sóc sức khỏe cho công đồng gần nơi mình sống để phụng sự, lan tỏa.",
-          "cauNoiTamDac": "Học để có tri thức, có tri thức sẽ có niềm tin, có niềm tin mới hành động. Sống với đôi bàn tay xòe ra, 1 tay giúp mình và 1 tay giúp người..",
+          "cauNoi": "Học để có tri thức, có tri thức sẽ có niềm tin, có niềm tin mới hành động. Sống với đôi bàn tay xòe ra, 1 tay giúp mình và 1 tay giúp người..",
           "anhChanDung": "1ZWfthrtjnynqzxeQFYZ_Qx4E8mDOm7d1",
           "anhHoatDong": [
             "1P8aBogwcmHJXx5IaUrNuglDza4ZCa2-G",
             "1PRkRHRFMUVKzmoGViUBy6Z8IZmjsGn1I"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 38,
-          "lop": "YT212.01",
+          "maSV": "YT2120118",
           "hoTen": "Nguyễn Thị Minh Tâm",
+          "lop": "YT212.01",
           "namSinh": "1980",
           "tinhThanh": "Hồ chí minh",
           "ngheNghiep": "TDS",
@@ -889,19 +931,20 @@
           "triAnTruong": "Tôi xin chân thành cảm ơn Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng và toàn thể thầy cô giáo. Cảm ơn thầy cô đã luôn tận tụy, không quản ngại khó khăn truyền dạy từng bài thuốc, đường kim, kỹ năng thực hành lâm sàng và đặc biệt là những bài học sâu sắc về y đức \"Lương y như từ mẫu\". Sự kiên nhẫn, yêu thương và hỗ trợ hết lòng của thầy cô là bệ phóng vững chắc để chúng em vững bước trên con đường y nghiệp",
           "triAnDongMon": "Gửi các bạn đồng môn thân thương, cảm ơn mọi người vì hai năm qua đã luôn đồng hành, chia sẻ từng bài học, động viên nhau vượt qua những kỳ thi áp lực. Cảm ơn gia đình và những người thân yêu đã luôn là hậu phương vững chắc. Dù khóa học kết thúc và mỗi người một lối đi, mong rằng chúng ta vẫn giữ mãi ngọn lửa đam mê Y học cổ truyền, tiếp tục kết nối, hỗ trợ nhau trong nghề nghiệp và cuộc sống. Chúc tất cả thành công!",
           "tamNguyen": "Sau khi tốt nghiệp, tâm nguyện lớn nhất của tôi là vận dụng kiến thức Y học cổ truyền để trước hết chăm sóc tốt sức khỏe cho bản thân, gia đình và bà con lối xóm. Tôi dự định sẽ tiếp tục học tập, nâng cao tay nghề và hành nghề hợp pháp theo quy định của pháp luật. Đồng thời, tôi mong muốn tích cực tham gia các hoạt động khám chữa bệnh thiện nguyện, chăm sóc sức khỏe cộng đồng, góp phần lan tỏa và bảo tồn giá trị y học cổ truyền dân tộc",
-          "cauNoiTamDac": "Trọng đức - Chuyên tâm - Thiện hành: Dùng đôi tay và tri thức Đông y xoa dịu bệnh tật, dùng tấm lòng để thắp sáng niềm tin",
+          "cauNoi": "Trọng đức - Chuyên tâm - Thiện hành: Dùng đôi tay và tri thức Đông y xoa dịu bệnh tật, dùng tấm lòng để thắp sáng niềm tin",
           "anhChanDung": "1MBXpVR2LmMyRYAH_NEX-fP7vtZ5pCRn6",
           "anhHoatDong": [
             "1EVdG6Be3Y0vI035FiVqU_aCXCj3DsA5b",
             "1pe63C4YlsazyaPwD41ihTVL_dr3PDf92",
             "1HJ7zp7Wp-RmpS_ZQUKitM99P96AYsy6v"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 39,
-          "lop": "YT212.01",
+          "maSV": "YT2120103",
           "hoTen": "Nguyễn Thị Chiên",
+          "lop": "YT212.01",
           "namSinh": "1983",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "hlv yoga",
@@ -912,19 +955,20 @@
           "triAnTruong": "Em cảm ơn thầy cô đã giảng những bài giảng thật tâm huyết ,tạo điều kiện học online để không ảnh hưởng đến cuộc sống hàng ngày ạ",
           "triAnDongMon": "Mỗi một lần về trường thi là một lần em biết ơn anh chị em trong lớp  , anh chị lo lắng từ tài liệu học ,tài liệu ôn thi , cả những bữa ăn trưa được san sẻ ,Trưa nào cũng đươjjc ăn  bufe  đủ món ,Có ai đau mỏi là những  bàn tay chăm sóc sẵn sàng rNhững hôm  ai. chưa có mặt điểm danh là nháo nhác gọi nhau Chị Lệ còn mua cả bút để  mọi người viết bài thi nhanh hơn ,🥰",
           "tamNguyen": "Nếu đủ duyên em vẫn muốn được học  nâng cao kiến thức ,em mong muốn mở một phòng nhỏ chăm sóc sức khỏe cho mọi người",
-          "cauNoiTamDac": "Tôi cam kết sống trọn vẹn với sự tốt bụng và tử tế với muôn loài",
+          "cauNoi": "Tôi cam kết sống trọn vẹn với sự tốt bụng và tử tế với muôn loài",
           "anhChanDung": "16qmrror01xoAZErnz11cP_cKPdeG9594",
           "anhHoatDong": [
             "1LDlD5G1jKt5JGiqc01LyNCsUHkCzUPRX",
             "1YpmXfTnpyg9srcpI80X6WIWXYCk-DfiO"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 40,
-          "lop": "YT212.01",
+          "maSV": "YT3120128",
           "hoTen": "Hoàng Thị Hồng",
-          "namSinh": "",
+          "lop": "YT212.01",
+          "namSinh": "1988",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Chăm sóc sức khoẻ chủ động",
           "coDuyen": "Tôi biết đến chương trình học bổng từ cô giáo Trần Thị Thanh - người đã giúp tôi được kiểm tra nước miễn phí, được biết cách chủ động kiểm tra nước của nhà mình và kiểm tra cho mọi người xung quanh. Tôi trân trọng những kiến thức ấy và trân quý giải pháp nước sạch, nước tốt mà tôi được đón nhận từ Gems. Rồi sau đó tôi lại được biết đến chương trình học bổng y sĩ y học cổ truyền, tôi đón nhận và trân trọng vì mong muốn chăm sóc sức khoẻ chủ động cho bản thân, gia đình mình, và cũng mong muốn được làm nghề y học cổ truyền để có thu nhập cả về tài chính và Phước Báu vì hiện tại quá nhiều bệnh tật mà y học hiện đại không giải quyết được tận gốc.",
@@ -934,19 +978,20 @@
           "triAnTruong": "Tôi vô cùng cảm ơn sự tận tâm giảng dạy, truyền đạt kiến thức, hướng dẫn thực hành, hỗ trợ học viên và những bài học về y đức mà các thầy, cô giáo, ban lãnh đạo trường cao đẳng Y Dược Cộng Đồng đã trao truyền cho chúng tôi!",
           "triAnDongMon": "Tôi vô cùng cảm ơn những người bạn đồng môn, những người đồng hành, ban học vụ đã rất nhiệt tình, chu đáo hỗ trợ tôi, chia sẻ cho tôi những kinh nghiệm của bản thân và những kiến thức mà bạn đã học được. “Học thầy không tày học bạn”, tôi thấm thía nhất câu này khi được học tập cùng nhà Gems.",
           "tamNguyen": "Tâm nguyện của tôi sau khi tốt nghiệp là: Thực hành chăm sóc sức khoẻ chủ động, toàn diện cho ban thân, gia đình, và khách hàng. Tiếp tục học tập nâng cao chuyên môn, hành nghề phù hợp với quy định pháp luật và tham gia các hoạt động chăm sóc sức khoẻ cộng đồng. Và lan toả học bổng y sĩ y học cổ truyền đến với ít nhất 100 người đủ duyên đón nhận.",
-          "cauNoiTamDac": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan toả.",
+          "cauNoi": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan toả.",
           "anhChanDung": "1eJOjLk_CMzXokr4uU6McdwQCoxlyyG-U",
           "anhHoatDong": [
             "1_20b5egotuMoaFVyQ8ok9OQrTmXGJEdi",
             "1PAfPtit4BsMWj0FBCPBvmTKQKtRKhP4F"
           ],
-          "videoId": "1U8tPFLZhf_4aYa4RmU5v1QGVLcwuCouj"
+          "videoLink": "https://drive.google.com/file/d/1U8tPFLZhf_4aYa4RmU5v1QGVLcwuCouj/view"
         },
         {
           "stt": 41,
-          "lop": "YT212.01",
+          "maSV": "YT2120121",
           "hoTen": "Cao tiến tùng",
-          "namSinh": "",
+          "lop": "YT212.01",
+          "namSinh": "1994",
           "tinhThanh": "Bình phước",
           "ngheNghiep": "Chăm sóc sức khỏe",
           "coDuyen": "Nhờ cô Kenny Tường Lynn Nguyễn chia sẻ vào nhóm học diện chẩn, trước đó luôn mong muốn dc học lớp y sĩ y học cổ truyền mà chưa có điều kiện kinh tế",
@@ -956,17 +1001,18 @@
           "triAnTruong": "Cảm ơn trường cao đẳng y dược cộng đồng luôn lắng nghe ý kiên của sinh viên, tạo điều kiện cho sinh viên dc học từ xa cũng như dc về trường để học trục tiếp và thực hành, cảm ơn các thầy cô giáo dụng tâm dãy những kiến thức về nghề y",
           "triAnDongMon": "Các bạn ơi, được học lớp yhct là 1 niềm vui 1 điều vinh hạnh, hãy nhớ rằng chúng ta vẫn là bạn học cùng khóa K01, tốt nghiệp rồi mỗi người 1 chặng đường khác nhau, mong rằng những điều hay, những kiến thức quý bạn và tôi học dc sẽ luôn giúp đỡ chúng ta trên con đường này",
           "tamNguyen": "tốt nghiệp không phải là kết thúc mà là bắt đầu 1 chặng đường mới, tôi sẽ đem những gì mình học dc giúp đỡ những người cần đến, và tiếp tục bổ sung nâng cao kiến thức từ nhiều nguồn khác nhau",
-          "cauNoiTamDac": "Nghề y là 1 nghề cao quý cho nên dùng tâm chân thành để học nghề y.  Y học cần gắn liền với y đức",
+          "cauNoi": "Nghề y là 1 nghề cao quý cho nên dùng tâm chân thành để học nghề y.  Y học cần gắn liền với y đức",
           "anhChanDung": "16ZXZkP3KlYTWWouufQvsI0MW8gjH-4Wf",
           "anhHoatDong": [
             "12fFpgqL3ysH6T-CJXtqnZjiH7g4ov4aa"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 42,
-          "lop": "YT312.01",
+          "maSV": "YT3120131",
           "hoTen": "Nguyễn Hữu Liên Hương",
+          "lop": "YT312.01",
           "namSinh": "1972",
           "tinhThanh": "Phường Diên Hồng, TP. HCM",
           "ngheNghiep": "Kính doanh tự do",
@@ -977,42 +1023,45 @@
           "triAnTruong": "Xin chân thành cảm ơn các thầy cô Trường CĐ Y Dược Cộng Đồng đã tận tình hướng dẫn và giảng dạy. Chúc các Thầy cô luôn khoẻ mạnh, an vui và hạnh phúc!",
           "triAnDongMon": "Cảm ơn các bạn đã luôn hỗ trợ và giúp đỡ nhau trong suốt thời gian học tập và thực hành. Nhớ rất nhiều những tâm cho đi và phụng sự của các bạn như Chí Nhân, Trương Vương, Giới, Nguyễn Hoàng, Tiến Mì.vv và còn nhiều bạn không kể hết. Các bạn cho mình 1 vé thật đậc biệt được trở về tuổi thơ vô tư, hồn nhiên, vô lo và luôn vui vẻ.. thật là tuyệt vời. Tôi rất mong muốn được tiếp tục gắn kết sau khi tốt nghiệp.",
           "tamNguyen": "Tâm nguyện sau này của tôi là phải biết tự chăm sóc sức khỏe bản thân, gia đình, và bạn bè tham gia các hoạt động chăm sóc sức khỏe cộng đồng.",
-          "cauNoiTamDac": "Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời.",
+          "cauNoi": "Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời.",
           "anhChanDung": "1Gf0fvnvkUVAZNl7HLsXjiuqB-MD3ZQ43",
           "anhHoatDong": [
             "1GrBmRU2jhWGNk3y9aGNMdMdPUPPiJeCP",
             "1LkGrM1O9f0riGR0IAAXuidmWWTWotvyR"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 43,
-          "lop": "YT312.01",
+          "maSV": "YT3120133",
           "hoTen": "TRẦN THỊ THU HƯỜNG",
+          "lop": "YT312.01",
           "namSinh": "1988",
           "tinhThanh": "Đà Lạt Lâm Đồng",
           "ngheNghiep": "Kinh Doanh quà tặng",
-          "coDuyen": "Có những cuộc gặp gỡ tưởng chừng rất tình cờ, nhưng khi nhìn lại, ta nhận ra đó là những nhân duyên thật đẹp mà cuộc đời đã dành tặng.\nTôi đến với hành trình học tập Y sĩ Y học cổ truyền bằng một niềm vui đặc biệt: được trao tặng một suất học bổng. Đó không chỉ là cơ hội để tiếp cận với một lĩnh vực tri thức mới, mà còn là món quà chứa đựng sự quan tâm, sẻ chia và niềm tin của rất nhiều người.",
+          "coDuyen": "Có những cuộc gặp gỡ tưởng chừng rất tình cờ, nhưng khi nhìn lại, ta nhận ra đó là những nhân duyên thật đẹp mà cuộc đời đã dành tặng.\n\nTôi đến với hành trình học tập Y sĩ Y học cổ truyền bằng một niềm vui đặc biệt: được trao tặng một suất học bổng. Đó không chỉ là cơ hội để tiếp cận với một lĩnh vực tri thức mới, mà còn là món quà chứa đựng sự quan tâm, sẻ chia và niềm tin của rất nhiều người.",
           "camXuc": "Trong gần 2 năm theo học lớp tôi nhận được rất nhiều kiến thức mới về sức khỏe,từ thầy cô đang giảng dạy tại trường,được kết nối với rất nhiều anh chị em làm về lĩnh vực sức khỏe chia sẻ nhiều kinh nghiệm quý giá. Sau khóa học tôi có thêm kiến thức về đông y và biết phương pháp chăm sóc sức khỏe đúng cách",
           "dieuQuyGia": "Sau khóa học đã giúp tôi có sự thay đổi trong tư duy về sức khỏe,không chỉ giúp tôi thay đổi lối sống mà còn giúp cho gia đình bạn bè có thêm phương pháp chăm sóc sức khỏe mỗi ngày",
           "triAnGems": "Tôi muốn dành những dòng viết này để gửi lời tri ân chân thành nhất đến Ban lãnh đạo Tập Đoàn Gems. Cảm ơn những tấm lòng đã âm thầm trao đi cơ hội, dành tâm huyết và nguồn lực để chắp cánh cho những người có mong muốn học tập, trưởng thành và theo đuổi con đường chăm sóc sức khỏe con người. Có lẽ, giá trị đẹp nhất của sự cho đi không chỉ nằm ở món quà được trao tặng, mà còn ở những điều tốt đẹp mà món quà ấy có thể tiếp tục lan tỏa trong tương lai.",
           "triAnTruong": "Trân trọng cảm ơn ban lãnh đạo trường, Quý Thầy Cô đã tạo nên môi trường học tập để chúng tôi có cơ hội tiếp cận tri thức Y học cổ truyền một cách bài bản. Mong rằng, dưới sự dìu dắt của Thầy Cô, mỗi chúng tôi sẽ không chỉ tích lũy kiến thức mà còn học được tinh thần trách nhiệm, y đức và sự tận tâm đối với người bệnh.",
           "triAnDongMon": "Tôi cũng muốn gửi lời cảm ơn đến các anh chị, những người bạn đồng hành trong lớp học này. Mỗi người đến từ một hoàn cảnh, một công việc và một hành trình riêng, nhưng chúng ta gặp nhau ở một điểm chung: mong muốn học hỏi và hoàn thiện bản thân. Hy vọng rằng, những ngày tháng bên nhau sẽ trở thành những kỷ niệm đẹp, nơi chúng ta cùng chia sẻ kiến thức, động viên nhau vượt qua những thử thách và cùng trưởng thành.",
-          "tamNguyen": "Với riêng tôi, hành trình này không chỉ là học thêm một nghề, mà còn là cơ hội để hiểu sâu hơn về con người, về sức khỏe và những giá trị của sự sống. Tôi tin rằng, muốn chăm sóc tốt cho người khác, trước hết bản thân mình phải không ngừng học tập, rèn luyện và nuôi dưỡng một trái tim biết yêu thương.\nTôi không dám nói trước mình sẽ đi được bao xa, nhưng tôi tin mình có thể bắt đầu bằng sự nghiêm túc, lòng biết ơn và tinh thần học hỏi mỗi ngày.",
-          "cauNoiTamDac": "\"Học Y để hiểu người, học nghề để giúp đời, và học cách làm người thầy thuốc bằng cả tri thức lẫn lòng nhân ái.\"",
+          "tamNguyen": "Với riêng tôi, hành trình này không chỉ là học thêm một nghề, mà còn là cơ hội để hiểu sâu hơn về con người, về sức khỏe và những giá trị của sự sống. Tôi tin rằng, muốn chăm sóc tốt cho người khác, trước hết bản thân mình phải không ngừng học tập, rèn luyện và nuôi dưỡng một trái tim biết yêu thương.\n\nTôi không dám nói trước mình sẽ đi được bao xa, nhưng tôi tin mình có thể bắt đầu bằng sự nghiêm túc, lòng biết ơn và tinh thần học hỏi mỗi ngày.",
+          "cauNoi": "\"Học Y để hiểu người, học nghề để giúp đời, và học cách làm người thầy thuốc bằng cả tri thức lẫn lòng nhân ái.\"",
           "anhChanDung": "1gERlzNNAWtPzNJ-Gkk3akJjG8kGfv8y9",
           "anhHoatDong": [
             "1Ak1Qh4K_JT_5C55eb8S9tBEU8TL2BZn7",
             "12hXVWLrPL2mdugEdMTWDyT0rZ-8NzY1b",
             "1tKL3i3u-9nt_KVw7A628vfmK5krILW2J",
-            "1L7_Vrav4XQ6rINJ7rouyaOFVdXeHPu1Z"
+            "1L7_Vrav4XQ6rINJ7rouyaOFVdXeHPu1Z",
+            "1MjUD3wNwuwJxhNB12mmjUBwTCoeH449-"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 44,
-          "lop": "YT312.01",
+          "maSV": "YT3120106",
           "hoTen": "Đàm Thị Bích",
+          "lop": "YT312.01",
           "namSinh": "1988",
           "tinhThanh": "Hà Nội",
           "ngheNghiep": "Nhân viên",
@@ -1023,45 +1072,352 @@
           "triAnTruong": "E chân thành cảm ơn các thầy cô đã truyền dạy kiếm thức cho bọn em.",
           "triAnDongMon": "Cảm ơn các anh chị đã giúp đỡ em, chia sẻ kinh nghiệm kiến thức mới cho em",
           "tamNguyen": "Em mong muốn tự chăm sóc sức khoẻ chp bản thân,  gia đình và đồng nghiệp",
-          "cauNoiTamDac": "Hạnh phúc không phải là có tất cả mọi thứ, mà là biết ơn những gì mình đang có.",
+          "cauNoi": "Hạnh phúc không phải là có tất cả mọi thứ, mà là biết ơn những gì mình đang có.",
           "anhChanDung": "1FX158QSnwOJqFzqVZnuSaSlWC_eJhBON",
           "anhHoatDong": [
             "1Exu2laW0xXccpEyLGpTIRbiOC4wpeDZ2",
             "1323Ve4uE7AIMe-tN4Z5D9cWHyDyCi1AO"
           ],
-          "videoId": ""
+          "videoLink": ""
         },
         {
           "stt": 45,
-          "lop": "YT312.01",
+          "maSV": "YT3120134",
           "hoTen": "LÊ THỊ MỸ LỆ",
+          "lop": "YT312.01",
           "namSinh": "1972",
           "tinhThanh": "TpHCM",
           "ngheNghiep": "Đại sứ công ty cổ phần tập đoàn Gems",
-          "coDuyen": "Qua nhân mạch là cô Yến Nguyễn, tôi biết đến Gems từ tháng đầu tháng 11/2025, nhưng tôi không tin có 1 đơn vị nào lại tài trợ học bổng toàn phần với số lượng nhiều như thế, lại còn hành trình trồng rừng, hành trình nâng tầm nhận thức về nước (hình như không đúng là 1 công ty kinh doanh), nên tôi cất công tìm hiểu suốt 4 tháng để hiểu kỹ về Gems rồi mới quyết định đồng hành cùng.\nKhi đó, chương trình học y sĩ y học cổ truyền là điều quan trọng nhất đối với tôi vì suốt bao nhiêu năm sức khỏe không tốt chỉ biết dựa vào bác sĩ và bệnh viện mặc dù trong lòng vẫn chưa yên tâm hoàn toàn để giao sức khỏe của mình cho bác sĩ nhưng còn biết tin vào đâu. Khi hiểu y học cổ truyền là giúp mình chăm sóc sức khỏe chủ động cho chính mình, trở thành bác sĩ của chính mình thì còn niềm vui nào hơn thế, tôi xin ghi danh đi học ngay K01 với niềm hân hoan vui sướng và không chần chừ gì nữa",
-          "camXuc": "Khi vào học, tôi mới nhận ra không phải dễ dàng gì nhớ và thuộc hết các huyệt, các tên gọi nội tạng cũng khác với những gì trước đây mình biết (đa số là kiến thức tây y). Thế nhưng, những kiến thức học được thì vô giá. Kiểu như trước đây, nếu bác sĩ đưa toa ra mua thuốc thì phải tìm đúng loại thuốc của đúng hãng đó mới tin là đạt yêu cầu. Nhưng khi học tôi mới biết là chỉ cần thành phần giống nhau là được, còn các tên gọi của các hãng khác nhau không quan trọng. Hoặc một huyệt đạo nhưng day theo chiều kim đồng hồ hay ngược chiều kim đồng hồ sẽ hoàn toàn khác nhau hay nước chanh pha nước nóng hay chanh pha với đá lạnh đều có công dụng khác nhau.\nThích nhất là được quay về lại thời sinh viên, được những ngày ở ký túc xá với giường tầng và tắm giặt trong tình trạng chờ đợi. Những bữa ăn thiếu chén, thiếu tô, thiếu đũa, muỗng, tận dụng mọi dụng cụ có được để có thể đưa được thức ăn vào miệng, ấy vậy mà ngon ơi là ngon, đi thực tập 15 ngày về lên ký ầm ầm.",
+          "coDuyen": "Qua nhân mạch là cô Yến Nguyễn, tôi biết đến Gems từ tháng đầu tháng 11/2025, nhưng tôi không tin có 1 đơn vị nào lại tài trợ học bổng toàn phần với số lượng nhiều như thế, lại còn hành trình trồng rừng, hành trình nâng tầm nhận thức về nước (hình như không đúng là 1 công ty kinh doanh), nên tôi cất công tìm hiểu suốt 4 tháng để hiểu kỹ về Gems rồi mới quyết định đồng hành cùng. \nKhi đó, chương trình học y sĩ y học cổ truyền là điều quan trọng nhất đối với tôi vì suốt bao nhiêu năm sức khỏe không tốt chỉ biết dựa vào bác sĩ và bệnh viện mặc dù trong lòng vẫn chưa yên tâm hoàn toàn để giao sức khỏe của mình cho bác sĩ nhưng còn biết tin vào đâu. Khi hiểu y học cổ truyền là giúp mình chăm sóc sức khỏe chủ động cho chính mình, trở thành bác sĩ của chính mình thì còn niềm vui nào hơn thế, tôi xin ghi danh đi học ngay K01 với niềm hân hoan vui sướng và không chần chừ gì nữa",
+          "camXuc": "Khi vào học, tôi mới nhận ra không phải dễ dàng gì nhớ và thuộc hết các huyệt, các tên gọi nội tạng cũng khác với những gì trước đây mình biết (đa số là kiến thức tây y). Thế nhưng, những kiến thức học được thì vô giá. Kiểu như trước đây, nếu bác sĩ đưa toa ra mua thuốc thì phải tìm đúng loại thuốc của đúng hãng đó mới tin là đạt yêu cầu. Nhưng khi học tôi mới biết là chỉ cần thành phần giống nhau là được, còn các tên gọi của các hãng khác nhau không quan trọng. Hoặc một huyệt đạo nhưng day theo chiều kim đồng hồ hay ngược chiều kim đồng hồ sẽ hoàn toàn khác nhau hay nước chanh pha nước nóng hay chanh pha với đá lạnh đều có công dụng khác nhau. \nThích nhất là được quay về lại thời sinh viên, được những ngày ở ký túc xá với giường tầng và tắm giặt trong tình trạng chờ đợi. Những bữa ăn thiếu chén, thiếu tô, thiếu đũa, muỗng, tận dụng mọi dụng cụ có được để có thể đưa được thức ăn vào miệng, ấy vậy mà ngon ơi là ngon, đi thực tập 15 ngày về lên ký ầm ầm.",
           "dieuQuyGia": "Điều đọng lại trong tôi sau gần 2 năm học đó là tôi đã trở thành người có nhận thức về sức khỏe, bệnh tật hoàn toàn khác trước kia. Cứ mỗi lần cơ thể có vấn đề gì, tôi bình tĩnh ngồi suy nghĩ tại sao lại bị như vậy, rồi tìm cách xử lý từ gốc. Hoặc đơn giản chỉ cần lên nhóm y sĩ YHCT rồi ghi rõ triệu chứng bị gì thì sẽ có hàng trăm tin nhắn đầy tình yêu thương và quan tâm gởi đến, hướng dẫn tỉ mỉ cách trị bệnh, ôi sao mà cảm động. Có bạn còn tích cực gởi cả lá thuốc hay cây cỏ trị được bệnh đó tặng luôn. Nhờ vậy, tôi hoàn toàn yên tâm về sức khỏe và cũng tự nhủ: có bất cứ chuyện gì đã có bao nhiêu đồng môn bên cạnh hỗ trợ tận tình.",
           "triAnGems": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Công ty Cổ phần Tập đoàn GEMS đã trao tặng học bổng toàn phần, tạo cơ hội quý báu để tôi được học tập và trưởng thành trên con đường Y học cổ truyền. Chương trình không chỉ trang bị kiến thức, bồi dưỡng y đức mà còn giúp tôi nâng cao nhận thức về sức khỏe, biết chăm sóc bản thân, gia đình và có thêm năng lực phụng sự cộng đồng. Kính chúc Quý lãnh đạo luôn mạnh khỏe, trí tuệ và tiếp tục lan tỏa những giá trị nhân văn, gieo thêm nhiều hạt giống tri thức và yêu thương cho xã hội.",
           "triAnTruong": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô giáo. Cảm ơn nhà trường đã tạo dựng một môi trường học tập đầy nhân văn, nơi chúng tôi không chỉ được tiếp thu kiến thức chuyên môn, rèn luyện kỹ năng thực hành mà còn được hun đúc lòng yêu nghề, tinh thần trách nhiệm đối với bản thân và cộng đồng. Xin chân thành cảm ơn sự tận tâm và tận tụy của quý thầy cô",
           "triAnDongMon": "Tôi trân quý và biết ơn tất cả những người bạn đồng môn đã cùng tôi đi qua hành trình học tập đầy ý nghĩa này. Cảm ơn những sẻ chia, động viên, giúp đỡ và những khoảnh khắc đáng nhớ mà chúng ta đã dành cho nhau. Mỗi người là một người bạn, một người thầy trong hành trình trưởng thành của nhau. Mong rằng sau ngày tốt nghiệp, tình bạn và sự gắn kết ấy vẫn tiếp tục được nuôi dưỡng, để chúng ta cùng học hỏi, lan tỏa yêu thương và phụng sự cộng đồng.",
           "tamNguyen": "Tôi vẫn vận dụng những kiến thức đã học được vào cuộc sống, đặc biệt để chăm sóc bản thân và giúp người thân trong gia đình, đồng thời giúp cho bạn bè, đồng môn hay những ai mình có cơ duyên tiếp cận mà có vấn nạn về sức khỏe",
-          "cauNoiTamDac": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa",
+          "cauNoi": "Tri thức là món quà, sẻ chia là cách để món quà ấy tiếp tục lan tỏa",
           "anhChanDung": "1eCRJAX1GxwoknuvGeGFzicl3AwluBNEa",
           "anhHoatDong": [
             "1hTgaGfe1OV73l9MYixbPg-C0FdUGoolP",
             "15V2VweEoZ-4InMYLRDpF3xBziIyl3tjW"
           ],
-          "videoId": ""
+          "videoLink": ""
+        },
+        {
+          "stt": 46,
+          "maSV": "YT3120228",
+          "hoTen": "Nguyễn Thị Thu Thủy",
+          "lop": "YT312.02",
+          "namSinh": "1982",
+          "tinhThanh": "Lâm Đồng ( Đắk Nông)",
+          "ngheNghiep": "tự do",
+          "coDuyen": "Bản thân tôi thích học ngành về sức khỏe và chữa bệnh cho con người, nhưng vì lý do sợ máu nên đã không thi vào trường y, vào năm 2000 tôi chưa biết đến ngành học về Y học cổ truyền, nên đành học theo khối D, chuyên ngành ngoại ngữ Trung. Và trãi qua hơn 20 năm vì cuộc sống kiếm tiền mưu sinh, tôi quên bẵng đi cái sỏ thích của mình. Rồi qua nhân duyên tôi được học và tiếp xúc với lĩnh vực chăm sóc sức khỏe chủ động, một chị bạn cùng khóa đã gửi link đăng ký học bổng Y sĩ YHCT cho tôi, và chị nói có lẽ thích hợp với em. Thế là niềm yêu thích từ trước lại được đánh thức và tôi đã đăng ký xin học lớp Y sĩ YHCT K01 với mong muốn cho tôi có thêm kiến thức sâu hơn về bảo dưỡng sức khỏe, để có thể tự bảo vệ và chăm sóc sức khỏe của mình cũng như người thân bên cạnh.",
+          "camXuc": "Trong khoảng thời gian 2 năm học chương trình Y sĩ YHCT bên cạnh một số khó khăn của bản thân, thì nhờ sự động viên khích lệ của các anh chị em lớp Y sĩ K01, cuối cùng tôi cũng hoàn thành khóa học. Những giờ học thực hành châm cứu là cả một cố gắng lơn của tôi, bởi tôi sợ kim châm và tất cả các vật thể xâm lấn cơ thể, tôi hông tự châm cho mình được khi châm thử, sau đó tôi ít sợ hơn. Vào 2 đợt thực tập là khoảng thời gian có nhiều kỷ niệm rất khó quên, được thực hành những kỹ năng đã học, được ở, sinh hoạt và học tập cùng các chị em, tính yêu thương mà mọi người dành cho nhau, quan tâm và chăm sóc nhau làm tôi cảm thấy rất ấm áp và vô cùng biết ơn Ban tổ chức cùng toàn thể quý thầy cô cũng như các anh chị em học viên, và tôi tin rằng không chỉ mình tôi có được tình cảm như vậy, mà tất cả mọi người cũng giống như tôi. Tôi cảm thấy gần gũi với mọi ngươi hơn, ý thức về sức khỏe của bản thân và mọi người nhiều hơn.",
+          "dieuQuyGia": "Điều quý giá nhất là tôi có được nhiều kiến thức về sức khỏe, tư duy về chăm sóc và bảo vệ sức khỏe ngày càng rõ ràng hơn, có phương pháp hẳn hoi nên sức khỏe của bản thân cũng cải thiện rất nhiều, thay đổi thói quen ngủ trễ thành ngủ sớm, thường xuyên masage đầu, mặt, uống và ăn đường mía thô nhiều hơn, bỏ các loại thực phẩm tinh luyện như muối, dầu, đường, không ăn lạnh, không uống nước đá,...v.v. Ngoài ra qua khóa học này giúp tôi mở rộng thêm một số mối quan hệ khắng ít, tin tưởng và luôn đồng hành cùng nhau trên hành trình chăm sóc sức khỏe chủ động và tự chũa lành. Biết ơn tất cả những nhân duyên để cho tôi có được những điều tốt đẹp của ngày hôm nay.",
+          "triAnGems": "Tôi vô cùng biết ơn Ban lãnh đạo Tập đoàn Gems đã tài trợ học bổng cho tôi có cơ hội hoc tập và trau dồi nhiều kiến thức hơn về sức khỏe, những kiến thức đã được học tôi có thể vận dụng trong cuộc sồng hàng ngày, phòng bệnh để khỏe hơn, các  bài thuốc dân gian nói riêng và YHCT nói chungđược tiếp tục lưu truyền về sau này và giữ lại cho thế hệ con cháu sau này, YHCT là môn học  vô cùng quý giá và đáng để phát triển bây giờ và sau này. Tôi mong rằng Tập đoàn GEMS sẽ tiếp tục trao gửi những xuất học bổng này cho những ai có tâm huyết và muốn bảo vệ sức khỏe cho mình và cho cộng đồng, tôi tin rằng khóa học này kéo dài đủ lâu thì ngành YHCT sẽ phát triển mạnh trong tương lai, và nhờ vậy mà sức khỏe của người dân Việt Nam sẽ ngày được nâng cao.",
+          "triAnTruong": "Em rất biết ơn Ban lãnh đạo nhà trường, và quý thầy cô đã tận tình giang dạy kiến thức chuyên môn về lý thuyết., đặc biệt là  những buổi học thực hành tại trường, quý thầy cô đẫ tận tình hướng dẫn, cầm tay chỉ vệc cho chúng em, những câu chuyện thực tế được quý thầy cô truyền đạt giúp em học được những bài học về y đức quý giá. Và chúng em đã được sự quan tâm chăm sóc chu đáo tù Ban giám hiệu nhà trường, những bữa cơm chung thân mật, những khúc ca ấm áp trao nhau, ..,.v.v..tất cả đã để lại trong em một ký ức rất đẹp,khó phai nhòa.",
+          "triAnDongMon": "Trong quá trình học, ngoài sự giúp đỡ hõ trợ  từ Ban  lãnh đạo tập đoàn GEMS, từ Ban giám hiệu nhà trường và quý thầy cô giáo, em biết ơn rất nhiều đến các anh chị em học viên K01 đã luôn kề vai sát cánh bên nhau, chăm sóc, yêu thương và bao dung cho nhau trong suốt khóa học, đặc biệt là vào 2 đợt thực hành tại trường, biết ơn các nhân duyên cho mình gặp nhau, cùng học, cùng làm bạn và chia sẻ mọij khó khăn cũng như niềm vui trong cuộc sống. Em tin rằng dù khóa học đã kết thúc, nhưng chúng ta vẫn xem nhau như là anh chị em trong đại gia đình, vẫn là người quen người thân của nhau mỗi khi gặp lại. Một lần nũa em biết ơn các anh chị lắm lắm.",
+          "tamNguyen": "Sau khi tốt nghiệp mặc dù em có một vài dự định riêng, nhưng nếu gặp trường hợp cân giúp đỡ hỗ trợ về sức khỏe, em rất sẵn lòng hỗ trợ mọi người trong khả năng có thểDDieNeeNeus có điều kiện học tập và trau dồi thêm kiến thức về sức khỏe, em cũng sẽ sắp xếp để tham gia,nâng cao kiens thức cũng như tay nghề của mình.",
+          "cauNoi": "Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời.",
+          "anhChanDung": "1_0TwsLBNbnt86fs8R8TTKT54-yDCuxqr",
+          "anhHoatDong": [
+            "1oEDRZyVB_xsS86aFZVLXOPDCyvbGiLQL",
+            "1p_Jg9tjU2lEjllWVZ-DLaLaeKRXnLZAW"
+          ],
+          "videoLink": "https://drive.google.com/file/d/1LJ5kO9BJD3P2MMs2r1bG9-Skw1hf4i7A/view"
+        },
+        {
+          "stt": 47,
+          "maSV": "YT2120106",
+          "hoTen": "Lê minh đuc",
+          "lop": "YT212.01",
+          "namSinh": "1988",
+          "tinhThanh": "Nghệ an",
+          "ngheNghiep": "Kt gems",
+          "coDuyen": "Là người đam mê về mảng chăm sóc sk và đồng hành cùng tập đoàn từ ban đầu và được hiểu hành trình về nước hidrogen ion kiềm và hành trình trồng rừng trồng người của chủ tịch",
+          "camXuc": "Hai năm là cả một hành trình có lúc vì gia đình và công việc mà tính từ bỏ nhưng có chủ tịch và ban lãnh đạo nhà trường CDYDCĐ cùng ban lãnh đạo tập đoàn GEMS đã hỗ trợ mọi mặt để bản thân em và tập thể hoàn thành tốt khoá học",
+          "dieuQuyGia": "Em có thêm nhiều kiến thức về sức khoẻ giúp được nhiều người xung quanh hiểu và định hình kiến thức sức khoẻ chuẩn kiến thức ko theo lối kiến thức cá nhân",
+          "triAnGems": "Là khoá đầu tiên hoàn thành em xin biết ơn Công ty Cổ phần tập đoàn GEMS đã tài trợ khoá học để bản thân em có kiến thức chuẩn hoá chính quy về sức khoẻ",
+          "triAnTruong": "Cảm ơn quý thầy cô ban lãnh đạo nhà trường đã tận tình giảng dạy chúng em hỗ trợ hết mình vì học sinh sinh viên học",
+          "triAnDongMon": "Khoá học nhiều độ tuổi khác nhau nhưng là một gia đình cùng động viên chia sẻ giúp nhau trong học và thực hành sau tốt nghiêp mong cùng nhau đồng hành tiếp bước trên con đường hành y giúp mọi người",
+          "tamNguyen": "Đã có được nền tảng em vẫn học hỏi thêm kiến thức nâng cao chuyên môn hành nghề hợp pháp và giúp đỡ được nhiều người",
+          "cauNoi": "Biết mà không nói là tội ác nên có kiến thức chia sẻ cho tất cả mọi người",
+          "anhChanDung": "1gDoRkoYpvSGtW74w2YEMy8TjStiobkyy",
+          "anhHoatDong": [
+            "13fUPv7NPD7SMaK_Suhpx_yfXWTHL90hm",
+            "1t_Xc96dROW22MH1hq0JtA-q42JKsfpxr",
+            "1ggo7Irb-RIxQOwi0FP_FuFPwIiKYaSyg"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 48,
+          "maSV": "YT3120103",
+          "hoTen": "Nguyễn Hải Anh",
+          "lop": "YT312.01",
+          "namSinh": "1973",
+          "tinhThanh": "Hà Nội",
+          "ngheNghiep": "Công chức nghỉ hưu",
+          "coDuyen": "Được sự chia sẻ thông tin từ nhân mạch là Cô Mỹ Lệ và sau đó là sự hỗ trợ kết nối dụng tâm từ khâu làm hồ sơ, ghi danh nhận học bổng Chương trình Y sỹ Y học cổ truyền của Công ty Cổ phần tập đoàn Gems của Cô nên tôi có kịp thời có mặt tại Lớp YT 312-01 của Trường Cao đẳng Y Dược cộng đồng đáp ứng mong muốn có kiến thức y học cổ truyền để chăm sóc sức khỏe chủ động cho bản thân và gia đình.",
+          "camXuc": "Bắt đầu vào hành trình học khi bản thân chuẩn bị nghỉ hưu sau hơn 30 năm công tác, vượt qua những rào cản của bản thân về tuổi tác, về sự chưa đồng thuận cao của chồng. Nhưng qua những buổi học online vào buổi tối thứ 3,5,7 tại nhà cũng đã được chồng đón nhận và có những buổi ngồi học cùng tôi đã tiếp thêm động lực  tiếp thu kiến thức mới về y học cổ truyền mà bản thân lần đầu được học.",
+          "dieuQuyGia": "Sau khi hoàn thành khóa học, bản thân tôi đã có sự thay đổi lớn trong tư duy và lối sống, có nhận thức đủ đầy hơn về sức khỏe, về phương pháp chăm sóc bản thân và gia đình; đặc biệt có những hiểu biết hơn về các kiến thức y lý y học cổ truyền, các bệnh học theo y học cổ truyền, các bài thuốc cổ phương, các kỹ năng xoa bóp, bấm huyệt đơn giản dễ thực hiện trong sinh hoạt, chăm sóc người thân",
+          "triAnGems": "Bản thân nhận được các giá trị trên tôi trân trọng biết ơn bản thân đã vượt qua mọi rào cản nhận thức để đón nhân cơ hội học tập khi đã nghỉ hưu. Những giá trị mà Chương trình YSYH cổ truyền vô cùng lớn lao đối với tôi. Tôi xin gủi lời biết ơn sâu sắc đến Ban Lãnh đạo Công ty Cổ phần Tập đoàn Gems đã tài trợ học bổng, đặc biệt gửi lời tri ân đến Chủ tịch Trần Tịnh Nguyên- Người đã tạo ra hành trình ý nghĩa cho cộng đồng. 29 chuyên đề trong Chương trình học y sỹ y học cổ truyền mà Chủ tịch lựa chọn và hợp đồng đào tạo với Trường Cao đẳng Y dược Cộng đồng thực sự toàn diện và đủ đầy hơn rất nhiều so với 1 chương trình học trung cấp thông thường. Biết ơn sự dụng tâm của Chủ tịch dành cho nhân sinh.",
+          "triAnTruong": "Gửi lời tri ân đến Ban Giám hiệu Giám hiệu Trường Cao đẳng Y dược Cộng đồng, cô giáo Chủ nhiệm, các thầy cô đã tận tâm giảng dậy, truyền đạt kiến thức, hướng dẫn thực hành, hỗ trợ học viên trong quá trình học online và trực tiếp tại Trường. Đặc biệt biết ơn những bài học về y đức tôi nhận được giúp tôi có sự nhìn nhận, hiểu, đồng cảm sâu sắc với những người làm nghề y",
+          "triAnDongMon": "Tôi xin gửi lời biết ơn đến người kết nối tôi đến Chương trình học ý nghĩa này là Cô Mỹ Lệ, Biết ơn Bạn Huỳnh Hằng, Nhóm trưởng Nhóm 5 trong quá trình thực hành đợt 1, Biết ơn bạn Nguyễn Văn Giới, Nhóm trưởng trong đợt thực hành tại Bệnh viện Đa khoa Từ Sơn, Bắc Ninh. Biết ơn đệ nhị thân Bùi Thị Ánh luôn hỗ trợ,,nhắc nhớ tôi trong quá trình học tập. Biết ơn các thành viên trong Lớp YT312 và toàn thể học viên trong Khóa 01.",
+          "tamNguyen": "Vận dụng các kiến thức đã nhận được để chăm sóc sức khỏe cho bản thân,gia đình; chia sẻ các kiến thức về nước, về lối sống 8 T cho người gần mình, người cần mình và những ai hữu duyên.",
+          "cauNoi": "Học để hiểu, hiểu dễ thương, thương để phụng sự",
+          "anhChanDung": "1pWz3VPVZejFAcBwrvHiWl_9SmBu7Xq00",
+          "anhHoatDong": [
+            "19Fput5v-AG3X-T7qAs4UUC6PB-HR6uXa",
+            "1NZJP86VtYLIZZ0FU2Iy-Ga_eKRZ9NO-S",
+            "1xmybNJXiMQO5SPY2S8cTgJU4fhn0RKOb"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 49,
+          "maSV": "YT3120124",
+          "hoTen": "Vũ Thị Hoa",
+          "lop": "YT312.01",
+          "namSinh": "1985",
+          "tinhThanh": "Phnompenh",
+          "ngheNghiep": "Đại Sứ Gems",
+          "coDuyen": "Tôi thấy mình thật may mắn được biết đến hành trình của Gems qua cô Ruby Trân và thầy Trần Tịnh Nguyên, và trở thành một đại sứ thông điệp nước, đồng hành cùng Gems trên hành trình giáo dục về nước cho cộng đồng và cấp học bổng y sĩ y học cổ truyền.....Với tôi, chưa bao giờ nghĩ đến sẽ học y sĩ y học cổ truyền, nhưng nhờ hành trình Gems trao tặng học bổng - đó lại là một bước ngoặt lớn - một cơ hội để tôi có cơ hội được đón nhận kiến thức chăm sóc sức khỏe chủ động một cách bài bản, chỉn chu để chăm sóc cho bản thân, gia đình và có thể phụng sự cộng đồng khi cần.",
+          "camXuc": "Hai năm học trôi qua rất nhanh. Rất nhiều kiến thức mới mẻ với tôi. Đây cũng là 2 năm giúp tôi trưởng thành hơn rất nhiều về mọi mặt trong cuộc sống và có thêm rất nhiều anh chị em bạn bè thân yêu.",
+          "dieuQuyGia": "Tôi có kiến thức chăm sóc sức khỏe chủ động cho bản thân mình và gia đình. Tôi có thêm những người bạn đồng môn giàu chuyên môn, giàu y đức luôn sẵn sàng trao giá trị, chia sẻ kiến thức - kỹ năng - chuyên môn khác và hỗ trợ tôi bất cứ khi nào tôi cần.",
+          "triAnGems": "Thực sự, từ sâu thẳm trong trái tim mình, tôi vô cùng trân trọng và biết ơn thầy Trần TỊnh Nguyên đã trao tặng học bổng cho tôi và hàng trăm người trong cộng đồng Gems. Xin trân trọng biết ơn cô Ruby Trần - nhân mạch kết nối tôi tới Gems và đồng hành cùng tôi trên hành trình học tập, và xin gửi lời tri ân sâu sắc tới toàn thể ban lãnh đạo công ty và các anh chị em trong ban học vụ đã luôn sát cánh cùng nhau hoàn thành hành trình học tập của YSYHCT K01.",
+          "triAnTruong": "Tôi cũng xin gửi lời trân trọng biết ơn tới Ban Giám Hiệu trường Cao đẳng Y-Dược Cộng Đồng - cô Thảo, cô Tân, cô Hồng Linh, cô Hà, cô Ngọc Anh và các thầy cô giáo trong trường đã luôn đồng hành, hỗ trợ chúng tôi trong suốt thời gian học tập.",
+          "triAnDongMon": "Hai năm học tập và gắn kết cùng nhau là một khoảng thời gian không dài và cũng phải là ngắn... và tôi luôn mong muôn và tin tưởng rằng chúng ta sẽ cùng nhau nắm tay nhau hiện thực hóa hạnh nguyện Gems: Giáo dục nâng  tầm nhận thức về nước - Giáo dục nâng tầm nhận thức về rừng - Trao tặng 100.000 suất YSYHCT.  Xin trân trọng biết ơn tất cả các anh chị em K01 đã luôn cố gắng, nỗ lực để chúng ta về đích xinh tươi.",
+          "tamNguyen": "Mong muốn của tôi là sẽ ứng dụng kiến thức đã được học tập để chăm sóc sức khỏe cho bản thân, gia đình và cộng đồng, và cùng Gems đồng hành xây dựng trung tâm chăm sóc sức khỏe chủ động ở 63 tỉnh thành cũ - Cùng Gems xây dựng một xã hội ngày càng khỏe  mạnh - hạnh phúc và thịnh vượng hơn.",
+          "cauNoi": "Hãy cho đi điều bạn muốn!",
+          "anhChanDung": "12zawz0BHoAiAvH1ZYLfC5JJwLDuc90Cp",
+          "anhHoatDong": [
+            "1DFnUp5nRaCXHEX-wjx5yFWt0V5Rl797L",
+            "1pXzC8ymz4dc_2Itah9Ns8soPqUNtxs1h",
+            "1rTtPTeeN2Rp8Kzb35D2H3gcCjg6z7ACP"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 50,
+          "maSV": "YT2120104",
+          "hoTen": "Nguyễn Vĩnh Chung",
+          "lop": "YT212.01",
+          "namSinh": "1989",
+          "tinhThanh": "Phú Thọ",
+          "ngheNghiep": "Vật lý trị liêu",
+          "coDuyen": "Người quen giới thiệu",
+          "camXuc": "Thú vị - biết ơn - được học hỏi , giao lưu , phụng sự với 1 hành trình to lớn",
+          "dieuQuyGia": "Được quay về với những kỷ niệm thời sinh viên , học tập và phát triển tâm thức chính mình",
+          "triAnGems": "Biết ơn sự mệnh to lớn của thầy Tịnh Nguyên và sự cho đi vô điều kiện của Gems",
+          "triAnTruong": "Cảm ơn quý thầy cô đã dụng tâm dạy dỗ và kèm cặp để chúng e hoàn thành tốt nhiệm vụ học tập trong 2 năm qua",
+          "triAnDongMon": "Cảm ơn mng đã chia sẻ và trợ duyên cho những thiếu sót của tôi để tôi dần hoàn thiện con người mình hơn",
+          "tamNguyen": "Là 1 y sỹ yhct với cái tâm - cáo đức - cái tầm",
+          "cauNoi": "Nhân sinh vô ngã , vạn sự tất thành",
+          "anhChanDung": "1JK6I0KvLpVFm_2YGgLCCSM5-mrwO-mFO",
+          "anhHoatDong": [
+            "1hFlhJzLNCMbU3IggduGTCcECgoDKuHHG",
+            "1o2YnFN20TqgCPBfgzilwbVq8f3YV8jsN"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 51,
+          "maSV": "YT3120102",
+          "hoTen": "Ngô Thị Vân Anh",
+          "lop": "YT312.01",
+          "namSinh": "1984",
+          "tinhThanh": "Hồ Chí Minh",
+          "ngheNghiep": "Nội trợ",
+          "coDuyen": "Biến cố sau đợt dịch Covid khiến nhiều vấn đề sức khỏe hiện rõ, thôi thúc mình tìm hiểu về Đông y để tìm giải pháp bền vững hơn. Cơ duyên đưa mình biết đến chương trình học bổng Y sĩ Y học cổ truyền và mình đã không ngần ngại nắm bắt cơ hội này. Khi đăng ký, mình chỉ mong học được những kiến thức chuyên môn chuẩn xác để chăm sóc sức khỏe cho người thân và lan tỏa lối sống lành mạnh đến mọi người xung quanh.",
+          "camXuc": "​Gần hai năm theo học mang lại cho mình thật nhiều cảm xúc và trải nghiệm khó quên. Mình may mắn được dìu dắt bởi các thầy cô giỏi chuyên môn, tận tâm và luôn yêu thương học trò. Những bài giảng thực tế kết hợp với các buổi thực hành trực tiếp tại bệnh viện cùng nhiều bệnh nhân giúp mình trưởng thành hơn từng ngày. Hơn thế nữa, mình còn quen biết thêm rất nhiều bạn bè từ khắp mọi miền đất nước, xây dựng được những kết nối chân thành và bền chặt.",
+          "dieuQuyGia": "​Điều quý giá nhất mình nhận được sau khóa học chính là nền tảng kiến thức Y học cổ truyền sâu rộng và thực tế, giúp mình tự tin hơn trong việc chăm sóc sức khỏe cho bản thân và gia đình. Bên cạnh tri thức chuyên môn, tài sản vô giá khác là cơ hội được gặp gỡ, kết giao với rất nhiều bạn bè giỏi giang, tâm huyết từ khắp nơi. Những người bạn đồng môn ấy không chỉ truyền cảm hứng mà còn giúp mình mở rộng góc nhìn và hoàn thiện tư duy mỗi ngày.",
+          "triAnGems": "​Em xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Công ty Cổ phần Tập đoàn GEMS đã trao tặng cơ hội học bổng toàn phần vô cùng ý nghĩa này. Nhờ có chương trình, em đã có cơ hội tiếp cận kiến thức Y học cổ truyền bài bản để chăm sóc sức khỏe cho bản thân, gia đình và góp phần giúp ích cho cộng đồng. Kính chúc quý Tập đoàn ngày càng phát triển vững mạnh, thành công và tiếp tục lan tỏa thêm nhiều giá trị tốt đẹp cho xã hội.",
+          "triAnTruong": "Em xin chân thành cảm ơn Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể quý thầy cô đã luôn tận tâm giảng dạy và hỗ trợ học viên trong suốt khóa học. Thầy cô không chỉ truyền đạt kiến thức chuyên môn sâu sắc, tận tình hướng dẫn thực hành mà còn để lại những bài học quý báu về y đức. Kính chúc nhà trường ngày càng phát triển và chúc quý thầy cô luôn dồi dào sức khỏe, hạnh phúc để tiếp tục dìu dắt nhiều thế hệ học trò.",
+          "triAnDongMon": "Cảm ơn tất cả các bạn đồng môn và những người đã luôn đồng hành, sẻ chia và giúp đỡ mình trong suốt gần hai năm học qua. Dù khóa học khép lại, mình rất trân trọng tình bạn đẹp này và mong rằng chúng ta sẽ tiếp tục giữ liên lạc, gắn kết, hỗ trợ nhau trong công việc cũng như cuộc sống sau khi tốt nghiệp. Chúc tất cả mọi người thật nhiều sức khỏe, vững bước và thành công trên con đường đã chọn!",
+          "tamNguyen": "​Sau khi tốt nghiệp, tâm nguyện lớn nhất của mình là vận dụng những kiến thức Y học cổ truyền đã học để chăm sóc sức khỏe cho chính bản thân và những người thân yêu trong gia đình. Khi mình và gia đình khỏe mạnh, bình an chính là nền tảng tốt nhất để lan tỏa năng lượng tích cực. Bên cạnh đó, mình cũng sẽ không ngừng tự học, trau dồi thêm kiến thức để hiểu sâu hơn về cơ thể và biết cách phòng bệnh chủ động mỗi ngày.",
+          "cauNoi": "Lấy tâm làm gốc, lấy đức làm nền, lấy tri thức để giúp đời.",
+          "anhChanDung": "1EksoBt-K0KiweI2cXiiMl4vemdTwG_oT",
+          "anhHoatDong": [
+            "1ITOnuJD8U-fW1YtdThB4dPnepByYnQgR",
+            "1LNP8dtbTFzOiEZmjApDYxs2CxbrJ-kf1"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 52,
+          "maSV": "YT3120127",
+          "hoTen": "Nguyễn Hoàng",
+          "lop": "YT312.01",
+          "namSinh": "1981",
+          "tinhThanh": "Số 374, Cầu Thành, xã Đại Phúc, tỉnh Thái Nguyên",
+          "ngheNghiep": "Dược sĩ",
+          "coDuyen": "Tôi biết đến khóa học qua người em gái Vũ Thị Hoa, hiện là GĐ miền Bắc của Tập đoàn GEMS – đơn vị tài trợ học bổng cho các anh chị em tham gia khóa học. Là một dược sĩ đã có nhiều năm công tác trong ngành y tế, tôi luôn mong muốn mở rộng kiến thức chuyên môn đặc biệt là lĩnh vực Y học cổ truyền kết hợp với Y học hiện đại để chăm sóc sức khỏe bản thân, gia đình và cộng đồng tốt hơn.",
+          "camXuc": "Gần hai năm học tập là một hành trình nhiều ý nghĩa và đáng nhớ. Dù gặp khó khăn khi cân đối giữa công việc, gia đình và học tập, nhưng nhờ sự tận tâm của thầy cô và sự đồng hành của các bạn đồng môn, tôi đã vượt qua, tích lũy thêm nhiều kiến thức và có những tình bạn đáng quý.",
+          "dieuQuyGia": "Điều quý giá nhất tôi nhận được là kiến thức chuyên môn, sự thay đổi trong tư duy chăm sóc sức khỏe và nhận thức sâu sắc hơn về giá trị của Y học cổ truyền. Bên cạnh đó, tình cảm thầy trò, tình bạn đồng môn và cơ hội học tập mà Tập đoàn GEMS mang lại là những điều tôi luôn biết ơn và trân trọng.",
+          "triAnGems": "Tôi xin gửi lời tri ân sâu sắc đến Ban lãnh đạo Tập đoàn GEMS đã trao tặng học bổng toàn phần, tạo cơ hội để chúng tôi nâng cao kiến thức và phát triển bản thân. Đây không chỉ là sự hỗ trợ về vật chất mà còn mang ý nghĩa nhân văn sâu sắc. Kính chúc Tập đoàn GEMS ngày càng phát triển và tiếp tục lan tỏa những giá trị tốt đẹp đến cộng đồng.",
+          "triAnTruong": "Tôi xin chân thành cảm ơn Ban lãnh đạo Trường Cao đẳng Y Dược Cộng đồng cùng toàn thể thầy cô đã tận tâm giảng dạy, truyền đạt kiến thức, kỹ năng chuyên môn và những bài học quý báu về y đức. Sự tâm huyết và tình cảm của thầy cô sẽ mãi là hành trang quý giá đối với tôi trên con đường chăm sóc sức khỏe cộng đồng.",
+          "triAnDongMon": "Xin cảm ơn tất cả anh chị em đồng môn và những người đã luôn đồng hành, sẻ chia, động viên và giúp đỡ tôi trong suốt gần hai năm học tập. Mong rằng sau khi tốt nghiệp, chúng ta vẫn giữ mãi tình cảm tốt đẹp, tiếp tục kết nối, hỗ trợ nhau trong công việc và cuộc sống, cùng lan tỏa những giá trị tốt đẹp của Y học cổ truyền đến cộng đồng.",
+          "tamNguyen": "Sau khi tốt nghiệp, tôi mong muốn vẫn được tiếp tục học hỏi, nâng cao trình độ chuyên môn, kết hợp kiến thức Dược học với Y học cổ truyền để chăm sóc sức khỏe bản thân, gia đình và cộng đồng. Đồng thời, tôi hy vọng có cơ hội cùng với GEMS tham gia các hoạt động chăm sóc sức khỏe cộng đồng, góp phần gìn giữ và phát huy những giá trị tốt đẹp của nền Y học cổ truyền Việt Nam.",
+          "cauNoi": "Không ngừng học hỏi để nâng cao chuyên môn, không ngừng sẻ chia để lan tỏa yêu thương.",
+          "anhChanDung": "1BTAcbffGNmv8vbHjPVW06Hhy1EyJi_CD",
+          "anhHoatDong": [
+            "1Lo967HunLijRwVsdhNe9DNFWXdXso-Fj",
+            "1PKAub-nxDFWL9uASv701FsCcLSUZdZaH",
+            "1gJvEosakp8faMZlOtOfCDTBcuJpO7w3Y",
+            "1kcnXNlBJKGY1PCB4aQyXvdIA1QACOfTy"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 53,
+          "maSV": "YT3120204",
+          "hoTen": "NGUYỄN THỊ VÂN MÂY",
+          "lop": "YT312.02",
+          "namSinh": "1993",
+          "tinhThanh": "Quảng Ninh",
+          "ngheNghiep": "Dược sĩ",
+          "coDuyen": "Nhờ chị gái",
+          "camXuc": "Lớp học nhiều 1 gia đình, thân thiện, ấm áp",
+          "dieuQuyGia": "Trân trọng tình cảm của các anh chị em tất cả mọi miền đất nước",
+          "triAnGems": "Cảm ơn Tập đoàn đã kết nối mọi người nhiều một gia đình",
+          "triAnTruong": "Chúc nhà trường ngày càng tôt chức có quy mô lớn và chuyên nghiệp hơn",
+          "triAnDongMon": "Chúc các anh chị em của em luôn toả sáng",
+          "tamNguyen": "Muốn làm tình nguyện giúp đỡ bà con",
+          "cauNoi": "“Học cách sống từ tri thức, học cách yêu thương từ sự hiểu biết.”",
+          "anhChanDung": "1Nu-9WeUVALseV8EuhN0ofkZJWoysJcmd",
+          "anhHoatDong": [
+            "1cBnabm_cQOW6ebtzEwdvn4p7trifbTle",
+            "19VbqfOiGUDoM1_kdM6sgDz5NMZvz3D-u"
+          ],
+          "videoLink": "https://drive.google.com/file/d/1CkA8OKSuhQjrGZlRcju3nqCrYjqEp-hy/view"
+        },
+        {
+          "stt": 54,
+          "maSV": "YT2120113",
+          "hoTen": "LẠI  TRƯỜNG MINH",
+          "lop": "YT212.01",
+          "namSinh": "1984",
+          "tinhThanh": "NINH BÌNH",
+          "ngheNghiep": "TỰ DO",
+          "coDuyen": "Biết ơn cô YẾN gieo duyên cho em biết đến Gems\nXuất phát từ mong muốn có kiến thức về y học cổ truyền",
+          "camXuc": "Biết ơn thầy TỊNH NGUYÊN  đã cho em được cơ hội biết đến y học cổ truyền\nTrong thời gian học tập e đã được các thầy cô truyền dậy những kiến thức về sức khỏe , tình cảm thầy trò vô  cùng gắn kết",
+          "dieuQuyGia": "sau khi học xong khóa học em đã biết cách chăm sóc sức khỏe cho bản thân ,gia đình và mọi người xung quanh",
+          "triAnGems": "E  xin gửi lời cảm ơn chân thành đến thầy TỊNH NGUYÊN, bác sỹ THÁI NHÂN SÂM,CÔ RUBY, CÔ YẾN NGUYỄN, BAN LÃNH ĐẠO TẬP ĐOÀN GEMS, CÙNG TOÀN THỂ ANH CHỊ E PHỤNG SỰ",
+          "triAnTruong": "EM XIN CHÂN THÀNH CẢM ƠN BAN GIÁM HIỆU TRƯỜNG CAO ĐẲNG Y DƯỢC CỘNG ĐỒNG, CÁC THẦY CÔ GIÁO ,đã tạo điều kiện cho chúng e hoàn thành khóa học thuận lợi nhất",
+          "triAnDongMon": "xin gửi những lời chúc tốt đẹp nhất đến với anh chị e học viên K01, K02,K03\nChúc anh chị e luôn mạnh khỏe,vui vẻ hạnh phúc ,bình an",
+          "tamNguyen": "sau khi tốt nghiệp e luôn áp dụng những kiến thức em đã được học để chăm sóc sức khỏe cho người thân và gia đình",
+          "cauNoi": "học để hiểu ,hiểu để thương,thương để phụng sự",
+          "anhChanDung": "1vlon8KJQ_l23AbMT3G_oBsXQyY7dlfEk",
+          "anhHoatDong": [
+            "1psKjvx5FocprI-UKPxOY-ZLTacioOfIJ",
+            "1MrBd2H-2CsIpw1TzGEXDqseJ2DGIlGyC"
+          ],
+          "videoLink": "https://drive.google.com/file/d/1mggAexLL2bQw8rGA128b2RyqZOkOPegL/view"
+        },
+        {
+          "stt": 55,
+          "maSV": "YT3120309",
+          "hoTen": "Trương Văn Vượng",
+          "lop": "YT312.03",
+          "namSinh": "1982",
+          "tinhThanh": "Hn",
+          "ngheNghiep": "Tự do",
+          "coDuyen": "Từ giữa 2024, mong mỏi muốn tìm học các kiến thức về sức khoẻ. Tôi đã vô tình được nghe 1 clip demo test nước của thầy Nguyên trong 1 lớp học khác và thấy chạm vào hành trình của gems. Từ đó tôi được vào hành trình của gems và chạm đến chương trình y sĩ y học cổ truyền",
+          "camXuc": "Tôi thấy đã được học rất nhiều kiến thức và bài thuốc hay, nhiều kinh nghiệm từ các huynh đệ trong việc ứng dụng bài thuốc dân gian, cây cỏ vào phòng và chữa bệnh. Tiếc là tôi chưa được áp dụng hết vì có rất nhiều thông tin.",
+          "dieuQuyGia": "Được gặp nhiều nhân duyên thiện lành, mọi người vui vẻ ít sân si hơn các tổ chức khác, được học nhiều kiến thức về phòng và chữa bệnh đặc biệt ứng dụng bài thuốc y học cổ vào trong phòng và điều trị bệnh.",
+          "triAnGems": "Tôi xin gửi lời cảm ơn chân thành đến thầy Nguyên- thầy được coi là người gieo đầu tiên cho tôi về gems. Cảm ơn viện y học sự sống đã cho tôi nhiều kiến thức y học thường thức, cám ơn gems đã cho tôi được học kiến thức y học cổ truyền miễn phí",
+          "triAnTruong": "Xin chân thành cảm ơn ban lãnh đạo và các thầy cô trường cao đẳng y dược cộng đồng đã giành thời gian dạy dỗ tôi và huynh đệ của tôi",
+          "triAnDongMon": "Xin chân thành cám ơn các anh chị em, những huynh đệ đồng môn trong lớp học đã phụng sự vô điều kiện để lớp học diễn ra suôn xẻ và vận hành trơn chu.",
+          "tamNguyen": "Trước mắt là vận dụng để phòng chữa cho vản thân bằng các phương pháp không dùng thuốc  tây mà dùng thuốc y học cổ truyền",
+          "cauNoi": "Nếu bạn nghĩ bạn không thể trở thành 1 y sĩ y học cổ truyền tử tế, hãy chọn làm người tử tế, đừng chọn làm y sĩ y học cổ truyền",
+          "anhChanDung": "1DehGTg7XRUEGXGw-dUHlkymAjXBtK2l0",
+          "anhHoatDong": [
+            "1_y4qEfU9aUp0YAlwT_17OAUj4D6TF1q6",
+            "1bcJlR-MKL7l12eMBS5nsPnzDzNdegtb6",
+            "1jXiAhCKhDVjBB0w9iHfzzacTKMaNnH_Q",
+            "1lM8o9nWwjxfpETzhz2NeUJAwwU7LBi9Q"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 56,
+          "maSV": "YT3120234",
+          "hoTen": "NGYỄN THỊ THU TRANG",
+          "lop": "YT312.02",
+          "namSinh": "1990",
+          "tinhThanh": "Đà Nẵng",
+          "ngheNghiep": "Điều Dưỡng",
+          "coDuyen": "Một người bạn vô tình thấy thông báo về học bổng y học cổ truyền, và cô ấy đã giới thiệu cho em. Trước khi đến với lớp này bản thân em cũng yêu việc chăm sóc sức khoẻ chủ động, em muốn tìm hiểu nhiều phương pháp hơn nữa không chỉ chăm sóc bản thân, gia đình mà cả những người đang cần một sự hỗ trợ đúng hướng và lâu dài, tức là đi từ gốc thay vì đi từ ngọn",
+          "camXuc": "em thấy mình đang nhận một sự chăm lo, hỗ trợ quá chu đáo từ nhà trường, công ty, các anh chị học viên từ nội dung học, thầy cô giáo, nơi ở, đi lại thực tập",
+          "dieuQuyGia": "kiến thức, đặc biệt e đã ứng dụng chích lễ vào cuộc sống hằng ngày cho cả gia đình luôn, thật là vi diệu, hồi đầu người nhà em cũng thành kiến vì không tin tưởng, sau 1 lần thành công là hoàn toàn tin tưởng em hơn. Kiến thức học trong chương trình là căn bản, cho nên khi e học thêm các kiến thức y khoa bên ngoài nó đơn giản hơn nhiều vì dựa trên nguyên lý căn bản.",
+          "triAnGems": "Biết ơn khi là học viên đầu tiên khoá y học cổ truyền của dự án, biết ơn tình yêu thương và sự cho đi rất lớn của thầy Tịnh Nguyên, biết ơn sự hỗ trợ và chứa đựng của các anh chị học viên trong suốt quá trình học tập đặc biệt là khoảng thời gian 2 mẹ con cùng đi thực tập suốt 2 kỳ học",
+          "triAnTruong": "Biết ơn các thầy cô đã tạo điều kiện cho các học viên đến từ mọi miền đất nước, với các ngành nghề khác nhau nhưng có chung sợi nhân duyên với y học cổ truyền, thực sự để đánh giá công bằng với hoàn cảnh của em thì sẽ rất khó khăn để có thể hoàn thành chương trình tốt nghiệp y khoa của trường nhưng em cũng đã không phụ nỗ lực của nhà trường để đến phút cuối của khoá học này.",
+          "triAnDongMon": "Ở đây e gặp rất nhiều người giỏi, học cùng mọi người là em đã được mở mang tầm nhìn rồi. ở đây em cũng gặp gỡ rất nhiều nhân duyên tốt và cùng em tiếp tục đồng hành sau khi tốt nghiệp khoá học này",
+          "tamNguyen": "Em tiếp tục hoạt động theo mảng điều dưỡng tại nhà, hiện tại em đã bắt đầu chuyển sang công việc này 3 tháng, và em đang đợi sau khi nhận bằng thì em sẽ chính thức hoạt động trong lĩnh vực này. Hi vọng những kinh nghiệm trong việc chăm sóc bệnh nhân sẽ giúp em gắn bó với mảng này lâu dài hơn",
+          "cauNoi": "Ai làm chủ sức khoẻ mới là vua",
+          "anhChanDung": "1TWsJ84nKYpvnHLbgHi9sEIJBf_lvmkDV",
+          "anhHoatDong": [
+            "16O_DM2p0kaaKTVktlB0AeJd5iULTV5_2",
+            "1NknxjCfQPcNVwv80HcNmfSPybZ3psUOr",
+            "1KVkcmiAXeWfJ_Hp38_1vznwC-mGMDFyq"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 57,
+          "maSV": "YT3120117",
+          "hoTen": "Nguyễn Văn Giới",
+          "lop": "YT312.01",
+          "namSinh": "1991",
+          "tinhThanh": "Hưng Yên",
+          "ngheNghiep": "PGĐ kĩ thuật CTY CP tập đoàn GEMS Cn Miền Bắc",
+          "coDuyen": "Tôi biết đến chương trình học bổng từ ban lãnh đạo của tập đoàn tôi quyết định theo học Vì đây cũng là một mong muốn cháy bỏng trong tôi mong muốn ban đầu khi đăng ký khóa học đó là đầy đủ kiến thức để giúp mình giúp gia đình và xa hơn là những người xung quanh",
+          "camXuc": "Thật vui mừng khi được làm bạn với tất cả các học viên từ trẻ đến nhiều tuổi từ miền Nam đến miền Bắc từ miền xuôi đến miền ngược dù thời gian học tập rất khó khăn để hoàn thành xong chúng tôi đã cùng nhau vượt qua",
+          "dieuQuyGia": "Được học tập và cùng nhau rèn luyện và sống lại những ngày tháng sinh viên và cùng nhau trau dồi y đức cùng nhau xây dựng để đi học cổ truyền nước nhà ngày một vững mạnh.",
+          "triAnGems": "Qua đây tôi xin gửi lời tri ân tới Thầy Trần Thị Nguyên chủ tịch của tập đoàn gem đã cho đi 100.000 xuất y sĩ y học cổ truyền.",
+          "triAnTruong": "Xin gửi lời tri ân tới ban lãnh đạo trường Cao đẳng y dược cộng đồng và các thầy cô đã giày tâm hỗ trợ giảng dạy truyền đạt kiến thức thực hành với tôi cũng như các thành viên của lớp",
+          "triAnDongMon": "Chúc các đồng môn y sĩ học cổ truyền k01 vướng víu lý lý luận chắc tay nghề giúp đỡ được nhiều người dân nhất có thể",
+          "tamNguyen": "Sau khi tốt nghiệp tôi muốn học nâng cao lên cao đẳng đại học đi học cổ truyền cũng như là một cánh tay mới dài để mở rộng 630 điểm chăm sóc sức khỏe toàn quốc cùng tập đoàn GEMS",
+          "cauNoi": "Học học nữa học mãi mỗi bệnh nhân là một người thầy của chúng ta hãy coi họ là những người thầy để giúp mình nâng cao tay nghề",
+          "anhChanDung": "1RLdtDb0iMjoD9vY7-5NjQdrFRtn4BxLG",
+          "anhHoatDong": [
+            "1X9Ud2B0kgAnPLY4HLsNRZ2mRUo5SBoYp"
+          ],
+          "videoLink": ""
+        },
+        {
+          "stt": 58,
+          "maSV": "YT2120116",
+          "hoTen": "Đặng Ngọc Oanh",
+          "lop": "YT212.01",
+          "namSinh": "1968",
+          "tinhThanh": "TPHCM",
+          "ngheNghiep": "Lương y",
+          "coDuyen": "Tôi được đại sứ Hoàng Minh Huệ giói thiệu chương trình học bổng của tập đoàn GEMS. Tôi thấy chương trình phù hợp với ngành nghề mình đang làm. Tôi mong muốn được đào tạo chính quy khi đăng ký học.",
+          "camXuc": "Hai năm vừa học vừa làm tôi đã cố gắng theo sát chương trình học, tham gia học đều, không vắng mặt. Tôi thích chương trình được thiết kế học cả y học hiện đại và y học cổ truyền giúp tôi có góc nhìn đa dạng hơn trong việc chẩn và điều trị bệnh. Tôi trân trọng sự tận tâm của các thầy cô trong giảng dậy, đặc biệt được sự hỗ trợ sát sao của giáo viên hướng dẫn làm báo cáo tốt nghiệp. Tình cảm giữa các học viên chúng tôi gắn kết hơn qua các hoạt động học tập, thực hành. Đặc biệt khi có vấn đề sức khỏe chỉ cần đặt câu hỏi trên nhóm học tập là được hỗ trợ , góp ý, tư vấn hướng giải quyết từ kinh nghiệm của nhiều bạn đồng môn.",
+          "dieuQuyGia": "Điều quý nhất tôi nhận được sau chương trình đào tạo 2 năm là tôi được hệ thống lại kiến thức chuyên môn về y học cổ truyền giúp tôi tự tin hơn trong công việc",
+          "triAnGems": "Tôi xin gửi lời tri ân chân thành đến Ban Lãnh đạo Tập đoàn GEMS đã trao cho chúng tôi cơ hội học tập quý báu thông qua học bổng toàn phần.\n\nVới tôi, học bổng là một món quà tri thức mà giá trị còn được nuôi dưỡng sau mỗi buổi học. Những điều học được giúp tôi biết cách chăm sóc bản thân, chia sẻ với gia đình và có thêm hành trang để đồng hành cùng cộng đồng trong việc chăm sóc sức khỏe chủ động.\n\nTôi mong GEMS sẽ tiếp tục gieo những hạt giống tri thức, mở thêm cơ hội học tập và góp sức xây dựng các trung tâm chăm sóc sức khỏe chủ động. Khi có thêm nơi để học hỏi, thực hành và sẻ chia, sẽ có thêm nhiều người cùng chung tay xây dựng một cộng đồng sống khỏe, sống hạnh phúc. Tôi tin rằng những giá trị được trao đi và tiếp nối qua nhiều thế hệ sẽ trở thành một di sản quý báu cho xã hội.\n\nXin kính chúc Ban Lãnh đạo và toàn thể đội ngũ GEMS luôn mạnh khỏe, vững bước trên hành trình phụng sự cộng đồng.",
+          "triAnTruong": "Tôi xin gửi lời tri ân chân thành đến Ban Lãnh đạo Trường Cao đẳng Y Dược Cộng đồng đã tạo điều kiện để chúng tôi được học tập, rèn luyện và bồi đắp kiến thức nghề nghiệp. Tôi đặc biệt biết ơn quý thầy cô đã tận tình giảng dạy, kiên nhẫn giải đáp những điều chúng tôi còn chưa hiểu và chia sẻ kinh nghiệm từ thực tế làm nghề.\nXin kính chúc Ban Lãnh đạo Nhà trường và quý thầy cô luôn mạnh khỏe, nhiều niềm vui và giữ mãi tình yêu với nghề.",
+          "triAnDongMon": "Tôi biết ơn các anh chị, các bạn đồng môn và tất cả những người trong ban cán sự lớp đã âm thầm hỗ trợ chúng tôi suốt khóa học. Cảm ơn vì đã dành thời gian, kiên nhẫn lắng nghe và sẵn lòng chia sẻ. Nhờ có mọi người, những ngày học vất vả cũng có nhiều niềm vui để nhớ.\n\nSau khóa học, mỗi người sẽ trở về với công việc và những dự định riêng. Tôi mong chúng ta vẫn giữ liên lạc, vẫn tìm đến nhau khi cần một lời góp ý hay có điều hay muốn chia sẻ.",
+          "tamNguyen": "Sau tốt nghiệp tôi vẫn ý thức tiếp tục học tập, trao dồi kiến thức chuyên môn cho vững tay nghề.\nTâm nguyện của tôi là giúp nhiều người biết cách chăm sóc sức khỏe từ sớm, ngay khi mình còn khỏe.\nTôi đang chia sẻ mạnh mẽ kiến thức chăm sóc sức khỏe chủ động trên các nền tảng mạng xã hội qua các bài viết, các video ngắn\nTôi nghĩ đây cũng là cách tri ân những giá trị tôi nhận được từ học bổng toàn phần lớp Y sĩ YHCT",
+          "cauNoi": "Với tôi, đem điều đã học trở về phục vụ gia đình và cộng đồng là cách thiết thực để bày tỏ lòng biết ơn với những người đã trao cho mình cơ hội học tập.",
+          "anhChanDung": "1pJI61R-mwnkmRij8--YokpKq-ZFC7mYW",
+          "anhHoatDong": [
+            "1wnNC57M1_2Pld9LgDDKvpujj352XQvvf",
+            "1mnmxJbCI_xcTXBMkTA7l9-2JtrkeFDSs"
+          ],
+          "videoLink": ""
         }
       ]
     },
     "K02": {
       "maKhoa": "K02",
-      "courseName": "Y SỸ Y HỌC CỔ TRUYỀN K02",
+      "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K02",
       "schoolYear": "2026 – 2027",
       "motto1": "Hành trình gieo duyên",
       "motto2": "Sứ mệnh phụng sự",
-      "eyebrow": "",
+      "eyebrow": "ẤN PHẨM LƯU NIỆM ĐA NIÊN",
       "bookTitle": "KỶ YẾU",
       "orgLeftSub": "CÔNG TY CỔ PHẦN",
       "orgLeftMain": "TẬP ĐOÀN GEMS",
@@ -1074,19 +1430,17 @@
         "K02.03"
       ],
       "coverPhoto": "",
-      "lockedCoverFileId": "",
-      "lockedCoverUrl": "",
       "sheetDuLieu": "KyYeu_K02",
       "trangThaiForm": "Đang mở",
       "students": []
     },
     "K03": {
       "maKhoa": "K03",
-      "courseName": "Y SỸ Y HỌC CỔ TRUYỀN K03",
+      "courseName": "KHÓA Y SỸ Y HỌC CỔ TRUYỀN K03",
       "schoolYear": "2027 – 2028",
       "motto1": "Hành trình gieo duyên",
       "motto2": "Sứ mệnh phụng sự",
-      "eyebrow": "",
+      "eyebrow": "ẤN PHẨM LƯU NIỆM ĐA NIÊN",
       "bookTitle": "KỶ YẾU",
       "orgLeftSub": "CÔNG TY CỔ PHẦN",
       "orgLeftMain": "TẬP ĐOÀN GEMS",
@@ -1099,11 +1453,14 @@
         "K03.03"
       ],
       "coverPhoto": "",
-      "lockedCoverFileId": "",
-      "lockedCoverUrl": "",
       "sheetDuLieu": "KyYeu_K03",
       "trangThaiForm": "Đang mở",
       "students": []
     }
-  }
+  },
+  "version": "v5.5",
+  "syncSchedule": "00:00 - 03:00 (GMT+7) hằng ngày",
+  "lastSyncedAt": "2026-12-19 01:00 (GMT+7)",
+  "systemId": "GEMS_KYYEU_3D",
+  "buildDate": "2026-12-19"
 }

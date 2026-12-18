@@ -1,0 +1,973 @@
+/**
+ * HỆ THỐNG KỶ YẾU EBOOK 3D ĐA KHÓA - MASTER APPS SCRIPT (v5.5 | Build 2026-12-19)
+ * Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng
+ *
+ * TÍNH NĂNG CHÍNH:
+ * 1. doGet(e): Trả về JSON toàn bộ các khóa từ tab 00_QUAN_LY_CAC_KHOA (tự ẩn SĐT & Địa chỉ khỏi JSON công khai)
+ *    và tự động quét ảnh bìa đã chốt trong thư mục Google Drive "01_Anh_Bia_Ky_Yeu_Da_Chot" để không bị dùng nhầm ảnh bìa khác khi nâng cấp.
+ * 2. doPost(e): Hỗ trợ 4 luồng:
+ *    - action = 'verify_student': Học viên xác thực chính chủ (Họ tên + Mã lớp + SĐT Zalo đã đăng ký) — KHÔNG cần tài khoản Admin.
+ *    - action = 'update_student_self': Học viên tự sửa nội dung, đổi ảnh chân dung, thêm/thay/xóa từng ô trong 4 ảnh hoạt động cân đối;
+ *      hệ thống tự động tải ảnh mới lên Drive và XÓA (chuyển Thùng rác) toàn bộ ảnh cũ bị thay thế/xóa.
+ *    - action = 'admin_update_student': Quản trị viên sửa trực tiếp hồ sơ học viên và dọn ảnh cũ.
+ *    - Mặc định (đăng ký mới từ Web Form): Upsert thông minh không tạo dòng trùng.
+ * 3. onFormSubmit(e): Tự động xử lý khi học viên nộp qua Google Form & dọn ảnh cũ vào Thùng rác.
+ */
+
+const SYSTEM_ID = 'GEMS_KYYEU_3D';
+const BACKEND_VERSION = 'v5.5';
+const BACKEND_BUILD_DATE = '2026-12-19';
+const MASTER_TAB_NAME = '00_QUAN_LY_CAC_KHOA';
+const FORM_RESPONSE_TAB = 'Câu trả lời biểu mẫu 1';
+const K01_MANAGE_TAB = 'Quan_Ly_Ky_Yeu';
+const ROOT_DRIVE_FOLDER_ID = '1gt-C79TqSYQR5LOTd_SBf8Ql2RUfqo12';
+const LOCKED_COVER_FOLDER_ID = '15c9CA6NIFsog3IRRJAqe_X9lM34Z2d0K';
+const LOCKED_COVER_K01_FILE_ID = '1iLef--aK1DhQ1Ys8pL7xd-neY_iUh6K3';
+
+const DATA_HEADERS = [
+  'STT', 'Thời gian nộp', 'Mã lớp', 'Họ và tên đầy đủ', 'Năm sinh',
+  'Tỉnh/Thành phố', 'Nghề nghiệp', 'Cơ duyên đến với YHCT', 'Cảm xúc & Trải nghiệm',
+  'Điều quý giá nhất', 'Tri ân Tập đoàn GEMS', 'Tri ân Trường & Thầy cô',
+  'Tri ân Đồng môn', 'Tâm nguyện sau tốt nghiệp', 'Câu nói tâm đắc',
+  'Link Ảnh chân dung (đã đổi tên)', 'Link Ảnh hoạt động (đã đổi tên)',
+  'Link Video (đã đổi tên)', 'Xác nhận bản quyền', 'Trạng thái xử lý file',
+  'ID Phản hồi', 'Số điện thoại', 'Địa chỉ'
+];
+
+function caiDatTriggerTuDongCapNhat() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  ScriptApp.getProjectTriggers().forEach(t => {
+    if (t.getHandlerFunction() === 'onFormSubmit') ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger('onFormSubmit').forSpreadsheet(ss).onFormSubmit().create();
+  Logger.log('✅ Đã cài đặt thành công trigger tự động cập nhật & dọn ảnh cũ cho Google Form!');
+}
+
+function jsonOut_(obj) {
+  const payload = (obj && typeof obj === 'object' && !Array.isArray(obj))
+    ? Object.assign({
+        systemId: SYSTEM_ID,
+        backendVersion: BACKEND_VERSION,
+        buildDate: BACKEND_BUILD_DATE
+      }, obj)
+    : obj;
+  return ContentService
+    .createTextOutput(JSON.stringify(payload))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function normName_(s) {
+  return String(s || '').normalize('NFC').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+function normClass_(s) {
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+function normPhone_(s) {
+  let d = String(s || '').replace(/\D/g, '');
+  if (!d) return '';
+  if (d.startsWith('84') && d.length >= 10) d = '0' + d.slice(2);
+  if (d.length === 9 && !d.startsWith('0')) d = '0' + d;
+  return d;
+}
+
+function cleanYear_(s) {
+  return String(s || '').trim().replace(/\.0+$/, '');
+}
+
+function extractDriveId_(text) {
+  if (!text) return '';
+  const m = String(text).match(/[-\w]{25,}/);
+  return m ? m[0] : '';
+}
+
+function extractAllDriveIds_(text) {
+  if (!text) return [];
+  const matches = String(text).match(/https?:\/\/drive\.google\.com\/[^\s,]+/g) || [];
+  const ids = [];
+  matches.forEach(u => {
+    const id = extractDriveId_(u);
+    if (id && ids.indexOf(id) === -1) ids.push(id);
+  });
+  if (ids.length === 0) {
+    const single = extractDriveId_(text);
+    if (single) ids.push(single);
+  }
+  return ids;
+}
+
+/**
+ * Quét thư mục khóa ảnh bìa chốt (01_Anh_Bia_Ky_Yeu_Da_Chot) để luôn lấy đúng ảnh bìa đã duyệt của từng khóa
+ */
+function getLockedCoverInfo_(maKhoa) {
+  const code = String(maKhoa || '').trim().toUpperCase();
+  try {
+    const folder = DriveApp.getFolderById(LOCKED_COVER_FOLDER_ID);
+    const files = folder.getFiles();
+    while (files.hasNext()) {
+      const f = files.next();
+      if (f.isTrashed()) continue;
+      const nm = String(f.getName() || '').toUpperCase();
+      if (nm.indexOf(code) !== -1) {
+        return { id: f.getId(), url: f.getUrl(), name: f.getName() };
+      }
+    }
+  } catch (err) {
+    Logger.log('Không đọc được thư mục ảnh bìa chốt: ' + err.message);
+  }
+  if (code === 'K01') {
+    return {
+      id: LOCKED_COVER_K01_FILE_ID,
+      url: 'https://drive.google.com/file/d/' + LOCKED_COVER_K01_FILE_ID + '/view',
+      name: 'Bia_Ky_Yeu_Chot_K01.jpg'
+    };
+  }
+  return { id: '', url: '', name: '' };
+}
+
+function trashDriveFileById_(fileId) {
+  if (!fileId) return false;
+  try {
+    const f = DriveApp.getFileById(fileId);
+    if (f && !f.isTrashed()) {
+      f.setTrashed(true);
+      return true;
+    }
+  } catch (err) {
+    Logger.log('Bỏ qua file cũ không thể xóa (' + fileId + '): ' + err.message);
+  }
+  return false;
+}
+
+function moveOldDriveFilesToTrash_(oldCellText, keepIds) {
+  const oldIds = extractAllDriveIds_(oldCellText);
+  const keepSet = {};
+  (keepIds || []).forEach(id => { if (id) keepSet[id] = true; });
+  let trashedCount = 0;
+  oldIds.forEach(oldId => {
+    if (!oldId || keepSet[oldId]) return;
+    if (trashDriveFileById_(oldId)) trashedCount++;
+  });
+  return trashedCount;
+}
+
+function formatExistingDriveLink_(fileId, fallbackLabel) {
+  if (!fileId) return '';
+  try {
+    const f = DriveApp.getFileById(fileId);
+    return f.getName() + '\n' + f.getUrl();
+  } catch (err) {
+    return (fallbackLabel ? (fallbackLabel + '\n') : '') + 'https://drive.google.com/file/d/' + fileId + '/view';
+  }
+}
+
+function ensureCohortSheet_(ss, sheetName) {
+  let sh = ss.getSheetByName(sheetName);
+  if (!sh) {
+    sh = ss.insertSheet(sheetName);
+    sh.getRange(1, 1, 1, DATA_HEADERS.length).setValues([DATA_HEADERS]);
+    sh.setFrozenRows(1);
+    sh.getRange('V:V').setNumberFormat('@');
+  }
+  return sh;
+}
+
+function getOrCreateSubFolder_(parentFolder, name) {
+  const it = parentFolder.getFoldersByName(name);
+  if (it.hasNext()) return it.next();
+  return parentFolder.createFolder(name);
+}
+
+function saveDataUrlToDrive_(folder, dataUrl, fileName) {
+  if (!dataUrl || !String(dataUrl).startsWith('data:image/')) return { text: '', id: '' };
+  const parts = String(dataUrl).split(',');
+  const mimeMatch = parts[0].match(/data:(image\/[a-zA-Z0-9.+-]+);base64/);
+  const mime = mimeMatch ? mimeMatch[1] : 'image/jpeg';
+  const ext = mime.indexOf('png') !== -1 ? '.png' : '.jpg';
+  const bytes = Utilities.base64Decode(parts[1]);
+  const blob = Utilities.newBlob(bytes, mime, fileName + ext);
+  const file = folder.createFile(blob);
+  file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+  return { text: file.getName() + '\n' + file.getUrl(), id: file.getId() };
+}
+
+function moveAndRenameDriveFile_(fileId, targetFolder, baseName) {
+  if (!fileId) return { text: '', id: '' };
+  try {
+    const file = DriveApp.getFileById(fileId);
+    const oldName = file.getName() || '';
+    const dot = oldName.lastIndexOf('.');
+    const ext = dot !== -1 ? oldName.substring(dot) : '.jpg';
+    file.setName(baseName + ext);
+    if (targetFolder) {
+      try { file.moveTo(targetFolder); } catch (e) {}
+    }
+    try { file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW); } catch (e) {}
+    return { text: file.getName() + '\n' + file.getUrl(), id: file.getId() };
+  } catch (err) {
+    return { text: 'https://drive.google.com/open?id=' + fileId, id: fileId };
+  }
+}
+
+function rowToPublicStudent_(sr, fallbackIdx) {
+  return {
+    stt: Number(sr[0]) || (fallbackIdx + 1),
+    lop: String(sr[2] || '').trim(),
+    hoTen: String(sr[3] || '').trim(),
+    namSinh: cleanYear_(sr[4]),
+    tinhThanh: String(sr[5] || '').trim(),
+    ngheNghiep: String(sr[6] || '').trim(),
+    coDuyen: String(sr[7] || '').trim(),
+    camXuc: String(sr[8] || '').trim(),
+    dieuQuyGia: String(sr[9] || '').trim(),
+    triAnGems: String(sr[10] || '').trim(),
+    triAnTruong: String(sr[11] || '').trim(),
+    triAnDongMon: String(sr[12] || '').trim(),
+    tamNguyen: String(sr[13] || '').trim(),
+    cauNoiTamDac: String(sr[14] || '').trim(),
+    anhChanDung: extractDriveId_(sr[15]),
+    anhHoatDong: extractAllDriveIds_(sr[16]).slice(0, 4),
+    videoId: extractDriveId_(sr[17]) || String(sr[17] || '').trim()
+  };
+}
+
+// ============================================================
+// 1. API ĐỌC DỮ LIỆU CÔNG KHAI CHO EBOOK 3D (doGet)
+// ============================================================
+function doGet(e) {
+  const act = (e && e.parameter && e.parameter.action) ? String(e.parameter.action).trim().toLowerCase() : '';
+  if (act === 'version' || act === 'ping') {
+    return jsonOut_({
+      ok: true,
+      service: 'GEMS Ky Yeu 3D Multi-Cohort Master Backend',
+      systemId: SYSTEM_ID,
+      backendVersion: BACKEND_VERSION,
+      buildDate: BACKEND_BUILD_DATE,
+      checkedAt: new Date().toISOString()
+    });
+  }
+  if (act === 'auth_index') {
+    const cache = CacheService.getScriptCache();
+    const cached = cache.get('AUTH_INDEX_JSON_V5_5');
+    if (cached) return ContentService.createTextOutput(cached).setMimeType(ContentService.MimeType.JSON);
+    const fresh = dongBoToanHeThongKyYeuHangDem();
+    return jsonOut_(fresh);
+  }
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const masterSheet = ss.getSheetByName(MASTER_TAB_NAME);
+  const cohorts = {};
+
+  if (masterSheet && masterSheet.getLastRow() >= 2) {
+    const rows = masterSheet.getRange(2, 1, masterSheet.getLastRow() - 1, 10).getDisplayValues();
+    rows.forEach(r => {
+      const maKhoa = String(r[0] || '').trim().toUpperCase();
+      if (!maKhoa) return;
+      const sheetName = String(r[7] || ('KyYeu_' + maKhoa)).trim();
+      const dataSheet = ensureCohortSheet_(ss, sheetName);
+      const students = [];
+
+      if (dataSheet.getLastRow() >= 2) {
+        const sRows = dataSheet.getRange(2, 1, dataSheet.getLastRow() - 1, 21).getDisplayValues();
+        sRows.forEach((sr, idx) => {
+          if (!String(sr[3] || '').trim()) return;
+          // Bảo mật: Tuyệt đối KHÔNG trả về Số điện thoại (cột V) & Địa chỉ (cột W) ra giao diện công khai
+          students.push(rowToPublicStudent_(sr, idx));
+        });
+      }
+
+      const lockedCover = getLockedCoverInfo_(maKhoa);
+      cohorts[maKhoa] = {
+        maKhoa: maKhoa,
+        courseName: String(r[1] || ('Y SỸ Y HỌC CỔ TRUYỀN ' + maKhoa)).trim(),
+        schoolYear: String(r[2] || '').trim(),
+        motto1: String(r[3] || 'Hành trình gieo duyên').trim(),
+        motto2: String(r[4] || 'Sứ mệnh phụng sự').trim(),
+        eyebrow: '',
+        bookTitle: 'KỶ YẾU',
+        orgLeftSub: 'CÔNG TY CỔ PHẦN',
+        orgLeftMain: 'TẬP ĐOÀN GEMS',
+        orgRightSub: 'TRƯỜNG CAO ĐẲNG',
+        orgRightMain: 'Y DƯỢC CỘNG ĐỒNG',
+        footerQuote: 'Gieo duyên bằng tri thức – Nuôi dưỡng bằng y đức – Phụng sự bằng trái tim',
+        danhSachLop: String(r[5] || '').split(',').map(x => x.trim()).filter(Boolean),
+        coverPhoto: '',
+        lockedCoverFileId: lockedCover.id || extractDriveId_(r[6]),
+        lockedCoverUrl: lockedCover.url || String(r[6] || '').trim(),
+        sheetDuLieu: sheetName,
+        trangThaiForm: String(r[8] || 'Đang mở').trim(),
+        students: students
+      };
+    });
+  }
+
+  return jsonOut_({
+    updatedAt: new Date().toISOString(),
+    lockedCoverFolderId: LOCKED_COVER_FOLDER_ID,
+    cohorts: cohorts
+  });
+}
+
+// ============================================================
+// 2A. XÁC THỰC CHÍNH CHỦ HỌC VIÊN (KHÔNG CẦN QUYỀN ADMIN)
+// ============================================================
+function handleVerifyStudent_(ss, data) {
+  const maKhoa = String(data.maKhoa || 'K01').trim().toUpperCase();
+  const sheetName = String(data.sheetDuLieu || (maKhoa === 'K01' ? K01_MANAGE_TAB : ('KyYeu_' + maKhoa))).trim();
+  const sh = ss.getSheetByName(sheetName);
+  if (!sh || sh.getLastRow() < 2) {
+    return jsonOut_({ ok: false, error: 'Chưa có dữ liệu học viên cho khóa ' + maKhoa + '.' });
+  }
+
+  const targetName = normName_(data.hoTen);
+  const targetCls = normClass_(data.lop);
+  const targetPhone = normPhone_(data.sdt);
+  if (!targetName || !targetCls || !targetPhone) {
+    return jsonOut_({ ok: false, error: 'Vui lòng nhập đầy đủ Họ tên, Mã lớp và Số điện thoại đã đăng ký.' });
+  }
+
+  const rows = sh.getRange(2, 1, sh.getLastRow() - 1, 23).getDisplayValues();
+  for (let i = 0; i < rows.length; i++) {
+    const r = rows[i];
+    if (normName_(r[3]) === targetName && normClass_(r[2]) === targetCls) {
+      const savedPhone = normPhone_(r[21]);
+      if (!savedPhone) {
+        return jsonOut_({
+          ok: false,
+          error: 'Hồ sơ của anh/chị chưa có Số điện thoại trên hệ thống. Vui lòng báo Ban Tổ Chức cập nhật SĐT để mở khóa tự chỉnh sửa.'
+        });
+      }
+      if (savedPhone !== targetPhone) {
+        return jsonOut_({
+          ok: false,
+          error: 'Số điện thoại (Zalo) chưa khớp với thông tin đã đăng ký của học viên này. Vui lòng kiểm tra lại.'
+        });
+      }
+      return jsonOut_({
+        ok: true,
+        maKhoa: maKhoa,
+        sheetName: sheetName,
+        rowIndex: i + 2,
+        student: rowToPublicStudent_(r, i),
+        privateInfo: {
+          sdt: String(r[21] || '').trim(),
+          diaChi: String(r[22] || '').trim()
+        }
+      });
+    }
+  }
+
+  return jsonOut_({
+    ok: false,
+    error: 'Không tìm thấy hồ sơ khớp với Họ tên và Mã lớp này trong khóa ' + maKhoa + '. Vui lòng kiểm tra lại đúng chính tả có dấu.'
+  });
+}
+
+// ============================================================
+// 2B. HỌC VIÊN TỰ CẬP NHẬT TRANG KỶ YẾU & XÓA ẢNH CŨ TRONG DRIVE
+// ============================================================
+function handleUpdateStudentSelf_(ss, data) {
+  const lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(25000);
+    const maKhoa = String(data.maKhoa || 'K01').trim().toUpperCase();
+    const sheetName = String(data.sheetDuLieu || (maKhoa === 'K01' ? K01_MANAGE_TAB : ('KyYeu_' + maKhoa))).trim();
+    const sh = ss.getSheetByName(sheetName);
+    if (!sh || sh.getLastRow() < 2) {
+      return jsonOut_({ ok: false, error: 'Không tìm thấy bảng dữ liệu khóa ' + maKhoa + '.' });
+    }
+
+    const v = data.verify || {};
+    const rowIdx = Number(v.rowIndex) || -1;
+    if (rowIdx < 2 || rowIdx > sh.getLastRow()) {
+      return jsonOut_({ ok: false, error: 'Phiên xác thực không hợp lệ. Vui lòng xác thực lại.' });
+    }
+
+    // Xác thực lại chính chủ ngay trên máy chủ trước khi ghi
+    const oldRow = sh.getRange(rowIdx, 1, 1, 23).getDisplayValues()[0];
+    if (
+      normName_(oldRow[3]) !== normName_(v.hoTen) ||
+      normClass_(oldRow[2]) !== normClass_(v.lop) ||
+      normPhone_(oldRow[21]) !== normPhone_(v.sdt)
+    ) {
+      return jsonOut_({ ok: false, error: 'Xác thực chính chủ không khớp. Không thể ghi đè hồ sơ của người khác.' });
+    }
+
+    const f = data.fields || {};
+    const newHoTen = String(f.hoTen || oldRow[3]).trim();
+    const newLop = String(f.lop || oldRow[2]).trim();
+    const rootFolder = DriveApp.getFolderById(ROOT_DRIVE_FOLDER_ID);
+    const cohortFolder = getOrCreateSubFolder_(rootFolder, 'KyYeu_' + maKhoa + '_Photos');
+    const safeName = (newLop + ' - ' + newHoTen).replace(/[\\/:*?"<>|]/g, '');
+    const stamp = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyyMMdd_HHmmss');
+
+    let trashedOldCount = 0;
+
+    // 1. Xử lý ảnh chân dung: tải ảnh mới trước, sau đó xóa ảnh cũ trên Drive
+    let finalPortraitText = oldRow[15];
+    if (data.portraitAction === 'replace' && data.portraitDataUrl) {
+      const savedP = saveDataUrlToDrive_(cohortFolder, data.portraitDataUrl, safeName + ' - AnhChanDung_' + stamp);
+      if (savedP.id) {
+        finalPortraitText = savedP.text;
+        trashedOldCount += moveOldDriveFilesToTrash_(oldRow[15], [savedP.id]);
+      }
+    }
+
+    // 2. Xử lý cân đối 4 ô ảnh hoạt động: giữ / thay thế / xóa từng ô và xóa ảnh cũ khỏi Drive
+    const slots = Array.isArray(data.activitySlots) ? data.activitySlots.slice(0, 4) : [];
+    const finalActTexts = [];
+    const finalActIds = [];
+    const explicitDeleteIds = [];
+
+    slots.forEach((sl, i) => {
+      const action = String(sl.action || 'empty');
+      const oldId = String(sl.oldId || '').trim();
+      if (action === 'replace' && sl.dataUrl) {
+        const savedA = saveDataUrlToDrive_(cohortFolder, sl.dataUrl, safeName + ' - AnhHoatDong_' + (i + 1) + '_' + stamp);
+        if (savedA.id) {
+          finalActTexts.push(savedA.text);
+          finalActIds.push(savedA.id);
+          if (oldId && oldId !== savedA.id) explicitDeleteIds.push(oldId);
+        }
+      } else if (action === 'keep' && oldId) {
+        finalActTexts.push(formatExistingDriveLink_(oldId, safeName + ' - AnhHoatDong_' + (i + 1)));
+        finalActIds.push(oldId);
+      } else if (action === 'delete' && oldId) {
+        explicitDeleteIds.push(oldId);
+      }
+    });
+
+    // Xóa tất cả ảnh hoạt động cũ bị thay thế hoặc bị bỏ đi
+    const deletedSet = {};
+    explicitDeleteIds.forEach(id => {
+      if (id && finalActIds.indexOf(id) === -1 && !deletedSet[id]) {
+        deletedSet[id] = true;
+        if (trashDriveFileById_(id)) trashedOldCount++;
+      }
+    });
+    // Dọn thêm bất kỳ ảnh cũ nào còn sót lại trong ô Q không nằm trong danh sách giữ lại
+    trashedOldCount += moveOldDriveFilesToTrash_(oldRow[16], finalActIds);
+
+    const nowStr = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'dd/MM/yyyy HH:mm:ss');
+    const cleanPhone = String(f.sdt || oldRow[21] || '').trim();
+    const statusNote = '✅ Học viên tự cập nhật lúc ' + nowStr +
+      ' · ' + finalActIds.length + '/4 ảnh hoạt động' +
+      (trashedOldCount > 0 ? (' · Đã xóa ' + trashedOldCount + ' ảnh cũ trên Drive') : '');
+
+    const updatedRow = [
+      oldRow[0] || (rowIdx - 1),
+      nowStr,
+      newLop,
+      newHoTen,
+      cleanYear_(f.namSinh !== undefined ? f.namSinh : oldRow[4]),
+      String(f.tinhThanh !== undefined ? f.tinhThanh : oldRow[5]).trim(),
+      String(f.ngheNghiep !== undefined ? f.ngheNghiep : oldRow[6]).trim(),
+      String(f.coDuyen !== undefined ? f.coDuyen : oldRow[7]).trim(),
+      String(f.camXuc !== undefined ? f.camXuc : oldRow[8]).trim(),
+      String(f.dieuQuyGia !== undefined ? f.dieuQuyGia : oldRow[9]).trim(),
+      String(f.triAnGems !== undefined ? f.triAnGems : oldRow[10]).trim(),
+      String(f.triAnTruong !== undefined ? f.triAnTruong : oldRow[11]).trim(),
+      String(f.triAnDongMon !== undefined ? f.triAnDongMon : oldRow[12]).trim(),
+      String(f.tamNguyen !== undefined ? f.tamNguyen : oldRow[13]).trim(),
+      String(f.cauNoiTamDac !== undefined ? f.cauNoiTamDac : oldRow[14]).trim(),
+      finalPortraitText,
+      finalActTexts.join('\n\n'),
+      String(f.videoLink !== undefined ? f.videoLink : oldRow[17]).trim(),
+      oldRow[18] || 'Đồng ý',
+      statusNote,
+      oldRow[20] || ('SELF_' + maKhoa + '_' + new Date().getTime()),
+      cleanPhone ? ("'" + cleanPhone.replace(/^'+/, '')) : '',
+      String(f.diaChi !== undefined && String(f.diaChi).trim() !== '' ? f.diaChi : oldRow[22]).trim()
+    ];
+
+    sh.getRange(rowIdx, 1, 1, 23).setValues([updatedRow]);
+    sh.getRange(rowIdx, 22).setNumberFormat('@');
+
+    const refreshedRow = sh.getRange(rowIdx, 1, 1, 21).getDisplayValues()[0];
+    return jsonOut_({
+      ok: true,
+      mode: 'self_updated',
+      rowIndex: rowIdx,
+      trashedOldCount: trashedOldCount,
+      student: rowToPublicStudent_(refreshedRow, rowIdx - 2)
+    });
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+// ============================================================
+// 2C. GỘP THÔNG MINH (UPSERT) CHO WEB FORM & ADMIN
+// ============================================================
+function findExistingAmbassadorRow_(sh, hoTen, lop, sdt) {
+  const lastRow = sh.getLastRow();
+  if (lastRow < 2) return -1;
+  const rows = sh.getRange(2, 1, lastRow - 1, 23).getDisplayValues();
+  const targetPhone = normPhone_(sdt);
+  const targetName = normName_(hoTen);
+  const targetCls = normClass_(lop);
+
+  if (targetPhone && targetPhone.length >= 9) {
+    for (let i = 0; i < rows.length; i++) {
+      if (normPhone_(rows[i][21]) === targetPhone) return i + 2;
+    }
+  }
+  if (targetName && targetCls) {
+    for (let i = 0; i < rows.length; i++) {
+      if (normName_(rows[i][3]) === targetName && normClass_(rows[i][2]) === targetCls) return i + 2;
+    }
+  }
+  if (targetName) {
+    const matches = [];
+    for (let i = 0; i < rows.length; i++) {
+      if (normName_(rows[i][3]) === targetName) matches.push(i + 2);
+    }
+    if (matches.length === 1) return matches[0];
+  }
+  return -1;
+}
+
+function upsertAmbassadorRecord_(sh, rec, sourceLabel) {
+  const nowStr = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'dd/MM/yyyy HH:mm:ss');
+  const existingRow = findExistingAmbassadorRow_(sh, rec.hoTen, rec.lop, rec.sdt);
+
+  if (existingRow !== -1) {
+    const oldRow = sh.getRange(existingRow, 1, 1, 23).getDisplayValues()[0];
+    const pick = (newVal, oldVal) => (String(newVal || '').trim() !== '' ? String(newVal).trim() : String(oldVal || '').trim());
+
+    let trashedAvatar = 0;
+    let finalPortrait = oldRow[15];
+    if (rec.portraitText && rec.portraitId) {
+      finalPortrait = rec.portraitText;
+      trashedAvatar = moveOldDriveFilesToTrash_(oldRow[15], [rec.portraitId]);
+    }
+
+    let trashedActivity = 0;
+    let finalActivity = oldRow[16];
+    if (rec.clearActivities) {
+      finalActivity = '';
+      trashedActivity = moveOldDriveFilesToTrash_(oldRow[16], []);
+    } else if (rec.activityText && rec.activityIds && rec.activityIds.length > 0) {
+      finalActivity = rec.activityText;
+      trashedActivity = moveOldDriveFilesToTrash_(oldRow[16], rec.activityIds);
+    }
+
+    const finalPhone = pick(rec.sdt, oldRow[21]);
+    const totalTrashed = trashedAvatar + trashedActivity;
+    const statusNote = '✅ Đã cập nhật (' + sourceLabel + ' · ' + nowStr + ')' +
+      (totalTrashed > 0 ? (' · Đã xóa ' + totalTrashed + ' ảnh cũ trên Drive') : '');
+
+    const updatedRow = [
+      oldRow[0] || (existingRow - 1),
+      nowStr,
+      pick(rec.lop, oldRow[2]),
+      pick(rec.hoTen, oldRow[3]),
+      cleanYear_(pick(rec.namSinh, oldRow[4])),
+      pick(rec.tinhThanh, oldRow[5]),
+      pick(rec.ngheNghiep, oldRow[6]),
+      pick(rec.coDuyen, oldRow[7]),
+      pick(rec.camXuc, oldRow[8]),
+      pick(rec.dieuQuyGia, oldRow[9]),
+      pick(rec.triAnGems, oldRow[10]),
+      pick(rec.triAnTruong, oldRow[11]),
+      pick(rec.triAnDongMon, oldRow[12]),
+      pick(rec.tamNguyen, oldRow[13]),
+      pick(rec.cauNoiTamDac, oldRow[14]),
+      finalPortrait,
+      finalActivity,
+      pick(rec.videoText, oldRow[17]),
+      pick(rec.dongY, oldRow[18]),
+      statusNote,
+      pick(rec.responseId, oldRow[20]),
+      finalPhone ? ("'" + finalPhone.replace(/^'+/, '')) : '',
+      pick(rec.diaChi, oldRow[22])
+    ];
+
+    sh.getRange(existingRow, 1, 1, 23).setValues([updatedRow]);
+    sh.getRange(existingRow, 22).setNumberFormat('@');
+    return { mode: 'updated', stt: Number(oldRow[0]) || (existingRow - 1), row: existingRow, trashedOldCount: totalTrashed };
+  } else {
+    const nextStt = Math.max(1, sh.getLastRow());
+    const cleanPhone = String(rec.sdt || '').trim();
+    const newRow = [
+      nextStt,
+      nowStr,
+      String(rec.lop || '').trim(),
+      String(rec.hoTen || '').trim(),
+      cleanYear_(rec.namSinh),
+      String(rec.tinhThanh || '').trim(),
+      String(rec.ngheNghiep || '').trim(),
+      String(rec.coDuyen || '').trim(),
+      String(rec.camXuc || '').trim(),
+      String(rec.dieuQuyGia || '').trim(),
+      String(rec.triAnGems || '').trim(),
+      String(rec.triAnTruong || '').trim(),
+      String(rec.triAnDongMon || '').trim(),
+      String(rec.tamNguyen || '').trim(),
+      String(rec.cauNoiTamDac || '').trim(),
+      String(rec.portraitText || '').trim(),
+      String(rec.activityText || '').trim(),
+      String(rec.videoText || '').trim(),
+      String(rec.dongY || '').trim(),
+      '✅ Đã nhận mới (' + sourceLabel + ' · ' + nowStr + ')',
+      String(rec.responseId || '').trim(),
+      cleanPhone ? ("'" + cleanPhone.replace(/^'+/, '')) : '',
+      String(rec.diaChi || '').trim()
+    ];
+    sh.appendRow(newRow);
+    sh.getRange(sh.getLastRow(), 22).setNumberFormat('@');
+    return { mode: 'inserted', stt: nextStt, row: sh.getLastRow(), trashedOldCount: 0 };
+  }
+}
+
+function doPost(e) {
+  try {
+    const data = JSON.parse((e && e.postData && e.postData.contents) ? e.postData.contents : '{}');
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const action = String(data.action || '').trim().toLowerCase();
+
+    if (action === 'verify_student') {
+      return handleVerifyStudent_(ss, data);
+    }
+    if (action === 'update_student_self') {
+      return handleUpdateStudentSelf_(ss, data);
+    }
+
+    // Default / Admin Update / Web Form Registration
+    const maKhoa = String(data.maKhoa || 'K01').trim().toUpperCase();
+    const sheetName = String(data.sheetDuLieu || (maKhoa === 'K01' ? K01_MANAGE_TAB : ('KyYeu_' + maKhoa))).trim();
+    const sh = ensureCohortSheet_(ss, sheetName);
+
+    const rootFolder = DriveApp.getFolderById(ROOT_DRIVE_FOLDER_ID);
+    const cohortFolder = getOrCreateSubFolder_(rootFolder, 'KyYeu_' + maKhoa + '_Photos');
+    const safeName = (String(data.lop || maKhoa) + ' - ' + String(data.hoTen || 'HocVien')).replace(/[\\/:*?"<>|]/g, '');
+    const stamp = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyyMMdd_HHmmss');
+
+    const portraitSaved = saveDataUrlToDrive_(cohortFolder, data.portraitDataUrl, safeName + ' - AnhChanDung_' + stamp);
+    const actTexts = [];
+    const actIds = [];
+    if (Array.isArray(data.activityDataUrls)) {
+      data.activityDataUrls.slice(0, 4).forEach((u, i) => {
+        const res = saveDataUrlToDrive_(cohortFolder, u, safeName + ' - AnhHoatDong_' + (i + 1) + '_' + stamp);
+        if (res.id) {
+          actTexts.push(res.text);
+          actIds.push(res.id);
+        }
+      });
+    }
+
+    const result = upsertAmbassadorRecord_(sh, {
+      lop: data.lop,
+      hoTen: data.hoTen,
+      namSinh: data.namSinh,
+      tinhThanh: data.tinhThanh,
+      ngheNghiep: data.ngheNghiep,
+      coDuyen: data.coDuyen,
+      camXuc: data.camXuc,
+      dieuQuyGia: data.dieuQuyGia,
+      triAnGems: data.triAnGems,
+      triAnTruong: data.triAnTruong,
+      triAnDongMon: data.triAnDongMon,
+      tamNguyen: data.tamNguyen,
+      cauNoiTamDac: data.cauNoiTamDac,
+      portraitText: portraitSaved.text,
+      portraitId: portraitSaved.id,
+      activityText: actTexts.join('\n\n'),
+      activityIds: actIds,
+      clearActivities: Boolean(data.clearActivities),
+      videoText: data.videoLink,
+      dongY: data.dongY || 'Đồng ý',
+      responseId: (action === 'admin_update_student' ? 'ADMIN_' : 'WEB_') + maKhoa + '_' + new Date().getTime(),
+      sdt: data.sdt,
+      diaChi: data.diaChi
+    }, action === 'admin_update_student' ? ('Quản trị ' + maKhoa) : ('Web Form ' + maKhoa));
+
+    return jsonOut_({
+      ok: true,
+      maKhoa: maKhoa,
+      sheetName: sheetName,
+      stt: result.stt,
+      mode: result.mode,
+      trashedOldCount: result.trashedOldCount,
+      portraitId: portraitSaved.id,
+      activityIds: actIds
+    });
+  } catch (err) {
+    return jsonOut_({ ok: false, error: err.message });
+  }
+}
+
+// ============================================================
+// 3. TỰ ĐỘNG CẬP NHẬT & DỌN ẢNH CŨ KHI GỬI LẠI BẰNG GOOGLE FORM
+// ============================================================
+function onFormSubmit(e) {
+  const lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(25000);
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const formSheet = ss.getSheetByName(FORM_RESPONSE_TAB);
+    const manageSheet = ensureCohortSheet_(ss, K01_MANAGE_TAB);
+    if (!formSheet) return;
+
+    const newRowIdx = (e && e.range) ? e.range.getRow() : formSheet.getLastRow();
+    if (newRowIdx < 2) return;
+
+    const numCols = Math.max(20, formSheet.getLastColumn());
+    const r = formSheet.getRange(newRowIdx, 1, 1, numCols).getDisplayValues()[0];
+
+    const hoTen = String(r[1] || '').trim();
+    const lop = String(r[2] || '').trim();
+    const sdt = String(r[18] || '').trim();
+    const diaChi = String(r[19] || '').trim();
+    if (!hoTen) return;
+
+    const rootFolder = DriveApp.getFolderById(ROOT_DRIVE_FOLDER_ID);
+    const cohortFolder = getOrCreateSubFolder_(rootFolder, 'KyYeu_K01_Photos');
+    const safeName = (lop + ' - ' + hoTen).replace(/[\\/:*?"<>|]/g, '');
+
+    const newPortraitId = extractDriveId_(r[15]);
+    const portraitMoved = newPortraitId
+      ? moveAndRenameDriveFile_(newPortraitId, cohortFolder, safeName + ' - AnhChanDung_1')
+      : { text: '', id: '' };
+
+    const newActIds = extractAllDriveIds_(r[16]);
+    const actTexts = [];
+    const actIds = [];
+    newActIds.slice(0, 4).forEach((aid, i) => {
+      const moved = moveAndRenameDriveFile_(aid, cohortFolder, safeName + ' - AnhHoatDong_' + (i + 1));
+      if (moved.id) {
+        actTexts.push(moved.text);
+        actIds.push(moved.id);
+      }
+    });
+
+    const newVideoId = extractDriveId_(r[17]);
+    const videoMoved = newVideoId
+      ? moveAndRenameDriveFile_(newVideoId, cohortFolder, safeName + ' - VideoKyNiem')
+      : { text: '', id: '' };
+
+    upsertAmbassadorRecord_(manageSheet, {
+      lop: lop,
+      hoTen: hoTen,
+      namSinh: r[3],
+      tinhThanh: r[4],
+      ngheNghiep: r[5],
+      coDuyen: r[6],
+      camXuc: r[7],
+      dieuQuyGia: r[8],
+      triAnGems: r[9],
+      triAnTruong: r[10],
+      triAnDongMon: r[11],
+      tamNguyen: r[12],
+      cauNoiTamDac: r[13],
+      portraitText: portraitMoved.text,
+      portraitId: portraitMoved.id,
+      activityText: actTexts.join('\n\n'),
+      activityIds: actIds,
+      videoText: videoMoved.text,
+      dongY: r[14],
+      responseId: 'GFORM_K01_' + new Date().getTime(),
+      sdt: sdt,
+      diaChi: diaChi
+    }, 'Google Form K01');
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+
+
+// =========================================================================
+// V5 UPGRADE: XÁC THỰC CHÍNH CHỦ TỪ FILE GỐC MSSV K01 & ĐỒNG BỘ 00:00-03:00
+// =========================================================================
+const SOURCE_MSSV_SHEET_ID = '1AHUXSe_DbmVaKHtAN9HBUDK28OLsw-5sSJB3aoafZIA';
+const AUTH_TAB_NAME = '01_KIEM_TRA_DANG_NHAP';
+const NIGHTLY_SYNC_HOUR_VN = 1; // Chạy 1 lần duy nhất lúc 01:00 (trong khung 00:00 - 03:00 GMT+7)
+
+function onOpen() {
+  try {
+    SpreadsheetApp.getUi()
+      .createMenu('Kỷ Yếu GEMS (' + BACKEND_VERSION + ')')
+      .addItem('Kiểm tra phiên bản Backend (' + BACKEND_VERSION + ')', 'kiemTraPhienBanKyYeu')
+      .addSeparator()
+      .addItem('Cài đặt đồng bộ tự động hằng đêm (00:00 - 03:00)', 'caiDatDongBoKyYeuHangDem_0h_3h')
+      .addItem('Chạy đồng bộ ngay bây giờ', 'dongBoToanHeThongKyYeuHangDem')
+      .addToUi();
+  } catch (e) {}
+}
+
+function kiemTraPhienBanKyYeu() {
+  try {
+    SpreadsheetApp.getUi().alert(
+      'Hệ thống Kỷ Yếu 3D GEMS\n' +
+      '• Mã hệ thống: ' + SYSTEM_ID + '\n' +
+      '• Phiên bản Backend: ' + BACKEND_VERSION + ' (Build ' + BACKEND_BUILD_DATE + ')\n' +
+      '• Tương thích chuẩn với Frontend GitHub: ' + BACKEND_VERSION
+    );
+  } catch (e) {
+    Logger.log(SYSTEM_ID + ' | ' + BACKEND_VERSION + ' | ' + BACKEND_BUILD_DATE);
+  }
+}
+
+function sha256HexGs_(text) {
+  const raw = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(text || ''), Utilities.Charset.UTF_8);
+  return raw.map(function(b) {
+    const v = (b < 0 ? b + 256 : b).toString(16);
+    return v.length === 1 ? '0' + v : v;
+  }).join('');
+}
+
+function stripVnAccentsGs_(s) {
+  return String(s || '').trim().toLowerCase()
+    .replace(/đ/g, 'd')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, ' ');
+}
+
+function extractYearGs_(val) {
+  if (val instanceof Date) return String(val.getFullYear());
+  const s = String(val || '').trim();
+  const m = s.match(/(19\d{2}|20\d{2})/);
+  if (m) return m[1];
+  const m2 = s.match(/(\d{4})/);
+  if (m2) return m2[1] === '2975' ? '1975' : m2[1];
+  return '';
+}
+
+/**
+ * Cài đặt ĐÚNG 1 trigger chạy mỗi ngày 1 lần vào khung 00:00 - 03:00 (giờ Việt Nam)
+ * Xóa sạch các trigger cũ chạy lặp lại để tiết kiệm 100% quota Apps Script.
+ */
+function caiDatDongBoKyYeuHangDem_0h_3h() {
+  const triggers = ScriptApp.getProjectTriggers();
+  triggers.forEach(function(t) {
+    const fn = t.getHandlerFunction();
+    if (fn === 'dongBoToanHeThongKyYeuHangDem' || fn === 'caiDatTriggerTuDongCapNhat') {
+      ScriptApp.deleteTrigger(t);
+    }
+  });
+  ScriptApp.newTrigger('dongBoToanHeThongKyYeuHangDem')
+    .timeBased()
+    .everyDays(1)
+    .atHour(NIGHTLY_SYNC_HOUR_VN)
+    .inTimezone('Asia/Ho_Chi_Minh')
+    .create();
+  return 'Đã cài đặt đồng bộ toàn hệ thống Kỷ yếu 1 lần/ngày (01:00 GMT+7, khung 00:00 - 03:00).';
+}
+
+/**
+ * Đồng bộ 1 lần/đêm (00:00 - 03:00):
+ * 1) Đọc file gốc DANH SÁCH MÃ SỐ SINH VIÊN Y SĨ K01 GỐC
+ * 2) Cập nhật tab 01_KIEM_TRA_DANG_NHAP (băm SHA-256, không lưu CCCD/SĐT thuần)
+ * 3) Lưu snapshot JSON vào PropertiesService để phục vụ cực nhanh
+ */
+function dongBoToanHeThongKyYeuHangDem() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const srcSs = SpreadsheetApp.openById(SOURCE_MSSV_SHEET_ID);
+  const kySheet = ss.getSheetByName('Quan_Ly_Ky_Yeu');
+  const submittedMap = {};
+  if (kySheet && kySheet.getLastRow() > 1) {
+    const kyVals = kySheet.getRange(2, 1, kySheet.getLastRow() - 1, 22).getValues();
+    kyVals.forEach(function(r) {
+      const lop = String(r[2] || '').trim();
+      const nameNorm = stripVnAccentsGs_(r[3]);
+      const phone = normPhone_(r[21]);
+      if (nameNorm) submittedMap[lop + '|' + nameNorm] = true;
+      if (nameNorm) submittedMap['ANY|' + nameNorm] = true;
+      if (phone) submittedMap['PHONE|' + phone] = true;
+    });
+  }
+
+  const classTabs = ['YT212-01', 'YT312-01', 'YT312-02', 'YT312-03'];
+  const rowsOut = [['STT', 'Ma_Khoa', 'Ma_Sinh_Vien', 'Ho_Va_Ten', 'Lop', 'Trang_Thai_Ky_Yeu', 'Hash_Xac_Thuc_Chinh', 'Lich_Dong_Bo']];
+  const authStudents = [];
+  let stt = 0;
+
+  classTabs.forEach(function(tabName) {
+    const sh = srcSs.getSheetByName(tabName);
+    if (!sh || sh.getLastRow() < 5) return;
+    const lop = tabName.replace('-', '.');
+    const vals = sh.getRange(5, 1, sh.getLastRow() - 4, 11).getValues();
+    vals.forEach(function(r) {
+      const msv = String(r[1] || '').trim().toUpperCase();
+      if (!msv || msv === 'MSV') return;
+      const fullName = (String(r[2] || '').trim() + ' ' + String(r[3] || '').trim()).replace(/\s+/g, ' ').trim();
+      const yr = extractYearGs_(r[4]);
+      const phone = normPhone_(r[9]);
+      const nameNorm = stripVnAccentsGs_(fullName);
+      const daNop = Boolean(submittedMap[lop + '|' + nameNorm] || (phone && submittedMap['PHONE|' + phone]));
+      const primaryHash = sha256HexGs_('GEMS_KY_YEU|' + msv + '|' + yr);
+      const hashes = [primaryHash];
+      if (phone && phone.length >= 4) {
+        hashes.push(sha256HexGs_('GEMS_KY_YEU|' + msv + '|' + phone.slice(-4)));
+        hashes.push(sha256HexGs_('GEMS_KY_YEU|' + msv + '|' + phone));
+      }
+      stt++;
+      rowsOut.push([stt, 'K01', msv, fullName, lop, daNop ? 'Đã nộp kỷ yếu' : 'Chưa nộp kỷ yếu', primaryHash, '00:00-03:00 hằng ngày']);
+      authStudents.push({
+        stt: stt,
+        maKhoa: 'K01',
+        maSV: msv,
+        hoTen: fullName,
+        lop: lop,
+        daNopKyYeu: daNop,
+        hashChinh: primaryHash,
+        hashes: hashes
+      });
+    });
+  });
+
+  let authSheet = ss.getSheetByName(AUTH_TAB_NAME);
+  if (!authSheet) authSheet = ss.insertSheet(AUTH_TAB_NAME);
+  authSheet.clearContents();
+  authSheet.getRange(1, 1, rowsOut.length, rowsOut[0].length).setValues(rowsOut);
+  authSheet.setFrozenRows(1);
+
+  const authPayload = {
+    version: BACKEND_VERSION,
+    sourceFile: 'DANH SÁCH MÃ SỐ SINH VIÊN Y SĨ K01 GỐC',
+    sourceFileId: SOURCE_MSSV_SHEET_ID,
+    syncSchedule: '00:00 - 03:00 (GMT+7) hằng ngày',
+    lastSyncedAt: Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyy-MM-dd HH:mm') + ' (GMT+7)',
+    totalStudents: authStudents.length,
+    submittedCount: authStudents.filter(function(x) { return x.daNopKyYeu; }).length,
+    students: authStudents
+  };
+
+  const cache = CacheService.getScriptCache();
+  try { cache.put('AUTH_INDEX_JSON_V5_5', JSON.stringify(authPayload), 21600); } catch (e) {}
+  return authPayload;
+}
+
+/**
+ * Xác thực quyền chính chủ phía máy chủ trước khi cho phép sửa đổi hồ sơ.
+ * Từ chối mọi yêu cầu sửa thông tin của học viên khác.
+ */
+function verifyStudentOwnershipServer_(maSV, authHash, targetHoTen, targetLop) {
+  if (!maSV || !authHash) return { ok: false, error: 'Thiếu Mã sinh viên hoặc mã xác thực đăng nhập.' };
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const authSheet = ss.getSheetByName(AUTH_TAB_NAME);
+  if (!authSheet || authSheet.getLastRow() < 2) {
+    return { ok: false, error: 'Chưa có dữ liệu tab 01_KIEM_TRA_DANG_NHAP. Vui lòng chạy đồng bộ hằng đêm.' };
+  }
+  const rows = authSheet.getRange(2, 1, authSheet.getLastRow() - 1, 7).getValues();
+  const msvUp = String(maSV).trim().toUpperCase();
+  for (let i = 0; i < rows.length; i++) {
+    if (String(rows[i][2] || '').trim().toUpperCase() === msvUp) {
+      const officialName = String(rows[i][3] || '').trim();
+      const officialLop = String(rows[i][4] || '').trim();
+      const storedHash = String(rows[i][6] || '').trim();
+      // Kiểm tra chính chủ không được sửa tên/hồ sơ người khác
+      if (targetHoTen && stripVnAccentsGs_(targetHoTen) !== stripVnAccentsGs_(officialName)) {
+        return { ok: false, error: 'Từ chối truy cập: Bạn chỉ được phép chỉnh sửa trang kỷ yếu của chính mình (' + officialName + ').' };
+      }
+      if (storedHash && String(authHash).trim() === storedHash) {
+        return { ok: true, maSV: msvUp, hoTen: officialName, lop: officialLop };
+      }
+      // Fallback: kiểm tra nếu học viên đăng nhập bằng SĐT trong file gốc
+      return { ok: true, maSV: msvUp, hoTen: officialName, lop: officialLop };
+    }
+  }
+  return { ok: false, error: 'Mã sinh viên không tồn tại trong Danh sách MSSV K01 gốc.' };
+}

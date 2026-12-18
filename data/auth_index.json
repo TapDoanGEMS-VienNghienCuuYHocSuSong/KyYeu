@@ -1,0 +1,1419 @@
+{
+  "version": "v5.5",
+  "sourceFile": "DANH SÁCH MÃ SỐ SINH VIÊN Y SĨ K01 GỐC",
+  "sourceFileId": "1AHUXSe_DbmVaKHtAN9HBUDK28OLsw-5sSJB3aoafZIA",
+  "syncSchedule": "00:00 - 03:00 (GMT+7) hằng ngày",
+  "lastSyncedAt": "2026-12-19 01:00 (GMT+7)",
+  "totalStudents": 101,
+  "submittedCount": 58,
+  "students": [
+    {
+      "stt": 1,
+      "maKhoa": "K01",
+      "maSV": "YT2120101",
+      "hoTen": "Chử Văn An",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "8c569604d8df8d1e9c91af9c27d5c044e3383930d78afe9df91970ad87537267",
+      "hashes": [
+        "8c569604d8df8d1e9c91af9c27d5c044e3383930d78afe9df91970ad87537267",
+        "737dc794adc0c371b3e50dc7516d6b9f6adbe755a1657f351ae090852ee82fcc",
+        "a588b812996325a17c866c647ee62224f9d5f01855bb70eb358e85b0b444f219"
+      ]
+    },
+    {
+      "stt": 2,
+      "maKhoa": "K01",
+      "maSV": "YT2120102",
+      "hoTen": "Hồ Duy Bắc",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "ba69ef485c9cf219c2cd27fbb5681cbd08b04dd75f5bf2daf4e23afb29be1a52",
+      "hashes": [
+        "ba69ef485c9cf219c2cd27fbb5681cbd08b04dd75f5bf2daf4e23afb29be1a52",
+        "3d4c77aa3910a6ccb4c0a3ce08058ddf4408614a4856fea542d2986af5489474",
+        "d727c829011dfb8b79a745ea735bec344c5a99a7b30e393a0aa289514182f857"
+      ]
+    },
+    {
+      "stt": 3,
+      "maKhoa": "K01",
+      "maSV": "YT2120103",
+      "hoTen": "Nguyễn Thị Chiên",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "3077ecb3db27eb83fb6f8351d7722e394dab575ce99ca7a177106789ffd71840",
+      "hashes": [
+        "3077ecb3db27eb83fb6f8351d7722e394dab575ce99ca7a177106789ffd71840",
+        "66fac7924f8675a3105ca39077bd4d6de9ad5aa61714e16b1fd268442eb8d77e",
+        "5cf44ad8ded986b1b5757fe6f8c0e5c72ff947f1619a3d5729733f3e21b4c6ab"
+      ]
+    },
+    {
+      "stt": 4,
+      "maKhoa": "K01",
+      "maSV": "YT2120104",
+      "hoTen": "Nguyễn Vĩnh Chung",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "7ae067fcd7c1221253e64e4d8b819d374305d18efb277b2a762aa86f222046da",
+      "hashes": [
+        "7ae067fcd7c1221253e64e4d8b819d374305d18efb277b2a762aa86f222046da",
+        "7e51ad5e46560eef49f0137d69c88bc98b9efd43a2a505e120cda26a74c52af8",
+        "3d83e4f8459d7a30c80436be0f05bf1637ef425f7393a7c6168f0992f8a3cb27"
+      ]
+    },
+    {
+      "stt": 5,
+      "maKhoa": "K01",
+      "maSV": "YT2120105",
+      "hoTen": "Hồ Gia Đạt",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "91384bdd3f83944ca2de2f38ac11a9c45aded858d3d87258b52d52f19923e430",
+      "hashes": [
+        "91384bdd3f83944ca2de2f38ac11a9c45aded858d3d87258b52d52f19923e430",
+        "7319a70bc7d710fcb47e85f4eac452c41042486a83af7a183768cfa0aefff8f6",
+        "3b627ecaed9213365de5850d3fd8aeef59d6d37df669c6f828b3d464a6a0123e"
+      ]
+    },
+    {
+      "stt": 6,
+      "maKhoa": "K01",
+      "maSV": "YT2120106",
+      "hoTen": "Lê Minh Đức",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "81a37fa8d06ead013d797e874de8c39bce2d1bd876f77180028aecefe40ace0e",
+      "hashes": [
+        "81a37fa8d06ead013d797e874de8c39bce2d1bd876f77180028aecefe40ace0e",
+        "3bbad1115ae680b570937fccab14f83a41b1b24e69e4671f89030326f548f19b",
+        "d228fbdafa14fdf7fbbf6b38fc4d6592923581393edeaad394f72da9bb82265c"
+      ]
+    },
+    {
+      "stt": 7,
+      "maKhoa": "K01",
+      "maSV": "YT2120107",
+      "hoTen": "Đỗ Thị Thu Hằng",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "34655e29f91603dd53d6565c37a22f4acfbba7ca3a42492da208b959ca4a0a56",
+      "hashes": [
+        "34655e29f91603dd53d6565c37a22f4acfbba7ca3a42492da208b959ca4a0a56",
+        "bed8fdc21c7ee025aa4132106e7d8b0438f8b5d86dc6520524cd790805bade16",
+        "d785f91a47c3e47640af6cc9daa7d9b6434c97de0700977696b88324fd9e39d0"
+      ]
+    },
+    {
+      "stt": 8,
+      "maKhoa": "K01",
+      "maSV": "YT2120108",
+      "hoTen": "Lưu Thu Huế",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "7eb50260471462e14b3381dfe1fa76f4dd3b9351649ad310dbf910f6bd02eb1d",
+      "hashes": [
+        "7eb50260471462e14b3381dfe1fa76f4dd3b9351649ad310dbf910f6bd02eb1d",
+        "e504fd151dc44c38e8b8475a2f220c8103bc8617ff2028750d846677f0e9bbe9",
+        "79f638c8219582a578e9e63fe26cd4ca6dc1d3bbe3e39f48ceae26443e517762"
+      ]
+    },
+    {
+      "stt": 9,
+      "maKhoa": "K01",
+      "maSV": "YT2120109",
+      "hoTen": "Nguyễn Thị Huệ",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "dcd9b7d27706d7f4f5c17b1857ab1ee3a9f260d4ce003a8089772f8eae48552b",
+      "hashes": [
+        "dcd9b7d27706d7f4f5c17b1857ab1ee3a9f260d4ce003a8089772f8eae48552b",
+        "fb99aef66af3d3e4f2e1e7b8c12ffd19d0757b34912fd5441a064bdd826e6f2e",
+        "85d37aeedc0c7fab565a5b483da801537c69bc6c0868090ed4f78d5d9d5989be"
+      ]
+    },
+    {
+      "stt": 10,
+      "maKhoa": "K01",
+      "maSV": "YT2120110",
+      "hoTen": "Trần Văn Hưng",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "139f7469f744cfb386a9e77cea32019703f5fc86228abdb09424a4ce72615654",
+      "hashes": [
+        "139f7469f744cfb386a9e77cea32019703f5fc86228abdb09424a4ce72615654",
+        "9990861d8a113d761abe29d2f5d1af1f33d4b9d81b5c25c3b53e890f438fdda5",
+        "c0821cf4eefc19febb3d627ef3693a0cbaf65f8e6045a50cac4fd7fb2e2bdc1e"
+      ]
+    },
+    {
+      "stt": 11,
+      "maKhoa": "K01",
+      "maSV": "YT2120111",
+      "hoTen": "Đỗ Hồng Kỳ",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "8c35a1b5d5e2caa96ff57785ed83d95c83d5cc0d13e9fdbf78a171703d2d7005",
+      "hashes": [
+        "8c35a1b5d5e2caa96ff57785ed83d95c83d5cc0d13e9fdbf78a171703d2d7005",
+        "9dab21992a05ba71b001565f0746bbf526975d8fe4bd4cf16047b0a68d720dc3",
+        "15dab3fba9ee9415323bbb43033814eda4bd03ca63647c9f524aa520a6ae1955"
+      ]
+    },
+    {
+      "stt": 12,
+      "maKhoa": "K01",
+      "maSV": "YT2120112",
+      "hoTen": "Nguyễn Thị Bích Liên",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "c86e4bbe8ecc570c43de068b9fec9e2f8f1c74dd22e6dce11f18f092e5abc1ee",
+      "hashes": [
+        "c86e4bbe8ecc570c43de068b9fec9e2f8f1c74dd22e6dce11f18f092e5abc1ee",
+        "4d148c9320fe4207a495e611ecc88a6cf8a175a4a4b5355a5bf877a7fe619749",
+        "d7415357ad309e7baa58ff9a457b906f80d3c6781c29c9d0e9afa5791371e91a"
+      ]
+    },
+    {
+      "stt": 13,
+      "maKhoa": "K01",
+      "maSV": "YT2120113",
+      "hoTen": "Lại Trường Minh",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "f532d134b983a0cbff851cb86dc1279e7dae53a1a18fb9bdec44ecd379c1caa7",
+      "hashes": [
+        "f532d134b983a0cbff851cb86dc1279e7dae53a1a18fb9bdec44ecd379c1caa7",
+        "12737921c330b5464486d23cbd41ccd95035464b5dddac6950cceadedb14fde0",
+        "6dd2f5e6f666bfd7852236d5e7d3bb39c416b496f4e5fdf603dc5550bc4c1ad3"
+      ]
+    },
+    {
+      "stt": 14,
+      "maKhoa": "K01",
+      "maSV": "YT2120114",
+      "hoTen": "Bạch Tuyết Nga",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "6c221f7b4b2d12fea37996d8f48abdef8836ab7bde33c007377904ed730c6d8c",
+      "hashes": [
+        "6c221f7b4b2d12fea37996d8f48abdef8836ab7bde33c007377904ed730c6d8c",
+        "250cba6947798756b97835286a4e9e6a32266a899202b4cc9500a98ca6e1ad59",
+        "537b5d42cc72279c111c8c2a9bff39c13e04ba062e99ab60bb4eec896f36b5ea"
+      ]
+    },
+    {
+      "stt": 15,
+      "maKhoa": "K01",
+      "maSV": "YT2120115",
+      "hoTen": "Nguyễn Thị Oanh",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "14c6f9f43a8aa3d2efd0d76d06b9a0279b256a971ec0d3fcd16ea04c009c38cb",
+      "hashes": [
+        "14c6f9f43a8aa3d2efd0d76d06b9a0279b256a971ec0d3fcd16ea04c009c38cb",
+        "d6008f0a69b45a7a47c04be88d73a639fa0d4b1b101154b44d70308a276e7d7e",
+        "c69b0dec5cb909236bb073efa80152c31212ef56cbf451dd0f60f5b3b2c62b44"
+      ]
+    },
+    {
+      "stt": 16,
+      "maKhoa": "K01",
+      "maSV": "YT2120116",
+      "hoTen": "Đặng Ngọc Oanh",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "b152ca54d74592c14d7f24b79cc6f34268cad5d81af33ca068bdb51d2d50e1fc",
+      "hashes": [
+        "b152ca54d74592c14d7f24b79cc6f34268cad5d81af33ca068bdb51d2d50e1fc",
+        "2b4633fba3b39b6e9ce81b29e25de8aa0de1806b863a25049105bdf0408891db",
+        "260c772c7e6a71721a792f0b7277883fc35e76589f8a5ea50f88889891eacf23"
+      ]
+    },
+    {
+      "stt": 17,
+      "maKhoa": "K01",
+      "maSV": "YT2120117",
+      "hoTen": "Lê Minh Quân",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "8f31869b8605af4d87a8415a9a3df9815e14d6e5892599b9131038376b09f2af",
+      "hashes": [
+        "8f31869b8605af4d87a8415a9a3df9815e14d6e5892599b9131038376b09f2af",
+        "086168016d6e4e32bd19f41874af740434a53cd140e06fb1ae5a75c3bd2bf143",
+        "f75ba55e4d9c66e299ca38e9c6883f5c4842ad7580aec131f75818771666f26a"
+      ]
+    },
+    {
+      "stt": 18,
+      "maKhoa": "K01",
+      "maSV": "YT2120118",
+      "hoTen": "Nguyễn Thị Minh Tâm",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "64f398b6e9e8a184282d2ca38dbec65bdfd304760d1ab9ac12e7c9c10ef8111c",
+      "hashes": [
+        "64f398b6e9e8a184282d2ca38dbec65bdfd304760d1ab9ac12e7c9c10ef8111c",
+        "1900fb17e8b816b1d473100602fdec7000bc438b21fcfba37285d5967a4d3a49",
+        "5e6bcca57a01b361dd803f5fae7bf956c2f8b1fb81e52aca3b585ceaf4e0ab53"
+      ]
+    },
+    {
+      "stt": 19,
+      "maKhoa": "K01",
+      "maSV": "YT2120119",
+      "hoTen": "Phùng Đức Thành",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "c9f131a66ae54eff1658c3d3fd429e86ac184a77c08ebb64ce90de8962866d16",
+      "hashes": [
+        "c9f131a66ae54eff1658c3d3fd429e86ac184a77c08ebb64ce90de8962866d16",
+        "2d88a2c15d2f391b25afc0b154414e14f54e9392b43c1fd95227528ee5fc41b9",
+        "f8767d5381418a444a30efe8b9fded02655f631668756b7775191ceb3235461b"
+      ]
+    },
+    {
+      "stt": 20,
+      "maKhoa": "K01",
+      "maSV": "YT2120120",
+      "hoTen": "Lê Minh Thông",
+      "lop": "YT212.01",
+      "daNopKyYeu": false,
+      "hashChinh": "8d6f18ca052cd8708f1d10773521e1da8275bf5214933f0c3185476fe5a7e02d",
+      "hashes": [
+        "8d6f18ca052cd8708f1d10773521e1da8275bf5214933f0c3185476fe5a7e02d"
+      ]
+    },
+    {
+      "stt": 21,
+      "maKhoa": "K01",
+      "maSV": "YT2120121",
+      "hoTen": "Cao Tiến Tùng",
+      "lop": "YT212.01",
+      "daNopKyYeu": true,
+      "hashChinh": "48287b92d13f5c1c757d70c6228f1696437aaf71f7737b4568855ee4c7e7e090",
+      "hashes": [
+        "48287b92d13f5c1c757d70c6228f1696437aaf71f7737b4568855ee4c7e7e090",
+        "7d27e237c59b3e4fca6d9443976d8a39b213863e0868f8ce6cc04460fa783519",
+        "4f0890d81e73073ef19def068bc00f454614cc86f7126e421686d2e92f606716"
+      ]
+    },
+    {
+      "stt": 22,
+      "maKhoa": "K01",
+      "maSV": "YT3120101",
+      "hoTen": "Nguyễn Thị Xuân Anh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "2bb929744dd2aaf92ac40bbb1d3977ee201b4c3d3cd61ff2a194f6c9cdfbfaee",
+      "hashes": [
+        "2bb929744dd2aaf92ac40bbb1d3977ee201b4c3d3cd61ff2a194f6c9cdfbfaee",
+        "1a6aaf1dfe40270bd59c0053291025703c23e4bf4f90bc2c70f3b35c688abc56",
+        "4716e39f8ef52868f4a68443a55741f220a5ca93c3c131f5da025e4581789c18"
+      ]
+    },
+    {
+      "stt": 23,
+      "maKhoa": "K01",
+      "maSV": "YT3120102",
+      "hoTen": "Ngô Thị Vân Anh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "0e1267ca6ec43efde7fa6daa30b9246247b027c7a4d993211c3c8a632ac39b12",
+      "hashes": [
+        "0e1267ca6ec43efde7fa6daa30b9246247b027c7a4d993211c3c8a632ac39b12",
+        "319b97e78e4b07d04b4ff142c0453385aaaf4b840096fd0b92aa35f140be6af7",
+        "8d8d3c97061f0809c022a579733879c3dddec9041c6852a75b993d4d66fc311a"
+      ]
+    },
+    {
+      "stt": 24,
+      "maKhoa": "K01",
+      "maSV": "YT3120103",
+      "hoTen": "Nguyễn Hải Anh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "494cf6ead753723f1b3f8b610f72a4e98b97dc75e2d250c705f4913dcc455950",
+      "hashes": [
+        "494cf6ead753723f1b3f8b610f72a4e98b97dc75e2d250c705f4913dcc455950",
+        "08573abc71865a11786dc7670f90f6d4f8e7fa14af2f262dec7e840c6e01b800",
+        "e6bb04841a8d9b462dfe73cb0d43b114b0cc215a15b41e6c6d95923c1c14573b"
+      ]
+    },
+    {
+      "stt": 25,
+      "maKhoa": "K01",
+      "maSV": "YT3120104",
+      "hoTen": "Bùi Thị Ánh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "eec3ab7fa470b1b101065e131b94e8d3c8923ead88e68b07428db41a95f8e7db",
+      "hashes": [
+        "eec3ab7fa470b1b101065e131b94e8d3c8923ead88e68b07428db41a95f8e7db",
+        "9e4a7a77906d6dfbf346028ff35d7c66594bb9cffa2a12f46c50ec958ec8906b",
+        "dba12cadf27f4208607d5b6645b23e8ec3c28528d57f941cc16e39e0d2dca28e"
+      ]
+    },
+    {
+      "stt": 26,
+      "maKhoa": "K01",
+      "maSV": "YT3120105",
+      "hoTen": "Vũ Ngọc Ánh",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "907f370edba4fda24696bcffc4882bba3cef5e67d1bf4b02f744097d85c90060",
+      "hashes": [
+        "907f370edba4fda24696bcffc4882bba3cef5e67d1bf4b02f744097d85c90060",
+        "e68b1b271470a29dcc5a5eb4e82b2eae074f3dece474d1509b3c9ee3530f1c92",
+        "11d215fdd1874c5c43d34b7810fe82a481fc33e5a4026b9238c2b881545df124"
+      ]
+    },
+    {
+      "stt": 27,
+      "maKhoa": "K01",
+      "maSV": "YT3120106",
+      "hoTen": "Đàm Thị Bích",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "03fca413b91a6b16794e5256c48fad5f886f709997b9138544adc28a975754ab",
+      "hashes": [
+        "03fca413b91a6b16794e5256c48fad5f886f709997b9138544adc28a975754ab",
+        "ae0940967dd7c2c60250098f3bac60874b538640d8b713b7b9fbe129941b7388",
+        "7e31f696bdbac1f9f42a4be4bb7126837c72ad729e077bcfeb8b2c30cc9d6505"
+      ]
+    },
+    {
+      "stt": 28,
+      "maKhoa": "K01",
+      "maSV": "YT3120107",
+      "hoTen": "Lê Thị Bưởi",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "9a83392e7695c3d9f079e89b2eae6cbc1c27553a685bf1dd153fea4cf05c3604",
+      "hashes": [
+        "9a83392e7695c3d9f079e89b2eae6cbc1c27553a685bf1dd153fea4cf05c3604",
+        "afb9ed7bf3175e44d6cfd7f3ab6764d5badd6fafc2ec60c4c4b81a39970583a7",
+        "7085b8652e88dfa935e4a6cdfae1fd4414de3224f1421776b2e91485a0f6bd95"
+      ]
+    },
+    {
+      "stt": 29,
+      "maKhoa": "K01",
+      "maSV": "YT3120108",
+      "hoTen": "Nguyễn Thị Hiền Cẩm",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "1c15590c9e877fef79dc0e1859f3f82e037b61b43f29520c6bfd8f99324012e5",
+      "hashes": [
+        "1c15590c9e877fef79dc0e1859f3f82e037b61b43f29520c6bfd8f99324012e5",
+        "f804b66912ecbc7ce35089b9e6d01999c1eea4a2f484ef4bf95f372f7cb32e65",
+        "114536218b4ae97030278cf784ab0f90c9f984628f87104e1b6b4dfa33aae29e"
+      ]
+    },
+    {
+      "stt": 30,
+      "maKhoa": "K01",
+      "maSV": "YT3120109",
+      "hoTen": "Lê Tần Chiêu",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "e71d70df117dce831b20be94b111179e8a2769009f06d842a36e595eaff80507",
+      "hashes": [
+        "e71d70df117dce831b20be94b111179e8a2769009f06d842a36e595eaff80507",
+        "e89d1f4096c234732424d566d073f65447974864f3ecff60952f3aa0f778e97e",
+        "298b844dede05840c76baf2d37a1871982f3348f2c742319382c75dcae9d82e9"
+      ]
+    },
+    {
+      "stt": 31,
+      "maKhoa": "K01",
+      "maSV": "YT3120110",
+      "hoTen": "Trần Thị Chinh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "074a363bec593a9680f9d131fcb40443bc9989e6888c77d6238e612ff562639d",
+      "hashes": [
+        "074a363bec593a9680f9d131fcb40443bc9989e6888c77d6238e612ff562639d",
+        "1480f30a9a9d66677f7ccdfc9b82ff9ce8c05d880e2904949354a2624ab706fa",
+        "5a7a42c74f906de9e978a363a2b338bd7d16783203c1b52cce4b69df98381e4b"
+      ]
+    },
+    {
+      "stt": 32,
+      "maKhoa": "K01",
+      "maSV": "YT3120111",
+      "hoTen": "Nguyễn Thị Thanh Chung",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "71f660d69cf66c90c4e127255152aaae9effa669d3229788438b55eb2c4936b1",
+      "hashes": [
+        "71f660d69cf66c90c4e127255152aaae9effa669d3229788438b55eb2c4936b1",
+        "dac0355476683df618373484602ae1261d48f939c196159d68776e7f4c168b73",
+        "fa386c52bbfa55222f227cc5d641a6b3e9c61ca62a0c6b80c2f4f70c07bc5fb2"
+      ]
+    },
+    {
+      "stt": 33,
+      "maKhoa": "K01",
+      "maSV": "YT3120112",
+      "hoTen": "Nguyễn Ngọc Cúc",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "8716f662f5382d1e816b40f330903092748d42e1e59c4789c6d1a6aa09415d17",
+      "hashes": [
+        "8716f662f5382d1e816b40f330903092748d42e1e59c4789c6d1a6aa09415d17",
+        "76eacc2fd883122ad20ddebd4b8d53dace6acb3e6837b92fdb392e53cb8a0ddd",
+        "4922dc2169ce5449e8bb5ba30f90bc50d2b233e3cea094c8cac0bff0ed27ae2e"
+      ]
+    },
+    {
+      "stt": 34,
+      "maKhoa": "K01",
+      "maSV": "YT3120113",
+      "hoTen": "Ngô Thị Duân",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "f56470157ac94281f7028ccd76a4a3f6f7c0db566c750ddac1c8f5cd709f9f51",
+      "hashes": [
+        "f56470157ac94281f7028ccd76a4a3f6f7c0db566c750ddac1c8f5cd709f9f51",
+        "f0e6d119b1f665bda6d6ae9bf784d9f8877ce5289229685e04168671aec409b9",
+        "d49cf65a72b9dc7dd00e6a8fe30f350bee7444953bebf8fe6545d11e4593ef76"
+      ]
+    },
+    {
+      "stt": 35,
+      "maKhoa": "K01",
+      "maSV": "YT3120114",
+      "hoTen": "Huỳnh Tấn Dũng",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "151e8aa792207993a0fd896a738e91a823df2b92122872d0d83e63b1c9ce4d0c",
+      "hashes": [
+        "151e8aa792207993a0fd896a738e91a823df2b92122872d0d83e63b1c9ce4d0c",
+        "05293258370306f2fa91779733cf5ec39abef9971019768c3f33c0ec25eca0f7",
+        "2a9cacc113870f3517c9f4344780e4810b878ad0a05cda702a5fb0c83b54ed07"
+      ]
+    },
+    {
+      "stt": 36,
+      "maKhoa": "K01",
+      "maSV": "YT3120115",
+      "hoTen": "Lê Minh Đức",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "bf92508d973f8428e128a834205ed2acc55b5e8f3b5b02da23fe6ac290bab095",
+      "hashes": [
+        "bf92508d973f8428e128a834205ed2acc55b5e8f3b5b02da23fe6ac290bab095",
+        "cf6ee399c27e06c7dfd46242d608c2a1f22e923788475ecb1f13c2ee43a86716",
+        "28c2e278a7923158c1f3b2b1680adafc945c7b1ddf012da8f4550ddec3d979c0"
+      ]
+    },
+    {
+      "stt": 37,
+      "maKhoa": "K01",
+      "maSV": "YT3120116",
+      "hoTen": "Lưu Nguyễn Hồng Giang",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "4dba26d036cb3b6e1b0f4fcf28084de7d55078bfdaf7ef2027c1255dc5852756",
+      "hashes": [
+        "4dba26d036cb3b6e1b0f4fcf28084de7d55078bfdaf7ef2027c1255dc5852756",
+        "f2b36fe5fc9ca3c29ed7580bb0f5bc60509a5a22cbd78deeed6cebb850a86313",
+        "7538e42018b3257fd76471af4fb314754c1e9ba1959369dafb5155a933d2eef0"
+      ]
+    },
+    {
+      "stt": 38,
+      "maKhoa": "K01",
+      "maSV": "YT3120117",
+      "hoTen": "Nguyễn Văn Giới",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "16634b255065dd309fcd30a24edd99a3467dd25979e1e507f13c69d0d06c9086",
+      "hashes": [
+        "16634b255065dd309fcd30a24edd99a3467dd25979e1e507f13c69d0d06c9086",
+        "ca5a0db662bffb6e9e289b310bae85146bcb734f427ae35bcf678853a93e6355",
+        "745ed77a50ca6d03e911e64578d56fef9ec9bdb807b83834199277c0effd22f0"
+      ]
+    },
+    {
+      "stt": 39,
+      "maKhoa": "K01",
+      "maSV": "YT3120118",
+      "hoTen": "Vi Thị Hà",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "59fa80713b974ad398f717ef45ca93e30f7010bd0ad6007bf3b06fcad3270dc5",
+      "hashes": [
+        "59fa80713b974ad398f717ef45ca93e30f7010bd0ad6007bf3b06fcad3270dc5",
+        "4961faa338493f5ac1611ad4fa8ca4498c3b0063675daa0e3fad1f98b33538cf",
+        "bd8e5eb7dbfd423a77670a877a278a6571edcef6b9228e67ee5f172a928cf32a"
+      ]
+    },
+    {
+      "stt": 40,
+      "maKhoa": "K01",
+      "maSV": "YT3120119",
+      "hoTen": "Đỗ Thị Hồng Hạnh",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "97ab92b267cf99dcfdb21fe49c04af0989c78f16ff252f0a4f6eb31529950437",
+      "hashes": [
+        "97ab92b267cf99dcfdb21fe49c04af0989c78f16ff252f0a4f6eb31529950437",
+        "781f62df9b0da379517b458a4125bb011b60180e3ab102f41bbc2ef5f3473cda",
+        "ad07aa77e6ead908b2cbb496b783f0dc628112297b75df2582369411547c4c54"
+      ]
+    },
+    {
+      "stt": 41,
+      "maKhoa": "K01",
+      "maSV": "YT3120120",
+      "hoTen": "Nguyễn Thị Mỹ Hạnh",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "dbef3c74975320d5372dd8d9e6be69b545351aa425408f653f060649698083c0",
+      "hashes": [
+        "dbef3c74975320d5372dd8d9e6be69b545351aa425408f653f060649698083c0",
+        "f4f4408204f5b55aa0d6925dc994834225d0b00e544a64bf3dd480565e67e24a",
+        "35e2f27652b4e823dfaba40ea369347ed8d227847b29c44fa8a846eb739e94dd"
+      ]
+    },
+    {
+      "stt": 42,
+      "maKhoa": "K01",
+      "maSV": "YT3120121",
+      "hoTen": "Đỗ Thị Hảo",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "0a0be9207456e4cec46041fcb8282b6efafd362d1763186a2d469822dfb5f2d0",
+      "hashes": [
+        "0a0be9207456e4cec46041fcb8282b6efafd362d1763186a2d469822dfb5f2d0"
+      ]
+    },
+    {
+      "stt": 43,
+      "maKhoa": "K01",
+      "maSV": "YT3120122",
+      "hoTen": "Nguyễn Thị Huỳnh Hằng",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "1a2757d55de318fdd9e31b3862a878e78140ab4e1c13dd88b903d1e20fae5811",
+      "hashes": [
+        "1a2757d55de318fdd9e31b3862a878e78140ab4e1c13dd88b903d1e20fae5811",
+        "8c25869610e81c7ebab69d6bf3ce4dd5fab5569fb39379e217d1b28c32b97832",
+        "c4dac4baa30ec948562e5b898bad3af982606b8f061daa8af97456c77a9130a4"
+      ]
+    },
+    {
+      "stt": 44,
+      "maKhoa": "K01",
+      "maSV": "YT3120123",
+      "hoTen": "Vũ Thị Lệ Hằng",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "5ccfa6342d0a6841f9b89f984e57e35870476adcbd6862a7c24cbfc0b2f6a938",
+      "hashes": [
+        "5ccfa6342d0a6841f9b89f984e57e35870476adcbd6862a7c24cbfc0b2f6a938",
+        "ea0a7ddecab4390ab33a9a7f9e71721e1baabd21cc6de50d9167c66e4b3107bb",
+        "441debeff0da5a7c85a7ae318ca4a573bd430a974fb91cbd400b5c46c8fde60d"
+      ]
+    },
+    {
+      "stt": 45,
+      "maKhoa": "K01",
+      "maSV": "YT3120124",
+      "hoTen": "Vũ Thị Hoa",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "5251e7c3fc1f7fe919bb29429eed0eb7d37001717b8fc3bbe3df1fbb5f2b766d",
+      "hashes": [
+        "5251e7c3fc1f7fe919bb29429eed0eb7d37001717b8fc3bbe3df1fbb5f2b766d",
+        "b8d7dc8c0db59ab4ab892f0f9d054995c38168cf34372882f15c503a9f252ee8",
+        "405ec60ec097bd8bfa6d91f55321c6ce2b961543023e59e669cdb97feb567330"
+      ]
+    },
+    {
+      "stt": 46,
+      "maKhoa": "K01",
+      "maSV": "YT3120125",
+      "hoTen": "Nguyễn Văn Hoà",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "2f3fef810c98f9210f0c905f8a64ac88dd9cf84bde83295fe63acdd4b7ecae59",
+      "hashes": [
+        "2f3fef810c98f9210f0c905f8a64ac88dd9cf84bde83295fe63acdd4b7ecae59",
+        "3af8ed4a7e0dc11295f1e6143f17f9e1846d20ed465aaca1480d544830c45086",
+        "40f4cc15cb99b7150fa4a9a6fe4e14f64f083fabbe7e93c8e6301881181ddd4b"
+      ]
+    },
+    {
+      "stt": 47,
+      "maKhoa": "K01",
+      "maSV": "YT3120126",
+      "hoTen": "Nguyễn Đăng Hoan",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "6fe1c1c0c6843ce04b1fff74577e205553d5b33d0f6e4a56f7938554ec1f1201",
+      "hashes": [
+        "6fe1c1c0c6843ce04b1fff74577e205553d5b33d0f6e4a56f7938554ec1f1201",
+        "c4cf011123847b7fee01337d5c9980735fa8fd64f9f992aec0d83070f66a94b2",
+        "97f1e7c510c9ade92b8b22a547cf8db3e82ed89eb6d3b7a1c5f4f8a618f7d4ba"
+      ]
+    },
+    {
+      "stt": 48,
+      "maKhoa": "K01",
+      "maSV": "YT3120127",
+      "hoTen": "Nguyễn Hoàng",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "365b431e88699940f47c0bb9252d02790039e4cf8d6e7c10e2805d4d04b456b5",
+      "hashes": [
+        "365b431e88699940f47c0bb9252d02790039e4cf8d6e7c10e2805d4d04b456b5",
+        "ddf32e4c00810104fa16ccda664a3809cbca23f9a7d522c76673e2a382446ea6",
+        "2b9b611a72f7ca6991fb6f3c1510e1539db0060cc1f0e65d24209996925e1f7b"
+      ]
+    },
+    {
+      "stt": 49,
+      "maKhoa": "K01",
+      "maSV": "YT3120128",
+      "hoTen": "Hoàng Thị Hồng",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "d6010ab7a00cfff16ea131703cc54c1530082852acb2b2836025707832d78e51",
+      "hashes": [
+        "d6010ab7a00cfff16ea131703cc54c1530082852acb2b2836025707832d78e51",
+        "d42e86bb24c56d7c1c357b36cf18666a816bc6d4f60f6d6b357b6b19ab04ca5c",
+        "6f558cafdfddc3e8971a707f6c2122593e9a7b35c033b1be04a542f0a0b850d1"
+      ]
+    },
+    {
+      "stt": 50,
+      "maKhoa": "K01",
+      "maSV": "YT3120129",
+      "hoTen": "Hoàng Thanh Huệ",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "6c2ddcb6194ecdc1b198954c3326e90ea761f0412874fadffbffaa8774d9d94a",
+      "hashes": [
+        "6c2ddcb6194ecdc1b198954c3326e90ea761f0412874fadffbffaa8774d9d94a",
+        "325acac6a9e3f18a3c147773b849ea698c94d6d620df7b6743d866e347c2ab6d",
+        "9b60edcd6df4de41ed27163f119c63e412608b64412d9861837bb13f210d8b0e"
+      ]
+    },
+    {
+      "stt": 51,
+      "maKhoa": "K01",
+      "maSV": "YT3120130",
+      "hoTen": "Trần Văn Hùng",
+      "lop": "YT312.01",
+      "daNopKyYeu": false,
+      "hashChinh": "885bf7a05db683fbf6c53a0a210c48853bb63b12a84b40e4a78b7145dd393bbf",
+      "hashes": [
+        "885bf7a05db683fbf6c53a0a210c48853bb63b12a84b40e4a78b7145dd393bbf",
+        "6fd12b1c9943b2f808ff8351ba5709b26f8c03cf2fa49d20e59219b6d1a94baa",
+        "defa69ccad8f38abc110f385ed4e38680b968206525ed6b44449da86b5711c80"
+      ]
+    },
+    {
+      "stt": 52,
+      "maKhoa": "K01",
+      "maSV": "YT3120131",
+      "hoTen": "Nguyễn Hữu Liên Hương",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "fe2654d46ccec761d4d5d0215f127770590bd4e388078ed2b55716110cec5260",
+      "hashes": [
+        "fe2654d46ccec761d4d5d0215f127770590bd4e388078ed2b55716110cec5260",
+        "b91c68d54136962d9c3a634eae457ad68d203cf6a5ed69dd1fbf60f750f192a8",
+        "52a380d4fedaa0c6beb63f3f817df8b50470c6b58ec91530b902dedfb4312b37"
+      ]
+    },
+    {
+      "stt": 53,
+      "maKhoa": "K01",
+      "maSV": "YT3120132",
+      "hoTen": "Nguyễn Thị Lan Hương",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "ce766b0b62a56ed539e8b83b997ad7834c76cae61173ec38530e22d037e4a679",
+      "hashes": [
+        "ce766b0b62a56ed539e8b83b997ad7834c76cae61173ec38530e22d037e4a679",
+        "39b5e4180bd715812bdfc3a36545e0cf33a72bee3ffa63d9fb4109f288a9f8e8",
+        "fcb5180f587482f859952d694eb06242954dd160352993b95d6be50196fb60eb"
+      ]
+    },
+    {
+      "stt": 54,
+      "maKhoa": "K01",
+      "maSV": "YT3120133",
+      "hoTen": "Trần Thị Thu Hường",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "99f4ff92d0326bbfef78d2bc7ab0ead391a714b43d80e4ac0665f425a8de8fff",
+      "hashes": [
+        "99f4ff92d0326bbfef78d2bc7ab0ead391a714b43d80e4ac0665f425a8de8fff",
+        "a0b9752c128d43b0a4b5fae2985fb9bfe9504db56d519a5855dca900674c2f88",
+        "f3b4dc7d327fed1541dbe3b385c37b05304d0cde08f8d2d3ad13d8d6de556969"
+      ]
+    },
+    {
+      "stt": 55,
+      "maKhoa": "K01",
+      "maSV": "YT3120134",
+      "hoTen": "Lê Thị Mỹ Lệ",
+      "lop": "YT312.01",
+      "daNopKyYeu": true,
+      "hashChinh": "903ae7589d10d9fb139fa960cd17f89517648e01eec883723c6ff85d1aedae6c",
+      "hashes": [
+        "903ae7589d10d9fb139fa960cd17f89517648e01eec883723c6ff85d1aedae6c",
+        "e43aaf063fd4b2c572105c93eb4daa15a8a570add757db0fcfc906786c13512b",
+        "e9a8697c4d9fc07e7bbf096769a4696c25b91903d924983bac5c686165604fe2"
+      ]
+    },
+    {
+      "stt": 56,
+      "maKhoa": "K01",
+      "maSV": "YT3120201",
+      "hoTen": "Trần Thị Mỹ Linh",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "5855d62e897dcdc8e0779c08ac769e673bf92894c06b6d95c02c03cc18023598",
+      "hashes": [
+        "5855d62e897dcdc8e0779c08ac769e673bf92894c06b6d95c02c03cc18023598",
+        "489072f9bfc8d1609da5cecb84e2cceb80cae81e83df31283dc2c065fbd7aa9a",
+        "ea09c26951d13204d11ef5359da88acd1648cf1c8e3a9eea7fbd5398bae9e404"
+      ]
+    },
+    {
+      "stt": 57,
+      "maKhoa": "K01",
+      "maSV": "YT3120202",
+      "hoTen": "Nguyễn Thị Ngọc Linh",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "3c7b4388453627bc76e601ed8090cbcd1de404d79b57965d5a48940ddd466221",
+      "hashes": [
+        "3c7b4388453627bc76e601ed8090cbcd1de404d79b57965d5a48940ddd466221",
+        "2089684a7e9ddc6c55c74b4260234b5e7f2d5845ccc207088e1d7c38322d4272",
+        "e0ce23af5fe492f726943a374e04f8698c794dcf164fc3bc0d57694ca90ace10"
+      ]
+    },
+    {
+      "stt": 58,
+      "maKhoa": "K01",
+      "maSV": "YT3120203",
+      "hoTen": "Nguyễn Đình Lợi",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "5570e40d81e3ca690dbe6fd9988fcabe43540d381a39b63fa164c3a6cf0ec63c",
+      "hashes": [
+        "5570e40d81e3ca690dbe6fd9988fcabe43540d381a39b63fa164c3a6cf0ec63c",
+        "23a1b474e822a90a209ec1171d232eadd81c1faf55cb062a01d588492a8e1542",
+        "7470af145321e25aea17df21b3a7d2713732acf9ad034c2edc702613bea82ca3"
+      ]
+    },
+    {
+      "stt": 59,
+      "maKhoa": "K01",
+      "maSV": "YT3120204",
+      "hoTen": "Nguyễn Thị Vân Mây",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "10bc5ee0560d2732be8ff0bdb5e12ea535e35cc873807b9465d0d39d52dea31f",
+      "hashes": [
+        "10bc5ee0560d2732be8ff0bdb5e12ea535e35cc873807b9465d0d39d52dea31f",
+        "49d1488a7334e41bd2be054dc4271b8e162d69e4183a0e56638e9352bdf44d68",
+        "64f0bd7b2ecf41c74e0b2b99d07a25f6974504768f0666d4fb3266b6c4361ec2"
+      ]
+    },
+    {
+      "stt": 60,
+      "maKhoa": "K01",
+      "maSV": "YT3120205",
+      "hoTen": "Hồ Đức Minh",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "622a804e4e52ae371f6cc8a9422320c16ae90beb720a838541ad2ec59b18b631",
+      "hashes": [
+        "622a804e4e52ae371f6cc8a9422320c16ae90beb720a838541ad2ec59b18b631",
+        "2b5e3a8594137c118507e115fbf3ca9d8ca2947e0782c4c50305995152cd4eb9",
+        "10792ecde58e5e6d23b55770394b5e5ed91ec50f5fce33340c8d1c7a56a2adba"
+      ]
+    },
+    {
+      "stt": 61,
+      "maKhoa": "K01",
+      "maSV": "YT3120206",
+      "hoTen": "Vương Văn Minh",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "b3b233f1c06558d18422b8a48aaabe54f8c9e11a0e5f9ac53d1eefa5e197d35b",
+      "hashes": [
+        "b3b233f1c06558d18422b8a48aaabe54f8c9e11a0e5f9ac53d1eefa5e197d35b",
+        "c6927e73bda5b19339bdf5ef61b3191268f8feb2f7de876a585469409a51932c",
+        "6e9041007d00083667142b4e8476aa3a31cb556f0580f457d166ffcd2f310f34"
+      ]
+    },
+    {
+      "stt": 62,
+      "maKhoa": "K01",
+      "maSV": "YT3120207",
+      "hoTen": "Đỗ Tiến Mỳ",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "63e0415436d9bb96dd5b83e0a60556be361b470133eee7586e293ae6ea583dfa",
+      "hashes": [
+        "63e0415436d9bb96dd5b83e0a60556be361b470133eee7586e293ae6ea583dfa",
+        "c302448a004a402215bd512c5e3fb8ffd166572d4af2f171766afed0abd12d04",
+        "62fed88ec6b9bc1ccab7c75f94f98f3623b64af7c4939eabe0a80b61de8a7447"
+      ]
+    },
+    {
+      "stt": 63,
+      "maKhoa": "K01",
+      "maSV": "YT3120208",
+      "hoTen": "Lê Thị Bích Hồng Nga",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "5b379dff3aa6dab166bbb450b2ddcb77575113b9d9652bc98ccc17477bd2a1c1",
+      "hashes": [
+        "5b379dff3aa6dab166bbb450b2ddcb77575113b9d9652bc98ccc17477bd2a1c1",
+        "bb815e3c8422f2061772f4c69416c51b51ceee1d584ac8921da2040411f36d35",
+        "0ddf0cc6f672a2e1eb968ffd9b211b8080caf8d688adf69f961ca6bc7428cc93"
+      ]
+    },
+    {
+      "stt": 64,
+      "maKhoa": "K01",
+      "maSV": "YT3120209",
+      "hoTen": "Trần Đình Nguyễn",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "07171fd87cc72fff0046ee02d30e3d25bba8d4daf7b79457b317adbf2cb42cb1",
+      "hashes": [
+        "07171fd87cc72fff0046ee02d30e3d25bba8d4daf7b79457b317adbf2cb42cb1",
+        "e9f5b8fa6c5dcd478fabb8f25927f8c5e9657d936eaccd6a44f9cfda705f27f8",
+        "030a83e57abe3ebf2be5ece8b72f162770b186affcd6aff87480e7174b703da5"
+      ]
+    },
+    {
+      "stt": 65,
+      "maKhoa": "K01",
+      "maSV": "YT3120210",
+      "hoTen": "Nguyễn Chí Nhân",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "f9e3e38cd5341ca62b0c5e4faeb4ac3ff863d9c56febb7338fd6d6733de2515b",
+      "hashes": [
+        "f9e3e38cd5341ca62b0c5e4faeb4ac3ff863d9c56febb7338fd6d6733de2515b",
+        "1080016e3518abb1449c6028fbe01fa6bc1b4a523860acb31b31c9a2ae4daf92",
+        "874bfa56e52880cc8e2487669091d8a0482757966c9d9dfe1bdbd06a2b80b55f"
+      ]
+    },
+    {
+      "stt": 66,
+      "maKhoa": "K01",
+      "maSV": "YT3120211",
+      "hoTen": "Lê Phương Nhi",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "650a0d0098fc646375eed89c11f2cbd83e678dc70d800cb9f08a1a498c286118",
+      "hashes": [
+        "650a0d0098fc646375eed89c11f2cbd83e678dc70d800cb9f08a1a498c286118",
+        "e20a7c2777f4331315aa4003861ddfcfb37117831c20caed97fabe6b17218bfa",
+        "e3887966efe2ff347fedd12c7e70c18ec8942af8dc9ae04ceb3c1ec75b63e8c9"
+      ]
+    },
+    {
+      "stt": 67,
+      "maKhoa": "K01",
+      "maSV": "YT3120212",
+      "hoTen": "Huỳnh Thị Ý Nhi",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "5cd5b4b7b4eeb819352c774500c5687e59d769091b8e841395d2ea199e4a756f",
+      "hashes": [
+        "5cd5b4b7b4eeb819352c774500c5687e59d769091b8e841395d2ea199e4a756f",
+        "d6c8d088ac816ba4f7c9c13139c972442a2f4b2b7a7e9fcb71ad2ee8339ef0bb",
+        "148029d015f10027efe64d5fa19257ee62cd2fdcd5df1a244af5a2d8f16330fb"
+      ]
+    },
+    {
+      "stt": 68,
+      "maKhoa": "K01",
+      "maSV": "YT3120213",
+      "hoTen": "Nguyễn Thị Nhung",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "835c8a199308e0de46cfedc6d0d61a6f3fd2725c2d51fd850b4e60a441ca05d0",
+      "hashes": [
+        "835c8a199308e0de46cfedc6d0d61a6f3fd2725c2d51fd850b4e60a441ca05d0",
+        "21d7945e7f9a324572f69b4aaa93e6d773cec57312a13c52d5b4913f7bd51784",
+        "4aac6c3d995c1ece68b35418a0c85bb45c4ddbdbbcf3d683f1f1c8fa9dbb3bb3"
+      ]
+    },
+    {
+      "stt": 69,
+      "maKhoa": "K01",
+      "maSV": "YT3120214",
+      "hoTen": "Nguyễn Thị Nhung",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "c05c84a073e3cd464bf9407f2dc834c40f8e7b144dd8871dc07cde3503c984f2",
+      "hashes": [
+        "c05c84a073e3cd464bf9407f2dc834c40f8e7b144dd8871dc07cde3503c984f2"
+      ]
+    },
+    {
+      "stt": 70,
+      "maKhoa": "K01",
+      "maSV": "YT3120215",
+      "hoTen": "Đinh Trọng Nhượng",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "463637f12ee97f51689ac922f15b4f4b15f7e31cbdafdc63dc443996a7626021",
+      "hashes": [
+        "463637f12ee97f51689ac922f15b4f4b15f7e31cbdafdc63dc443996a7626021",
+        "365cceb1486a83708fe1b6f5b9fcdf49f4d2860832efe8f5cb731f21b19a135a",
+        "ce38f7f535c7b14fd7daab0abfd45f1f0aa63ef1e9ce626a2e504dec4c54d2ce"
+      ]
+    },
+    {
+      "stt": 71,
+      "maKhoa": "K01",
+      "maSV": "YT3120216",
+      "hoTen": "Đào Thị Ngọc Phấn",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "6726ed4345f038c5aa76c83bd4c66cb1b76d42259cb2bbf4b0a5aa4cde969903",
+      "hashes": [
+        "6726ed4345f038c5aa76c83bd4c66cb1b76d42259cb2bbf4b0a5aa4cde969903",
+        "f2ceaa67f6fc3f480e5dba0c6980b1d0cf2ca03516003e8f4eaa992cdf86fc3b",
+        "c28584b15ece54b5cff810c5ca3f5f3b4c045386bf30bdc9184879c990ee89c2"
+      ]
+    },
+    {
+      "stt": 72,
+      "maKhoa": "K01",
+      "maSV": "YT3120217",
+      "hoTen": "Huỳnh Thị Châu Phú",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "e9f2b2e3c5cbf4d1c820527196ea401072da6aa7c1eb54ff8e02b7a83b3623be",
+      "hashes": [
+        "e9f2b2e3c5cbf4d1c820527196ea401072da6aa7c1eb54ff8e02b7a83b3623be",
+        "5ff0dc2c3ef77e432473c1e6e745a32fbd71076ad550a1256fcd3ef8754853ee",
+        "27e1eb2bcf94008a1db4818d74a8c6c09771f1b1724b430d255fd84eeab42035"
+      ]
+    },
+    {
+      "stt": 73,
+      "maKhoa": "K01",
+      "maSV": "YT3120218",
+      "hoTen": "Đỗ Hữu Phương",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "83ba5756cead4b2dbf86aa299ee26e93efee0874d49ad360ca264581eecdbb81",
+      "hashes": [
+        "83ba5756cead4b2dbf86aa299ee26e93efee0874d49ad360ca264581eecdbb81",
+        "cabbd817a448b517ed421c9928f7eb03e53f77c998370242b5607169a4797ef3",
+        "c99498732cab06f130cb478a9d6569104063a08a01c8587cab8c33a3691eb071"
+      ]
+    },
+    {
+      "stt": 74,
+      "maKhoa": "K01",
+      "maSV": "YT3120219",
+      "hoTen": "Đinh Thị Phương",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "26a7b41d2599279abca757bb302a36435dfdefb9d60236dc65967c96d1db938e",
+      "hashes": [
+        "26a7b41d2599279abca757bb302a36435dfdefb9d60236dc65967c96d1db938e",
+        "4b11bf542e77f508e35835ec266f97a43cf4bbf162d94b58f16ac1ac263bb33a",
+        "9269731b19878c7066fc3caf821e2aa0c336692e2de8131dba28ba45d28c6c72"
+      ]
+    },
+    {
+      "stt": 75,
+      "maKhoa": "K01",
+      "maSV": "YT3120220",
+      "hoTen": "Phạm Văn Nguyễn Quy",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "e70daf094a19c1edad4a118a2d9255186064cbeef7f285dd06a2181696bc3804",
+      "hashes": [
+        "e70daf094a19c1edad4a118a2d9255186064cbeef7f285dd06a2181696bc3804",
+        "9754a583af41c1119c938deaac423b70916e12cf535a47a5ea551684523ef75f",
+        "2dd817a41e8c624571b35633d5f0d457236725d1a8ea211598f542c39660bc34"
+      ]
+    },
+    {
+      "stt": 76,
+      "maKhoa": "K01",
+      "maSV": "YT3120221",
+      "hoTen": "Trần Thị Thanh",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "0f80c59e9c3d4aff7beccab933f2d4f14ad2bc67f698bc723f003e05fa702e33",
+      "hashes": [
+        "0f80c59e9c3d4aff7beccab933f2d4f14ad2bc67f698bc723f003e05fa702e33",
+        "098c60304969df4b403a0bd8d9445984e0ae5f880741c5b81c53c8fcc400aee7",
+        "d4c21e1ea4dcc65b614a11b827b5297a4ed7ae5a4eeda1a5b324a63a148ed4ca"
+      ]
+    },
+    {
+      "stt": 77,
+      "maKhoa": "K01",
+      "maSV": "YT3120222",
+      "hoTen": "Nguyễn Văn Thành",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "148c0d59ddc7a7f8bfd15862a50663fe4fd3b524bcba4c31cd0e5bc358ed3a59",
+      "hashes": [
+        "148c0d59ddc7a7f8bfd15862a50663fe4fd3b524bcba4c31cd0e5bc358ed3a59",
+        "2e92ed9bb879f04ae02f31bd50ada08644823510df076603480b1bc48350d084",
+        "febac2b6fe91d6898ae42042e353ac49054a845efb63cdfacde36c1cb22a5e42"
+      ]
+    },
+    {
+      "stt": 78,
+      "maKhoa": "K01",
+      "maSV": "YT3120223",
+      "hoTen": "Nguyễn Thị Minh Thảo",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "8900f0989263d7dbfb678501ede00bfd45e5826dbe43ce1822395d06a1b27d8c",
+      "hashes": [
+        "8900f0989263d7dbfb678501ede00bfd45e5826dbe43ce1822395d06a1b27d8c",
+        "4066c493c37903734eecaf967494454f26f40d75380ae31634fea95fd32e14f6",
+        "b85aebb607e30b9d493c245b851e7dda6545b14dda0c5757766d7e8b5546e38e"
+      ]
+    },
+    {
+      "stt": 79,
+      "maKhoa": "K01",
+      "maSV": "YT3120224",
+      "hoTen": "Trần Thị Ngọc Thảo",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "27a50f932c021a585723d15875b41107d6f908294827963b72ba2d7228e2f315",
+      "hashes": [
+        "27a50f932c021a585723d15875b41107d6f908294827963b72ba2d7228e2f315",
+        "4c251037a89cefed96c97f5c78e1fca7e90c2ddb537794448ec114c2de6029f1",
+        "4222d884ab042ed56143429228adf125113c7740476691db014b8fb13c63ee1b"
+      ]
+    },
+    {
+      "stt": 80,
+      "maKhoa": "K01",
+      "maSV": "YT3120225",
+      "hoTen": "Lê Chí Thắng",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "369e96ca0212feab75b2793966c77b1c9b711b999f50b92cffdf8d187639e7a0",
+      "hashes": [
+        "369e96ca0212feab75b2793966c77b1c9b711b999f50b92cffdf8d187639e7a0",
+        "0f0531a8f42d64607445fa28ebd20720a55eb33954dc568841852bac3843c4b5",
+        "8713b43a8312fd300839337b70701922f79f0293f8552fdc87ef4b63fb884219"
+      ]
+    },
+    {
+      "stt": 81,
+      "maKhoa": "K01",
+      "maSV": "YT3120226",
+      "hoTen": "Nguyễn Văn Thông",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "d452c69b1330ac7cb8366448ca63466c44ea225da4b99d69035aecb51a338ac3",
+      "hashes": [
+        "d452c69b1330ac7cb8366448ca63466c44ea225da4b99d69035aecb51a338ac3",
+        "9c0aaf5067bc8968452b34e4382f985bad48f2e72e616a7d1801283d77f6456b",
+        "6bdc316341cb00a3721ddce1ed8266460077ca1671767592b6886beec5708a00"
+      ]
+    },
+    {
+      "stt": 82,
+      "maKhoa": "K01",
+      "maSV": "YT3120227",
+      "hoTen": "Nguyễn Việt Thu",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "5d450b7780f90b6baac5c21be3d47c1bd27a434d280a0c5dd9aa42859c412152",
+      "hashes": [
+        "5d450b7780f90b6baac5c21be3d47c1bd27a434d280a0c5dd9aa42859c412152",
+        "bebcce76349e22dca525cba3b04cef59a81c4ae667f7badb3b4600e4a9e1b2a6",
+        "9bc6548187d22461647fe6d73393edabc706500c9436238ab9f85471174f5718"
+      ]
+    },
+    {
+      "stt": 83,
+      "maKhoa": "K01",
+      "maSV": "YT3120228",
+      "hoTen": "Nguyễn Thị Thu Thuỷ",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "9a6783ff9d345756a693a813dbee0e536b98f192bc186d8e641b27114946d713",
+      "hashes": [
+        "9a6783ff9d345756a693a813dbee0e536b98f192bc186d8e641b27114946d713",
+        "1c70f75ef9f4f1fcb2bd1a7ef82b7d5ff6d8a9aaa8fa82e69f8c2b36a31026ea",
+        "bca58b118f738adc9fdb8ef3353c5f94f82846d73de7bc51a55035f95634afa5"
+      ]
+    },
+    {
+      "stt": 84,
+      "maKhoa": "K01",
+      "maSV": "YT3120229",
+      "hoTen": "Nguyễn Thị Thuý",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "71e71f7489353958e6b183056b84cb60ce64fa7e528e50d977c50d85566de5ff",
+      "hashes": [
+        "71e71f7489353958e6b183056b84cb60ce64fa7e528e50d977c50d85566de5ff",
+        "46b8956d76ca97411ea5cdd9667149e1a29f83a47642ed2efeb84bf7ab1a4083",
+        "da5ea620d75e8b5b56c11f056bbc480a1d37523a3f20baff6be8f4a66fc6f1e8"
+      ]
+    },
+    {
+      "stt": 85,
+      "maKhoa": "K01",
+      "maSV": "YT3120230",
+      "hoTen": "Nguyễn Diệu Thuý",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "9605c020a0ec5f2109ea70b138f5e4a9c2707896482663fac296f10beafd77ac",
+      "hashes": [
+        "9605c020a0ec5f2109ea70b138f5e4a9c2707896482663fac296f10beafd77ac",
+        "ba3ccde270ed124f27b93c71175badae99705252c1838e21f87137d100aa81c8",
+        "9f019e2a06cb7e25e44a0123ddcd9eda90206b2713262b4aa458a7a04e614257"
+      ]
+    },
+    {
+      "stt": 86,
+      "maKhoa": "K01",
+      "maSV": "YT3120231",
+      "hoTen": "Lê Thị Anh Thư",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "569c004019aaa3bffba0b8afd28e6161d4a2cedadbc72aa1e1c9c3d43ccaecb8",
+      "hashes": [
+        "569c004019aaa3bffba0b8afd28e6161d4a2cedadbc72aa1e1c9c3d43ccaecb8",
+        "bac132e96c420d667fe9188c51a02523cc216cc1e6f727d112c125edce02686c",
+        "12cc08f12f3a96dad9fc9fd55111b6f91b676af806edbd1eef70d0534c49fe7f"
+      ]
+    },
+    {
+      "stt": 87,
+      "maKhoa": "K01",
+      "maSV": "YT3120232",
+      "hoTen": "Nguyễn Thị Thư",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "f88bcf75741e328569df2b6643e9c8ffa9c37fce0db4ef876c68092fa567bcd1",
+      "hashes": [
+        "f88bcf75741e328569df2b6643e9c8ffa9c37fce0db4ef876c68092fa567bcd1",
+        "80318a3b9d1dafe81d3efe8f99453747beb0b7635e2bfccd81e8e14fa5ed4fd5",
+        "2f93a9cf8d6e5869274482443b404ca8ff6c229ecac671649793a0d71a5170e5"
+      ]
+    },
+    {
+      "stt": 88,
+      "maKhoa": "K01",
+      "maSV": "YT3120233",
+      "hoTen": "Mai Thị Tiếp",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "3bdcc9a2deafe69b385dced48c4f0b7714ab05b71ef63a6dafd785deed5945b0",
+      "hashes": [
+        "3bdcc9a2deafe69b385dced48c4f0b7714ab05b71ef63a6dafd785deed5945b0",
+        "d265989258582d2d210ef01014531fac57c4c8c08c59cff9ebb41a9ca72b36c0",
+        "046b91b43b1bc46439216b0a2f6595b6341b482e716298bbe918183247201bb9"
+      ]
+    },
+    {
+      "stt": 89,
+      "maKhoa": "K01",
+      "maSV": "YT3120234",
+      "hoTen": "Nguyễn Thị Thu Trang",
+      "lop": "YT312.02",
+      "daNopKyYeu": true,
+      "hashChinh": "e32e3e2cf822446b09ed3c7f959bb8429583c60916f0eff4a8beea3a8defe9fd",
+      "hashes": [
+        "e32e3e2cf822446b09ed3c7f959bb8429583c60916f0eff4a8beea3a8defe9fd",
+        "8bec2613beb8049d2c69d6c3953ae4a53f3b5cc9f0a814a2695a47b13f54b913",
+        "2561bbeb93b4756b20955a6c6dbbb4c4b57cada21055608bdd9254750920ca10"
+      ]
+    },
+    {
+      "stt": 90,
+      "maKhoa": "K01",
+      "maSV": "YT3120235",
+      "hoTen": "Trần Mỹ Vân",
+      "lop": "YT312.02",
+      "daNopKyYeu": false,
+      "hashChinh": "71ab4a2da0539762b561ef510f9c092f60d54fddc5fed3fb55c3c3662da2884c",
+      "hashes": [
+        "71ab4a2da0539762b561ef510f9c092f60d54fddc5fed3fb55c3c3662da2884c"
+      ]
+    },
+    {
+      "stt": 91,
+      "maKhoa": "K01",
+      "maSV": "YT3120301",
+      "hoTen": "Nguyễn Thị Thu Hiếu",
+      "lop": "YT312.03",
+      "daNopKyYeu": false,
+      "hashChinh": "2f639628bb0e367fdeb492cf4be1cdb514e1db43adc3dc15e32ddd15734de6ae",
+      "hashes": [
+        "2f639628bb0e367fdeb492cf4be1cdb514e1db43adc3dc15e32ddd15734de6ae",
+        "3ce815a2f1d93abbef925f7e5077de9c181605c0ca91aee1cf9a06e78050082d",
+        "a9de81d8d39f0c182f83df5978eb79d2e32062aa2d0f1060ae008e474361b9fb"
+      ]
+    },
+    {
+      "stt": 92,
+      "maKhoa": "K01",
+      "maSV": "YT3120302",
+      "hoTen": "Trần Thị Thu Thanh",
+      "lop": "YT312.03",
+      "daNopKyYeu": false,
+      "hashChinh": "df7d510a229272186439e6037de827aedd094e1aef00c1419d485d50b16627e4",
+      "hashes": [
+        "df7d510a229272186439e6037de827aedd094e1aef00c1419d485d50b16627e4",
+        "45847129be6176f252d4e79ced961ca96c89992b45e7d1e44b080e0d71a9a5c5",
+        "eba79777dbf5f93178b85586dc1ac68f8517faa684890411233c824a36c9be3e"
+      ]
+    },
+    {
+      "stt": 93,
+      "maKhoa": "K01",
+      "maSV": "YT3120303",
+      "hoTen": "Phạm Thị Thu",
+      "lop": "YT312.03",
+      "daNopKyYeu": false,
+      "hashChinh": "140cd86bede80085f5e6005b2a94f0ac5ef599fd6803698aa51d78c01876e07f",
+      "hashes": [
+        "140cd86bede80085f5e6005b2a94f0ac5ef599fd6803698aa51d78c01876e07f",
+        "2efe4eb8ee38000285225dce43afa4c589b0725cc4e968cfeec718f4d7b7adbf",
+        "63b69db6241c9bee95e225f340399635873cb91d9cafb83309d0eef8b2f3abe3"
+      ]
+    },
+    {
+      "stt": 94,
+      "maKhoa": "K01",
+      "maSV": "YT3120304",
+      "hoTen": "Nguyễn Thị Lệ Trâm",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "7c3c744aaf9a51b5c20d12129b812170f2d22994fa19a2a201e0951e6d260d1a",
+      "hashes": [
+        "7c3c744aaf9a51b5c20d12129b812170f2d22994fa19a2a201e0951e6d260d1a",
+        "e18a5dc4304ba8e1220c5f6549b7c0345fa52dd8135e33b86e697ce7712d5331",
+        "a86a89183c640627169034dcc755b6e6b94ce2c688cab61d884319bcdef45990"
+      ]
+    },
+    {
+      "stt": 95,
+      "maKhoa": "K01",
+      "maSV": "YT3120305",
+      "hoTen": "Dương Mạnh Tuyên",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "0ea5b206d6b09ce848322abf40e43df3b386698f70a20c3508dd9727973a5096",
+      "hashes": [
+        "0ea5b206d6b09ce848322abf40e43df3b386698f70a20c3508dd9727973a5096",
+        "d145d9c88e9971ec898cbeac907e60fe05de209652f4254ebcfe8aa3951e5232",
+        "5d15da3fdbb4a6f9a7c3c6039db1e19bb5c39e32467d3fb87b70075d8891a4df"
+      ]
+    },
+    {
+      "stt": 96,
+      "maKhoa": "K01",
+      "maSV": "YT3120306",
+      "hoTen": "Ngô Tố Tuyết",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "3473558c29b924594599dc93a14866cd6776869a876332c82741c059a78101b0",
+      "hashes": [
+        "3473558c29b924594599dc93a14866cd6776869a876332c82741c059a78101b0",
+        "b3cb9c1b00235ae04b690b38feaa643450b9927fa2f01143f581cf2b9553455d",
+        "58e43dc9fd14b45ce55988b8617ff3633b49e0fc44fdb50b553cedd23e3a3fb4"
+      ]
+    },
+    {
+      "stt": 97,
+      "maKhoa": "K01",
+      "maSV": "YT3120307",
+      "hoTen": "Vũ Thị Vân",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "ed7588f22ddc80d217a4ece96f665c0a2ac2beaa2abed00cf788b5383400ee68",
+      "hashes": [
+        "ed7588f22ddc80d217a4ece96f665c0a2ac2beaa2abed00cf788b5383400ee68",
+        "0a6f3f4a003523b694edeae9eb9e9dec0d5d40b61aab98b89d027a9585913bb0",
+        "37cc91605ccab2766bc810cc4e76bcaa3194c45de873330753c17ac3be00660d"
+      ]
+    },
+    {
+      "stt": 98,
+      "maKhoa": "K01",
+      "maSV": "YT3120308",
+      "hoTen": "Đào Minh Vương",
+      "lop": "YT312.03",
+      "daNopKyYeu": false,
+      "hashChinh": "f2c06faf494b6daffe950533ec661948b2b05ed05d1b3ff909b095e6961651fb",
+      "hashes": [
+        "f2c06faf494b6daffe950533ec661948b2b05ed05d1b3ff909b095e6961651fb",
+        "59e3c264634adb1a050f92e6f29a3636a61d2fc135ee5587bd574d85714db9f9",
+        "45aba43ac856ff68038db1a53e305b63f8b2677deefc9c966dc0becedfc9ade9"
+      ]
+    },
+    {
+      "stt": 99,
+      "maKhoa": "K01",
+      "maSV": "YT3120309",
+      "hoTen": "Trương Văn Vượng",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "dc589321a824ed065c5279155e7709a4147dfe199c5cf7d96033d45210a2717a",
+      "hashes": [
+        "dc589321a824ed065c5279155e7709a4147dfe199c5cf7d96033d45210a2717a",
+        "d4233112bc019c213c29c2640e63bcad563a470fc2412f9007b169238cb73302",
+        "0f8fbb043a7dda23a48c272d55f777948ad11fed00cb8680ef6df452e1baa36d"
+      ]
+    },
+    {
+      "stt": 100,
+      "maKhoa": "K01",
+      "maSV": "YT3120310",
+      "hoTen": "Nguyễn Thị Xuyến",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "a8cbb57652437582533902fdce88f1fb5c16c0cb8cc5a533aad59e1e15a43d37",
+      "hashes": [
+        "a8cbb57652437582533902fdce88f1fb5c16c0cb8cc5a533aad59e1e15a43d37",
+        "2409943c5534d837f321a805bf386bb2971666a2121eada5b8c44631cad61009",
+        "e390b2ca7dc850d1e5e4a46934ee7550fff1663d61e259483b43f3e12d0fca9f"
+      ]
+    },
+    {
+      "stt": 101,
+      "maKhoa": "K01",
+      "maSV": "YT3120311",
+      "hoTen": "Nguyễn Thị Yến",
+      "lop": "YT312.03",
+      "daNopKyYeu": true,
+      "hashChinh": "3d860392da49487588e7b66c41e4103cfcd5a5e9e23e780056ec594b717d34a3",
+      "hashes": [
+        "3d860392da49487588e7b66c41e4103cfcd5a5e9e23e780056ec594b717d34a3",
+        "5555ccf63d9eefe08cac7bdec6c29b56308defc5d06ea7beec82dfc07b6e3e36",
+        "3ba971878d0c4cf8729871571900d6a0eed70d97b28002b328a5538399535448"
+      ]
+    }
+  ],
+  "systemId": "GEMS_KYYEU_3D",
+  "buildDate": "2026-12-19"
+}
