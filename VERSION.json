@@ -1,6 +1,6 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "frontendVersion": "v5.7",
+  "frontendVersion": "v5.9",
   "requiredBackendVersion": "v5.6",
   "buildDate": "2026-12-19",
   "appsScriptFile": "apps_script/Code_KyYeu_MultiCohort_Master_v5_6.gs",
@@ -11,5 +11,5 @@
     "Thay thế hoàn toàn thông tin cũ trong Sheet và xóa sạch ảnh cũ trên Google Drive",
     "Chèn Favicon Logo GEMS chính thức & căn giữa cân đối thanh tiêu đề Header"
   ],
-  "notes": "Tách biệt hoàn toàn Cổng Học Viên (hoc-vien.html / hoc-vien/) và Cổng Quản Trị Viên (quan-tri.html / quan-tri/) thành 2 trang độc lập, bỏ hoàn toàn nút đăng nhập Quản trị viên trên trang Học viên."
+  "notes": "Cập nhật Cổng Học Viên (hoc-vien.html): gỡ bỏ nút \"Đăng Nhập & Chỉnh Sửa Hồ Sơ Của Tôi\" khỏi trang đăng nhập học viên, giữ nguyên nút \"Đăng Nhập & Mở Trang Của Tôi\" và \"Đăng Ký Hồ Sơ Mới\"."
 }

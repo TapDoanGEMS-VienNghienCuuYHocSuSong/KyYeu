@@ -1,6 +1,7 @@
-# Kỷ Yếu Ebook 3D Đa Niên — GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.7)
+# Kỷ Yếu Ebook 3D Đa Niên — GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.8)
 
-## Điểm nâng cấp quan trọng ở v5.7
+## Điểm nâng cấp quan trọng ở v5.8
+0. **Tối giản header Cổng Học Viên sau khi đăng nhập**: Tự động ẩn cụm chọn khóa (`K01`, `K02`, `K03`), nút `Kiểm Tra Đăng Nhập` và nút `Đăng Ký Mới` ngay khi học viên đăng nhập thành công; giữ nguyên bố cục các nút còn lại (`Xem Sách 3D`, `Sửa Trang Của Tôi`, ô tìm kiếm, lọc lớp, `Bìa trước`, `Mục lục`, `Âm thanh`, `Trang Của Tôi`, `Đăng xuất`) và tự hiển thị lại khi đăng xuất.
 1. **Tách biệt hoàn toàn 2 cổng đăng nhập với 2 đường dẫn riêng biệt**:
    - **Cổng Đăng Nhập Học Viên**: `https://<ten-github>.github.io/<ten-kho>/hoc-vien.html` (hoặc `/hoc-vien/` và trang gốc `/`). Đã gỡ bỏ hoàn toàn nút *"Chuyển sang Đăng nhập Quản trị viên"*, nút *"Quản Trị Viên"* trên thanh công cụ và toàn bộ biểu mẫu đăng nhập quản trị.
    - **Cổng Đăng Nhập Quản Trị Viên**: `https://<ten-github>.github.io/<ten-kho>/quan-tri.html` (hoặc `/quan-tri/`). Mở trực tiếp trang đăng nhập riêng cho Ban Biên Tập, không lẫn với trang đăng nhập học viên và dùng phiên đăng nhập độc lập.
