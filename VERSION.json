@@ -1,15 +1,14 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "frontendVersion": "v5.9",
-  "requiredBackendVersion": "v5.6",
+  "frontendVersion": "v5.10",
+  "requiredBackendVersion": "v5.7",
   "buildDate": "2026-12-19",
-  "appsScriptFile": "apps_script/Code_KyYeu_MultiCohort_Master_v5_6.gs",
+  "appsScriptFile": "apps_script/Code_KyYeu_MultiCohort_Master_v5_7.gs",
   "highlights": [
-    "Đồng bộ trực tiếp tức thì lên Web chính thức (Hybrid 0ms static + live Google Sheet overlay)",
-    "Tự động ghi Lịch sử thay đổi (02_LICH_SU_CAP_NHAT) trong Sheet và hiển thị trên Web",
-    "Hỗ trợ xác thực chính chủ bằng cả Mã sinh viên (MSV) và SĐT Zalo",
-    "Thay thế hoàn toàn thông tin cũ trong Sheet và xóa sạch ảnh cũ trên Google Drive",
-    "Chèn Favicon Logo GEMS chính thức & căn giữa cân đối thanh tiêu đề Header"
+    "Sửa lỗi đồng bộ hoàn toàn Số điện thoại (Zalo) & Địa chỉ từ Google Sheet (cột V-W & tab Câu trả lời biểu mẫu 1 cột S-T) lên Web Ebook 3D",
+    "Hiển thị trực tiếp Số điện thoại & Địa chỉ trên trang kỷ yếu học viên (Cổng Học Viên & Cổng Quản Trị)",
+    "Tự động điền sẵn SĐT & Địa chỉ cũ khi mở form Sửa Trang Của Tôi và Form Quản Trị, cập nhật tức thì cả 2 tab trên Sheet",
+    "Bổ sung công cụ 1 chạm trên menu Google Sheet: Đồng bộ SĐT & Địa chỉ từ Biểu mẫu sang Quản lý"
   ],
-  "notes": "Cập nhật Cổng Học Viên (hoc-vien.html): gỡ bỏ nút \"Đăng Nhập & Chỉnh Sửa Hồ Sơ Của Tôi\" khỏi trang đăng nhập học viên, giữ nguyên nút \"Đăng Nhập & Mở Trang Của Tôi\" và \"Đăng Ký Hồ Sơ Mới\"."
+  "notes": "Phiên bản v5.10 đồng bộ trọn vẹn Số điện thoại và Địa chỉ giữa Google Sheet, Google Apps Script v5.7 và giao diện Web GitHub Pages."
 }
