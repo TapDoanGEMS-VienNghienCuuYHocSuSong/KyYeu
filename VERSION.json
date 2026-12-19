@@ -1,26 +1,15 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "project": "GEMS Ebook Ky Yeu 3D Da Nien",
-  "frontendVersion": "v5.5",
-  "requiredBackendVersion": "v5.5",
+  "frontendVersion": "v5.7",
+  "requiredBackendVersion": "v5.6",
   "buildDate": "2026-12-19",
-  "backendFile": "apps_script/Code_KyYeu_MultiCohort_Master_v5_5.gs",
-  "workflowFile": ".github/workflows/sync-ky-yeu-data.yml",
-  "files": [
-    "index.html",
-    "config.js",
-    "VERSION.json",
-    "kiem-tra-dang-nhap.html",
-    "hoc-vien.html",
-    "quan-tri.html",
-    "tu-cap-nhat.html",
-    "404.html",
-    "HocVien/K01/index.html",
-    "HocVien/K02/index.html",
-    "HocVien/K03/index.html",
-    "data/ky_yeu_master.json",
-    "data/auth_index.json",
-    "apps_script/Code_KyYeu_MultiCohort_Master_v5_5.gs",
-    ".github/workflows/sync-ky-yeu-data.yml"
-  ]
+  "appsScriptFile": "apps_script/Code_KyYeu_MultiCohort_Master_v5_6.gs",
+  "highlights": [
+    "Đồng bộ trực tiếp tức thì lên Web chính thức (Hybrid 0ms static + live Google Sheet overlay)",
+    "Tự động ghi Lịch sử thay đổi (02_LICH_SU_CAP_NHAT) trong Sheet và hiển thị trên Web",
+    "Hỗ trợ xác thực chính chủ bằng cả Mã sinh viên (MSV) và SĐT Zalo",
+    "Thay thế hoàn toàn thông tin cũ trong Sheet và xóa sạch ảnh cũ trên Google Drive",
+    "Chèn Favicon Logo GEMS chính thức & căn giữa cân đối thanh tiêu đề Header"
+  ],
+  "notes": "Tách biệt hoàn toàn Cổng Học Viên (hoc-vien.html / hoc-vien/) và Cổng Quản Trị Viên (quan-tri.html / quan-tri/) thành 2 trang độc lập, bỏ hoàn toàn nút đăng nhập Quản trị viên trên trang Học viên."
 }
