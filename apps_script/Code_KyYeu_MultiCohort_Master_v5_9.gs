@@ -1,5 +1,5 @@
 /**
- * HỆ THỐNG KỶ YẾU EBOOK 3D ĐA KHÓA - MASTER APPS SCRIPT (v5.8 | Build 2026-12-19)
+ * HỆ THỐNG KỶ YẾU EBOOK 3D ĐA KHÓA - MASTER APPS SCRIPT (v5.9 | Build 2026-12-20)
  * Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng
  *
  * TÍNH NĂNG CHÍNH:

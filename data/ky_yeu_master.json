@@ -1694,7 +1694,7 @@
   "syncSchedule": "00:00 - 03:00 (GMT+7) hằng ngày",
   "lastSyncedAt": "2026-12-19 01:00 (GMT+7)",
   "systemId": "GEMS_KYYEU_3D",
-  "buildDate": "2026-12-19",
-  "frontendVersion": "v5.10",
+  "buildDate": "2026-12-20",
+  "frontendVersion": "v5.13",
   "backendVersion": "v5.7"
 }

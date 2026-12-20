@@ -1,10 +1,10 @@
 // ============================================================================
 // CẤU HÌNH TRUNG TÂM HỆ THỐNG KỶ YẾU 3D ĐA NIÊN GEMS & CAO ĐẲNG Y DƯỢC CỘNG ĐỒNG
-// Phiên bản đồng bộ: Frontend v5.12 <-> Backend v5.9+ (Build 2026-12-19)
+// Phiên bản đồng bộ: Frontend v5.13 <-> Backend v5.9+ (Build 2026-12-20)
 // ============================================================================
 window.KY_YEU_CONFIG = {
   systemId: "GEMS_KYYEU_3D",
-  frontendVersion: "v5.12",
+  frontendVersion: "v5.13",
   requiredBackendVersion: "v5.9",
   buildDate: "2026-12-20",
   // BẮT BUỘC DÁN LINK WEB APP GOOGLE APPS SCRIPT (Code_KyYeu_MultiCohort_Master_v5_9.gs) VÀO ĐÂY

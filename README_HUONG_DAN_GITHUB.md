@@ -1,17 +1,12 @@
-# Kỷ Yếu Ebook 3D Đa Niên — GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.10)
+# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y - Dược Cộng Đồng (v5.13)
 
-## Điểm nâng cấp quan trọng ở v5.10
-0. **Tối giản header Cổng Học Viên sau khi đăng nhập**: Tự động ẩn cụm chọn khóa (`K01`, `K02`, `K03`), nút `Kiểm Tra Đăng Nhập` và nút `Đăng Ký Mới` ngay khi học viên đăng nhập thành công; giữ nguyên bố cục các nút còn lại (`Xem Sách 3D`, `Sửa Trang Của Tôi`, ô tìm kiếm, lọc lớp, `Bìa trước`, `Mục lục`, `Âm thanh`, `Trang Của Tôi`, `Đăng xuất`) và tự hiển thị lại khi đăng xuất.
-1. **Tách biệt hoàn toàn 2 cổng đăng nhập với 2 đường dẫn riêng biệt**:
-   - **Cổng Đăng Nhập Học Viên**: `https://<ten-github>.github.io/<ten-kho>/hoc-vien.html` (hoặc `/hoc-vien/` và trang gốc `/`). Đã gỡ bỏ hoàn toàn nút *"Chuyển sang Đăng nhập Quản trị viên"*, nút *"Quản Trị Viên"* trên thanh công cụ và toàn bộ biểu mẫu đăng nhập quản trị.
-   - **Cổng Đăng Nhập Quản Trị Viên**: `https://<ten-github>.github.io/<ten-kho>/quan-tri.html` (hoặc `/quan-tri/`). Mở trực tiếp trang đăng nhập riêng cho Ban Biên Tập, không lẫn với trang đăng nhập học viên và dùng phiên đăng nhập độc lập.
-2. **Đường dẫn nhanh theo từng khóa dành cho học viên**:
-   - Khóa K01: `.../HocVien/K01/`
-   - Khóa K02: `.../HocVien/K02/`
-   - Khóa K03: `.../HocVien/K03/`
-   - Tự cập nhật hồ sơ: `.../tu-cap-nhat.html`
-3. **Giữ nguyên toàn bộ sức mạnh v5.7**: Cập nhật tức thì từ Google Apps Script (`doGet`/`doPost`), tự động ghi lịch sử thay đổi (`02_LICH_SU_CAP_NHAT`), tự động thay thế và dọn ảnh cũ trên Drive, xác thực bằng MSV hoặc SĐT Zalo.
+## Điểm mới quan trọng ở bản v5.13 (Sửa triệt để lỗi đồng bộ link gốc)
+1. **Link gốc chạy trực tiếp bản mới nhất:** Tệp `index.html` nay là bản đầy đủ đồng bộ 100% với `hoc-vien.html`. Học viên chỉ cần truy cập duy nhất link gốc `https://tapdoangems-viennghiencuuyhocsusong.github.io/KyYeu/` là thấy đầy đủ thông tin mới nhất, không cần đổi sang link `?v=...`.
+2. **Tự động phát hiện & cập nhật phiên bản (`VERSION.json`):** Mỗi khi nâng cấp phiên bản mới lên GitHub Pages, trình duyệt của học viên tự kiểm tra `VERSION.json` (`cache: no-store`), tự xóa bộ nhớ đệm dữ liệu cũ (nhưng giữ nguyên link Apps Script & mật khẩu quản trị) và tự làm mới sang bản mới nhất.
+3. **Đồng bộ dữ liệu tự động từ Google Sheet:** Khi GitHub Actions đồng bộ `data/ky_yeu_master.json`, hệ thống tự cập nhật `dataUpdatedAt` trong `VERSION.json` để mọi thiết bị nhận dữ liệu mới ngay lập tức.
 
-## Hướng dẫn cập nhật lên GitHub Pages
-1. Mở file `config.js` và dán link Web App `/exec` của Apps Script `Code_KyYeu_MultiCohort_Master_v5_7.gs` vào dòng `apiUrl`.
-2. Tải toàn bộ thư mục giải nén từ `GEMS_KyYeu_GitHub_v5_7.zip` ghi đè lên nhánh `main` của kho `KyYeu`.
+## Hướng dẫn cập nhật lên GitHub Pages (1 lần dùng bền vững cho các bản sau)
+1. Giải nén tệp `GEMS_KyYeu_GitHub_v5_13.zip`.
+2. Mở tệp `config.js`, dán link Web App Google Apps Script (`/exec`) vào dòng `apiUrl: "..."`.
+3. Tải **toàn bộ** tệp và thư mục trong gói (đặc biệt lưu ý ghi đè cả `index.html`, `hoc-vien.html`, `quan-tri.html`, `VERSION.json`, `config.js`, `data/`, và các thư mục con) lên nhánh chính (`main`) của kho lưu trữ `KyYeu`.
+4. Chờ GitHub Pages triển khai xong (~1–2 phút), mở trực tiếp link gốc `https://tapdoangems-viennghiencuuyhocsusong.github.io/KyYeu/` — hệ thống sẽ tự đồng bộ hoàn toàn.
