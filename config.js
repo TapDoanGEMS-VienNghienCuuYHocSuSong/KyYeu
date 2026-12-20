@@ -1,15 +1,15 @@
 // ============================================================================
 // CẤU HÌNH TRUNG TÂM HỆ THỐNG KỶ YẾU 3D ĐA NIÊN GEMS & CAO ĐẲNG Y DƯỢC CỘNG ĐỒNG
-// Phiên bản đồng bộ: Frontend v5.10 <-> Backend v5.7+ (Build 2026-12-19)
+// Phiên bản đồng bộ: Frontend v5.12 <-> Backend v5.9+ (Build 2026-12-19)
 // ============================================================================
 window.KY_YEU_CONFIG = {
   systemId: "GEMS_KYYEU_3D",
-  frontendVersion: "v5.10",
-  requiredBackendVersion: "v5.7",
-  buildDate: "2026-12-19",
-  // BẮT BUỘC DÁN LINK WEB APP GOOGLE APPS SCRIPT (Code_KyYeu_MultiCohort_Master_v5_7.gs) VÀO ĐÂY
+  frontendVersion: "v5.12",
+  requiredBackendVersion: "v5.9",
+  buildDate: "2026-12-20",
+  // BẮT BUỘC DÁN LINK WEB APP GOOGLE APPS SCRIPT (Code_KyYeu_MultiCohort_Master_v5_9.gs) VÀO ĐÂY
   // Ví dụ: "https://script.google.com/macros/s/AKfycb.../exec"
-  apiUrl: "https://script.google.com/macros/s/AKfycbwmWCsuSEzVEwjkwlWV2WfLvlW41vN3KqzUfAQMEvZuec8Xb7Cko4PRtG0oKPVK84_aCQ/exec",
+  apiUrl: "https://script.google.com/macros/s/AKfycbyzbEsr8Zs4otBMdJ3qayhiJK_HvLqjBPgcZiW1NQ7_p1fORSt0iP0-MyHThORIaji-eA/exec",
   defaultCohort: "K01",
   studentPortalFile: "hoc-vien.html",
   studentPortalPath: "hoc-vien/",
