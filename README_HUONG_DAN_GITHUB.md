@@ -1,12 +1,21 @@
-# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y - Dược Cộng Đồng (v5.13)
+# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.14)
 
-## Điểm mới quan trọng ở bản v5.13 (Sửa triệt để lỗi đồng bộ link gốc)
-1. **Link gốc chạy trực tiếp bản mới nhất:** Tệp `index.html` nay là bản đầy đủ đồng bộ 100% với `hoc-vien.html`. Học viên chỉ cần truy cập duy nhất link gốc `https://tapdoangems-viennghiencuuyhocsusong.github.io/KyYeu/` là thấy đầy đủ thông tin mới nhất, không cần đổi sang link `?v=...`.
-2. **Tự động phát hiện & cập nhật phiên bản (`VERSION.json`):** Mỗi khi nâng cấp phiên bản mới lên GitHub Pages, trình duyệt của học viên tự kiểm tra `VERSION.json` (`cache: no-store`), tự xóa bộ nhớ đệm dữ liệu cũ (nhưng giữ nguyên link Apps Script & mật khẩu quản trị) và tự làm mới sang bản mới nhất.
-3. **Đồng bộ dữ liệu tự động từ Google Sheet:** Khi GitHub Actions đồng bộ `data/ky_yeu_master.json`, hệ thống tự cập nhật `dataUpdatedAt` trong `VERSION.json` để mọi thiết bị nhận dữ liệu mới ngay lập tức.
+## Điểm mới ở bản v5.14 (Trọn bộ 9 Phần Kỷ Yếu K01)
+1. **Đầy đủ 9 Phần Kỷ Yếu chuẩn bố cục:**
+   - **Mục 1:** Bìa trước pha lê nước tinh khiết 3D
+   - **Mục 2:** Lời ngỏ & Mục lục 9 phần tương tác + Danh mục học viên
+   - **Mục 3:** GEMS – Gieo hạt tri thức (Ba sứ mệnh, Tầm nhìn 2030, Giá trị cốt lõi, 77 học viên tốt nghiệp, *LÀM LÂU – LÀM LỚN – LÀM LÀNH*)
+   - **Mục 4:** Nhà trường và những người thầy truyền lửa (Ban lãnh đạo, Vững chuyên môn – Sáng y đức, Tri ân thầy cô & Toàn văn Thư chúc mừng của Hiệu trưởng ThS. Vũ Thị Thảo)
+   - **Mục 5:** Hành trình gieo duyên (01/2025 – 10/2026)
+   - **Mục 6:** Dấu ấn ngày tốt nghiệp & Ký ức màu áo blouse trắng
+   - **Mục 7:** Chân dung Học viên K01 (mỗi học viên 1 trang đôi đầy đủ, tự đồng bộ Google Sheet)
+   - **Mục 8:** K01 – Những kỷ niệm không quên (Thầy Trần Tịnh Nguyên, Bác sỹ Thái Nhân Sâm, Gia đình K01)
+   - **Mục 9:** Sứ mệnh phụng sự & Khung Tâm nguyện của K01 + Bìa sau
+2. **38 ảnh thực tế sắc nét (tối ưu tốc độ tải):** Lưu sẵn trong thư mục `assets/chapters/` trên GitHub Pages, hỗ trợ bấm phóng lớn toàn màn hình (Lightbox).
+3. **Chuyển nhanh 9 mục:** Bổ sung hộp chọn nhanh 9 mục ngay trên thanh công cụ đọc sách.
+4. **Giữ nguyên 100% tính năng v5.13:** Tự động đồng bộ link gốc qua `VERSION.json`, Cổng Học Viên (`index.html`), Cổng Quản Trị Viên (`quan-tri.html`) và đồng bộ dữ liệu Google Sheet.
 
-## Hướng dẫn cập nhật lên GitHub Pages (1 lần dùng bền vững cho các bản sau)
-1. Giải nén tệp `GEMS_KyYeu_GitHub_v5_13.zip`.
-2. Mở tệp `config.js`, dán link Web App Google Apps Script (`/exec`) vào dòng `apiUrl: "..."`.
-3. Tải **toàn bộ** tệp và thư mục trong gói (đặc biệt lưu ý ghi đè cả `index.html`, `hoc-vien.html`, `quan-tri.html`, `VERSION.json`, `config.js`, `data/`, và các thư mục con) lên nhánh chính (`main`) của kho lưu trữ `KyYeu`.
-4. Chờ GitHub Pages triển khai xong (~1–2 phút), mở trực tiếp link gốc `https://tapdoangems-viennghiencuuyhocsusong.github.io/KyYeu/` — hệ thống sẽ tự đồng bộ hoàn toàn.
+## Hướng dẫn cập nhật lên GitHub Pages
+1. Giải nén `GEMS_KyYeu_GitHub_v5_14.zip`.
+2. Điền link Apps Script (`/exec`) vào `config.js` (nếu cần).
+3. Tải **toàn bộ** tệp và thư mục (đặc biệt lưu ý thư mục mới `assets/chapters/`, `index.html`, `hoc-vien.html`, `quan-tri.html`, `VERSION.json`) lên nhánh `main` của kho lưu trữ `KyYeu`.
