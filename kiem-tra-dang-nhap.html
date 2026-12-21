@@ -128,6 +128,17 @@ body {
     background-repeat: no-repeat !important;
     background-attachment: fixed !important;
   }
+
+  /* === v5.16 VIETNAMESE TYPOGRAPHY & LINING NUMERALS FIX === */
+  html, body, h1, h2, h3, h4, h5, h6,
+  .title-3d-extrude, .title-3d-face, .student-name, .quote-text,
+  .ed-title, .ed-h3, .ed-quote, .ed-hero-stat-num, .ed-p, .ed-cap,
+  .reg-hero h1, .portal-head h1, .tb-brand-title, .meta-chip, .page-chip,
+  .toc-num, .toc-title, .toc-pg, .pg-num, .page-footer, button, select, input {
+    font-variant-numeric: lining-nums tabular-nums !important;
+    font-feature-settings: "lnum" 1, "tnum" 1 !important;
+  }
+
 </style>
   <meta name="gems-frontend-version" content="v5.6" />
   <script src="./config.js?v=v5.6"></script>

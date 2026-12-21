@@ -1,6 +1,6 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "frontendVersion": "v5.14",
+  "frontendVersion": "v5.16",
   "backendVersion": "v5.9",
   "buildDate": "2026-12-21",
   "buildTimestamp": "2026-12-21T10:33:00Z",
@@ -8,6 +8,8 @@
   "appsScriptFile": "Code_KyYeu_MultiCohort_Master_v5_9.gs",
   "rootSyncEnabled": true,
   "highlights": [
+    "Chuẩn hóa toàn bộ hệ thống font tiếng Việt (Noto Serif + Be Vietnam Pro chuẩn Unicode NFC) và ép chế độ chữ số thẳng hàng đồng đều (lining-nums tabular-nums) — khắc phục triệt để lỗi K01 hiển thị lệch thành Koi và lỗi dấu tiếng Việt trên các tiêu đề, trích dẫn, số trang",
+    "Giữ nguyên 100% tính năng, 9 Phần Kỷ Yếu, 70 học viên, ảnh độ nét cao và tương thích hoàn toàn với Apps Script v5.9 đang chạy của bản v5.14 (không cần triển khai lại Apps Script)",
     "Hoàn thiện trọn bộ bố cục 9 Phần Kỷ Yếu K01: Bìa trước, Lời ngỏ & Mục lục, GEMS – Gieo hạt tri thức, Nhà trường & Người thầy truyền lửa, Hành trình gieo duyên, Dấu ấn ngày tốt nghiệp, Chân dung Học viên, Những kỷ niệm không quên, Sứ mệnh phụng sự và Bìa sau",
     "Tích hợp đầy đủ 38 hình ảnh thực tế độ nét cao từ 7 chương Kỷ yếu K01 có hỗ trợ phóng lớn toàn màn hình (Lightbox)",
     "Bổ sung thanh chọn nhanh 9 Mục trên thanh công cụ và Mục lục tương tác bấm mở trực tiếp từng phần",

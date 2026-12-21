@@ -1,6 +1,6 @@
-# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.14)
+# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.16)
 
-## Điểm mới ở bản v5.14 (Trọn bộ 9 Phần Kỷ Yếu K01)
+## Điểm mới ở bản v5.16 (Trọn bộ 9 Phần Kỷ Yếu K01)
 1. **Đầy đủ 9 Phần Kỷ Yếu chuẩn bố cục:**
    - **Mục 1:** Bìa trước pha lê nước tinh khiết 3D
    - **Mục 2:** Lời ngỏ & Mục lục 9 phần tương tác + Danh mục học viên
