@@ -1,8 +1,8 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "frontendVersion": "v5.16",
+  "frontendVersion": "v5.17",
   "backendVersion": "v5.9",
-  "buildDate": "2026-12-21",
+  "buildDate": "2026-12-22",
   "buildTimestamp": "2026-12-21T10:33:00Z",
   "dataUpdatedAt": "2026-12-21T10:33:00Z",
   "appsScriptFile": "Code_KyYeu_MultiCohort_Master_v5_9.gs",
@@ -14,5 +14,7 @@
     "Tích hợp đầy đủ 38 hình ảnh thực tế độ nét cao từ 7 chương Kỷ yếu K01 có hỗ trợ phóng lớn toàn màn hình (Lightbox)",
     "Bổ sung thanh chọn nhanh 9 Mục trên thanh công cụ và Mục lục tương tác bấm mở trực tiếp từng phần",
     "Giữ nguyên 100% cơ chế tự động đồng bộ link gốc, bảo mật đăng nhập Học viên/Quản trị viên và đồng bộ Google Sheet"
-  ]
+  ],
+  "version": "v5.17",
+  "updatedAt": "2026-12-22 08:00 (GMT+7)"
 }
