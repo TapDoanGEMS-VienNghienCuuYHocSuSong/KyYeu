@@ -1,20 +1,20 @@
 {
   "systemId": "GEMS_KYYEU_3D",
-  "frontendVersion": "v5.17",
+  "frontendVersion": "v5.19",
   "backendVersion": "v5.9",
-  "buildDate": "2026-12-22",
-  "buildTimestamp": "2026-12-21T10:33:00Z",
-  "dataUpdatedAt": "2026-12-21T10:33:00Z",
+  "buildDate": "2026-12-25",
+  "buildTimestamp": "2026-12-25T10:15:00Z",
+  "dataUpdatedAt": "2026-12-25T10:15:00Z",
+  "sheetId": "11_UcFLt-69sJHwwgeoJEkcB0ukPeRVc-FOdqpjkz5po",
+  "autoLiveSync": true,
   "appsScriptFile": "Code_KyYeu_MultiCohort_Master_v5_9.gs",
   "rootSyncEnabled": true,
+  "version": "v5.19",
+  "updatedAt": "2026-12-25 17:15 (GMT+7)",
   "highlights": [
-    "Chuẩn hóa toàn bộ hệ thống font tiếng Việt (Noto Serif + Be Vietnam Pro chuẩn Unicode NFC) và ép chế độ chữ số thẳng hàng đồng đều (lining-nums tabular-nums) — khắc phục triệt để lỗi K01 hiển thị lệch thành Koi và lỗi dấu tiếng Việt trên các tiêu đề, trích dẫn, số trang",
-    "Giữ nguyên 100% tính năng, 9 Phần Kỷ Yếu, 70 học viên, ảnh độ nét cao và tương thích hoàn toàn với Apps Script v5.9 đang chạy của bản v5.14 (không cần triển khai lại Apps Script)",
-    "Hoàn thiện trọn bộ bố cục 9 Phần Kỷ Yếu K01: Bìa trước, Lời ngỏ & Mục lục, GEMS – Gieo hạt tri thức, Nhà trường & Người thầy truyền lửa, Hành trình gieo duyên, Dấu ấn ngày tốt nghiệp, Chân dung Học viên, Những kỷ niệm không quên, Sứ mệnh phụng sự và Bìa sau",
-    "Tích hợp đầy đủ 38 hình ảnh thực tế độ nét cao từ 7 chương Kỷ yếu K01 có hỗ trợ phóng lớn toàn màn hình (Lightbox)",
-    "Bổ sung thanh chọn nhanh 9 Mục trên thanh công cụ và Mục lục tương tác bấm mở trực tiếp từng phần",
-    "Giữ nguyên 100% cơ chế tự động đồng bộ link gốc, bảo mật đăng nhập Học viên/Quản trị viên và đồng bộ Google Sheet"
-  ],
-  "version": "v5.17",
-  "updatedAt": "2026-12-22 08:00 (GMT+7)"
+    "Tự động đồng bộ dữ liệu học viên mới & chỉnh sửa trực tiếp từ Google Sheet (Zero-Reinstall GViz JSONP + Apps Script API + tự làm mới mỗi 2 phút)",
+    "Cập nhật đủ 72/72 học viên K01 mới nhất (bao gồm Nguyễn Thị Huệ nộp 23/12/2026 và các hồ sơ vừa tự cập nhật ảnh/nội dung)",
+    "Giữ nguyên tỷ lệ ảnh gốc 100% (object-fit: contain) cho cả ảnh chân dung và ảnh hoạt động, không cắt mặt",
+    "Giữ trọn bộ Phần 9: Sứ mệnh phụng sự (6 trang / 6 ảnh thực tế) và bảo mật ẩn hoàn toàn SĐT/Địa chỉ khỏi dữ liệu công khai"
+  ]
 }

@@ -1,11 +1,11 @@
 {
-  "version": "v5.17",
+  "version": "v5.18",
   "sourceFile": "DANH SÁCH MÃ SỐ SINH VIÊN Y SĨ K01 GỐC",
   "sourceFileId": "1AHUXSe_DbmVaKHtAN9HBUDK28OLsw-5sSJB3aoafZIA",
   "syncSchedule": "00:00 - 03:00 (GMT+7) hằng ngày",
-  "lastSyncedAt": "2026-12-22 08:00 (GMT+7)",
+  "lastSyncedAt": "2026-12-25 17:00 (GMT+7)",
   "totalStudents": 102,
-  "submittedCount": 67,
+  "submittedCount": 73,
   "students": [
     {
       "stt": 1,
@@ -89,7 +89,7 @@
       "maSV": "YT2120106",
       "hoTen": "Lê Minh Đức",
       "lop": "YT212.01",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "81a37fa8d06ead013d797e874de8c39bce2d1bd876f77180028aecefe40ace0e",
       "hashes": [
         "81a37fa8d06ead013d797e874de8c39bce2d1bd876f77180028aecefe40ace0e",
@@ -133,7 +133,7 @@
       "maSV": "YT2120109",
       "hoTen": "Nguyễn Thị Huệ",
       "lop": "YT212.01",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "dcd9b7d27706d7f4f5c17b1857ab1ee3a9f260d4ce003a8089772f8eae48552b",
       "hashes": [
         "dcd9b7d27706d7f4f5c17b1857ab1ee3a9f260d4ce003a8089772f8eae48552b",
@@ -1183,7 +1183,7 @@
       "maSV": "YT3120228",
       "hoTen": "Nguyễn Thị Thu Thuỷ",
       "lop": "YT312.02",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "9a6783ff9d345756a693a813dbee0e536b98f192bc186d8e641b27114946d713",
       "hashes": [
         "9a6783ff9d345756a693a813dbee0e536b98f192bc186d8e641b27114946d713",
@@ -1199,7 +1199,7 @@
       "maSV": "YT3120229",
       "hoTen": "Nguyễn Thị Thuý",
       "lop": "YT312.02",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "71e71f7489353958e6b183056b84cb60ce64fa7e528e50d977c50d85566de5ff",
       "hashes": [
         "71e71f7489353958e6b183056b84cb60ce64fa7e528e50d977c50d85566de5ff",
@@ -1213,7 +1213,7 @@
       "maSV": "YT3120230",
       "hoTen": "Nguyễn Diệu Thuý",
       "lop": "YT312.02",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "9605c020a0ec5f2109ea70b138f5e4a9c2707896482663fac296f10beafd77ac",
       "hashes": [
         "9605c020a0ec5f2109ea70b138f5e4a9c2707896482663fac296f10beafd77ac",
@@ -1269,7 +1269,7 @@
       "maSV": "YT3120234",
       "hoTen": "Nguyễn Thị Thu Trang",
       "lop": "YT312.02",
-      "daNopKyYeu": false,
+      "daNopKyYeu": true,
       "hashChinh": "e32e3e2cf822446b09ed3c7f959bb8429583c60916f0eff4a8beea3a8defe9fd",
       "hashes": [
         "e32e3e2cf822446b09ed3c7f959bb8429583c60916f0eff4a8beea3a8defe9fd",
@@ -1461,5 +1461,5 @@
     }
   ],
   "systemId": "GEMS_KYYEU_3D",
-  "buildDate": "2026-12-22"
+  "buildDate": "2026-12-25"
 }

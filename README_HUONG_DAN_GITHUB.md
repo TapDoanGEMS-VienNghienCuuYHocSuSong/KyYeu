@@ -1,21 +1,13 @@
-# Hệ Thống Kỷ Yếu 3D Đa Niên — Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng (v5.16)
+# SÁCH KỶ YẾU 3D ĐA NIÊN TỰ ĐỘNG CẬP NHẬT (v5.19)
+**Tập Đoàn GEMS & Trường Cao Đẳng Y Dược Cộng Đồng**
 
-## Điểm mới ở bản v5.16 (Trọn bộ 9 Phần Kỷ Yếu K01)
-1. **Đầy đủ 9 Phần Kỷ Yếu chuẩn bố cục:**
-   - **Mục 1:** Bìa trước pha lê nước tinh khiết 3D
-   - **Mục 2:** Lời ngỏ & Mục lục 9 phần tương tác + Danh mục học viên
-   - **Mục 3:** GEMS – Gieo hạt tri thức (Ba sứ mệnh, Tầm nhìn 2030, Giá trị cốt lõi, 77 học viên tốt nghiệp, *LÀM LÂU – LÀM LỚN – LÀM LÀNH*)
-   - **Mục 4:** Nhà trường và những người thầy truyền lửa (Ban lãnh đạo, Vững chuyên môn – Sáng y đức, Tri ân thầy cô & Toàn văn Thư chúc mừng của Hiệu trưởng ThS. Vũ Thị Thảo)
-   - **Mục 5:** Hành trình gieo duyên (01/2025 – 10/2026)
-   - **Mục 6:** Dấu ấn ngày tốt nghiệp & Ký ức màu áo blouse trắng
-   - **Mục 7:** Chân dung Học viên K01 (mỗi học viên 1 trang đôi đầy đủ, tự đồng bộ Google Sheet)
-   - **Mục 8:** K01 – Những kỷ niệm không quên (Thầy Trần Tịnh Nguyên, Bác sỹ Thái Nhân Sâm, Gia đình K01)
-   - **Mục 9:** Sứ mệnh phụng sự & Khung Tâm nguyện của K01 + Bìa sau
-2. **38 ảnh thực tế sắc nét (tối ưu tốc độ tải):** Lưu sẵn trong thư mục `assets/chapters/` trên GitHub Pages, hỗ trợ bấm phóng lớn toàn màn hình (Lightbox).
-3. **Chuyển nhanh 9 mục:** Bổ sung hộp chọn nhanh 9 mục ngay trên thanh công cụ đọc sách.
-4. **Giữ nguyên 100% tính năng v5.13:** Tự động đồng bộ link gốc qua `VERSION.json`, Cổng Học Viên (`index.html`), Cổng Quản Trị Viên (`quan-tri.html`) và đồng bộ dữ liệu Google Sheet.
+## Tính năng Tự động cập nhật (Không cần cài đặt lại)
+- **Tự động đọc dữ liệu mới trực tiếp từ Google Sheet**: Khi có học viên mới nộp biểu mẫu hoặc chỉnh sửa thông tin, sách kỷ yếu 3D tự động tải và hiển thị ngay khi mở trang (không cần xuất lại file hay tải lại lên GitHub).
+- **Tự làm mới nền mỗi 2 phút** và có nút **Cập nhật mới** ngay trên thanh công cụ.
+- **Điều kiện duy nhất**: Google Sheet gốc (`Quản lý Kỷ yếu YHCT K01 – Hành trình gieo duyên`) được bật quyền chia sẻ **"Bất kỳ ai có đường liên kết đều có thể xem"** (chỉ xem). SĐT và Địa chỉ cá nhân được lọc bỏ hoàn toàn khỏi dữ liệu công khai.
+- **Tùy chọn nâng cao**: Nếu muốn bật thêm tính năng học viên tự sửa & upload ảnh trực tiếp lên Drive, chỉ cần dán link Web App Google Apps Script vào mục `apiUrl` trong `config.js`.
 
-## Hướng dẫn cập nhật lên GitHub Pages
-1. Giải nén `GEMS_KyYeu_GitHub_v5_14.zip`.
-2. Điền link Apps Script (`/exec`) vào `config.js` (nếu cần).
-3. Tải **toàn bộ** tệp và thư mục (đặc biệt lưu ý thư mục mới `assets/chapters/`, `index.html`, `hoc-vien.html`, `quan-tri.html`, `VERSION.json`) lên nhánh `main` của kho lưu trữ `KyYeu`.
+## Cách triển khai 1 lần duy nhất lên GitHub Pages
+1. Giải nén toàn bộ thư mục này và tải lên kho lưu trữ GitHub (giữ nguyên cấu trúc thư mục).
+2. Bật **Settings -> Pages -> Deploy from a branch (main / root)**.
+3. Từ lần sau, mọi học viên mới nộp hoặc cập nhật trên Google Sheet sẽ **tự động xuất hiện trong Sách Kỷ yếu 3D** mà không cần cài đặt lại.
